@@ -1,0 +1,15 @@
+$ scripts/eval_e7_mitad.py --device cuda
+# 2026-12-06T00:30:00.877519+00:00
+S1-FOMAML semilla 2: modelo results\01_sinusoides\S1-FOMAML\seed2\model.pt (cuda, 1000 tareas)
+  control_spec01: OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  control_paso0: OK {'regiones': {'izq': True, 'der': True, 'todo': True}, 'ok': True}
+  S1-FOMAML derecha_k5_sin_puntos    MSE mediana (pasos [0, 1, 5, 10]) 5.3 / 0.965 / 0.872 / 0.839 | mejoran 0-10 0.973 | /todo 1.46 / 2.9 / 3.22 | divergen 1
+  S1-FOMAML derecha_k5_con_puntos    MSE mediana (pasos [0, 1, 5, 10]) 5.37 / 0.865 / 0.144 / 0.111 | mejoran 0-10 0.989 | /todo 1.45 / 0.751 / 0.636 | divergen 1
+  S1-FOMAML derecha_k10_sin_puntos   MSE mediana (pasos [0, 1, 5, 10]) 5.3 / 0.78 / 0.756 / 0.739 | mejoran 0-10 0.983 | /todo 1.91 / 6.55 / 7.98 | divergen 0
+  S1-FOMAML derecha_k10_con_puntos   MSE mediana (pasos [0, 1, 5, 10]) 5.37 / 0.616 / 0.0672 / 0.0506 | mejoran 0-10 0.994 | /todo 1.67 / 0.886 / 0.798 | divergen 0
+  S1-FOMAML izquierda_k5_sin_puntos  MSE mediana (pasos [0, 1, 5, 10]) 5.37 / 0.979 / 0.847 / 0.788 | mejoran 0-10 0.983 | /todo 1.56 / 3.52 / 3.64 | divergen 0
+  S1-FOMAML izquierda_k5_con_puntos  MSE mediana (pasos [0, 1, 5, 10]) 5.3 / 1.04 / 0.208 / 0.171 | mejoran 0-10 0.990 | /todo 1.37 / 0.734 / 0.67 | divergen 0
+  S1-FOMAML izquierda_k10_sin_puntos MSE mediana (pasos [0, 1, 5, 10]) 5.37 / 0.875 / 0.752 / 0.672 | mejoran 0-10 0.986 | /todo 2.28 / 8.18 / 9.26 | divergen 0
+  S1-FOMAML izquierda_k10_con_puntos MSE mediana (pasos [0, 1, 5, 10]) 5.3 / 0.762 / 0.0897 / 0.0598 | mejoran 0-10 0.999 | /todo 1.72 / 0.838 / 0.698 | divergen 0
+  S1-FOMAML todo_k5_todo             MSE mediana (pasos [0, 1, 5, 10]) 5.43 / 0.73 / 0.302 / 0.278 | mejoran 0-10 0.994 | divergen 0
+  S1-FOMAML todo_k10_todo            MSE mediana (pasos [0, 1, 5, 10]) 5.43 / 0.429 / 0.112 / 0.0911 | mejoran 0-10 1.000 | divergen 0

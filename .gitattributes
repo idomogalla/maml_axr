@@ -1,0 +1,13 @@
+*.pdf binary
+*.pt binary
+*.png binary
+*.pkl binary
+*.npz binary
+*.npy binary
+*.mp4 binary
+*.gif binary
+*.woff2 binary
+*.data-* binary
+*.index binary
+*.meta binary
+*tfevents* binary

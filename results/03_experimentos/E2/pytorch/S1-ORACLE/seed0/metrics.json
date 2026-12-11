@@ -1,0 +1,663 @@
+{
+  "oracle": true,
+  "pasos": 0,
+  "alpha_by_k": {
+    "5": 0.01,
+    "10": 0.01
+  },
+  "segundos": {
+    "ID_k5": 0.03634430002421141,
+    "ID_k10": 0.02801140001975,
+    "E2a_k5": 0.029547199985245243,
+    "E2a_k10": 0.03456919998279773,
+    "E2b_k5": 0.027095199999166653,
+    "E2b_k10": 0.02836669998941943,
+    "E2c_k5": 0.04827530001057312,
+    "E2c_k10": 0.0553201999864541
+  },
+  "control_spec01": {
+    "tareas_iguales": true,
+    "mse_iguales": {
+      "5": true,
+      "10": true
+    },
+    "ok": true
+  },
+  "spec": "S1-ORACLE",
+  "semilla": 0,
+  "tareas": 1000,
+  "smoke": false,
+  "modelo": "results\\01_sinusoides\\S1-ORACLE\\seed0\\model.pt",
+  "segundos_total": 2.720142699981807,
+  "config": {
+    "spec": "E2-OOD",
+    "specs": [
+      "S1-MAML",
+      "S1-FOMAML",
+      "S1-PRE",
+      "S1-ORACLE"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "tf1_specs": [
+      "S1-MAML",
+      "S1-FOMAML",
+      "S1-PRE"
+    ],
+    "ks": [
+      5,
+      10
+    ],
+    "steps": 10,
+    "oracle_steps": 0,
+    "summary_steps": [
+      0,
+      1,
+      5,
+      10
+    ],
+    "profile_steps": [
+      0,
+      10
+    ],
+    "tasks": {
+      "count": 1000,
+      "points": 20,
+      "seed": 1234
+    },
+    "example_task": 0,
+    "variants": {
+      "ID": {
+        "grid": [
+          -5.0,
+          5.0,
+          100
+        ]
+      },
+      "E2a": {
+        "amplitude": [
+          5.0,
+          10.0
+        ],
+        "grid": [
+          -5.0,
+          5.0,
+          100
+        ]
+      },
+      "E2b": {
+        "phase": [
+          3.141592653589793,
+          6.283185307179586
+        ],
+        "grid": [
+          -5.0,
+          5.0,
+          100
+        ]
+      },
+      "E2c": {
+        "grid": [
+          -10.0,
+          10.0,
+          200
+        ],
+        "regions": {
+          "dentro": 5.0
+        }
+      }
+    },
+    "divergence": {
+      "floor": 100.0,
+      "energy_factor": 10.0
+    }
+  },
+  "resumen": {
+    "ID_k5": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        0.002150888601667248
+      ],
+      "mse_mediana": [
+        0.001991331926546991
+      ],
+      "mse_p10": [
+        0.0013806410366669296
+      ],
+      "mse_p90": [
+        0.0026155231054872273
+      ],
+      "rel_media": [
+        0.006727262007692431
+      ],
+      "rel_mediana": [
+        0.0007208802190240794
+      ],
+      "rel_p10": [
+        0.0002602372638512753
+      ],
+      "rel_p90": [
+        0.006313401350007741
+      ],
+      "nmse_agregado": [
+        0.0005188160542001775
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.145763397216797,
+      "rel_mediana_por_paso": [
+        0.0007208802190240794
+      ]
+    },
+    "ID_k10": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        0.002150888601667248
+      ],
+      "mse_mediana": [
+        0.001991331926546991
+      ],
+      "mse_p10": [
+        0.0013806410366669296
+      ],
+      "mse_p90": [
+        0.0026155231054872273
+      ],
+      "rel_media": [
+        0.006727262007692431
+      ],
+      "rel_mediana": [
+        0.0007208802190240794
+      ],
+      "rel_p10": [
+        0.0002602372638512753
+      ],
+      "rel_p90": [
+        0.006313401350007741
+      ],
+      "nmse_agregado": [
+        0.0005188160542001775
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.145763397216797,
+      "rel_mediana_por_paso": [
+        0.0007208802190240794
+      ]
+    },
+    "E2a_k5": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        10.960273293199949
+      ],
+      "mse_mediana": [
+        5.9340715408325195
+      ],
+      "mse_p10": [
+        0.09184604063630106
+      ],
+      "mse_p90": [
+        31.345764923095704
+      ],
+      "rel_media": [
+        0.2856282768632775
+      ],
+      "rel_mediana": [
+        0.21351005066915452
+      ],
+      "rel_p10": [
+        0.005847119423127338
+      ],
+      "rel_p90": [
+        0.7046280057634783
+      ],
+      "nmse_agregado": [
+        0.3781695394043839
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 28.982433319091797,
+      "rel_mediana_por_paso": [
+        0.21351005066915452
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          280.48845053125416
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    },
+    "E2a_k10": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        10.960273293199949
+      ],
+      "mse_mediana": [
+        5.9340715408325195
+      ],
+      "mse_p10": [
+        0.09184604063630106
+      ],
+      "mse_p90": [
+        31.345764923095704
+      ],
+      "rel_media": [
+        0.2856282768632775
+      ],
+      "rel_mediana": [
+        0.21351005066915452
+      ],
+      "rel_p10": [
+        0.005847119423127338
+      ],
+      "rel_p90": [
+        0.7046280057634783
+      ],
+      "nmse_agregado": [
+        0.3781695394043839
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 28.982433319091797,
+      "rel_mediana_por_paso": [
+        0.21351005066915452
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          280.48845053125416
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    },
+    "E2b_k5": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        1.7490122095838887
+      ],
+      "mse_mediana": [
+        0.42265841364860535
+      ],
+      "mse_p10": [
+        0.008902423735708
+      ],
+      "mse_p90": [
+        5.645558881759644
+      ],
+      "rel_media": [
+        0.8092385319481838
+      ],
+      "rel_mediana": [
+        0.28037438958785577
+      ],
+      "rel_p10": [
+        0.0045065148312494405
+      ],
+      "rel_p90": [
+        1.4011612242294558
+      ],
+      "nmse_agregado": [
+        0.4218794109838628
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.145763397216797,
+      "rel_mediana_por_paso": [
+        0.28037438958785577
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          233.53381983555553
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    },
+    "E2b_k10": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        1.7490122095838887
+      ],
+      "mse_mediana": [
+        0.42265841364860535
+      ],
+      "mse_p10": [
+        0.008902423735708
+      ],
+      "mse_p90": [
+        5.645558881759644
+      ],
+      "rel_media": [
+        0.8092385319481838
+      ],
+      "rel_mediana": [
+        0.28037438958785577
+      ],
+      "rel_p10": [
+        0.0045065148312494405
+      ],
+      "rel_p90": [
+        1.4011612242294558
+      ],
+      "nmse_agregado": [
+        0.4218794109838628
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.145763397216797,
+      "rel_mediana_por_paso": [
+        0.28037438958785577
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          233.53381983555553
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    },
+    "E2c_dentro_k5": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        0.0021442024336429315
+      ],
+      "mse_mediana": [
+        0.001993673969991505
+      ],
+      "mse_p10": [
+        0.0013770744786597787
+      ],
+      "mse_p90": [
+        0.0026272943941876292
+      ],
+      "rel_media": [
+        0.006701428229098786
+      ],
+      "rel_mediana": [
+        0.0007151605578785243
+      ],
+      "rel_p10": [
+        0.00025668674646909774
+      ],
+      "rel_p90": [
+        0.006353960014389859
+      ],
+      "nmse_agregado": [
+        0.0005172127233739795
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.145687580108643,
+      "rel_mediana_por_paso": [
+        0.0007151605578785243
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          0.99748934486026
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    },
+    "E2c_dentro_k10": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        0.0021442024336429315
+      ],
+      "mse_mediana": [
+        0.001993673969991505
+      ],
+      "mse_p10": [
+        0.0013770744786597787
+      ],
+      "mse_p90": [
+        0.0026272943941876292
+      ],
+      "rel_media": [
+        0.006701428229098786
+      ],
+      "rel_mediana": [
+        0.0007151605578785243
+      ],
+      "rel_p10": [
+        0.00025668674646909774
+      ],
+      "rel_p90": [
+        0.006353960014389859
+      ],
+      "nmse_agregado": [
+        0.0005172127233739795
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.145687580108643,
+      "rel_mediana_por_paso": [
+        0.0007151605578785243
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          0.99748934486026
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    },
+    "E2c_fuera_k5": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        13.089315399080515
+      ],
+      "mse_mediana": [
+        11.134998798370361
+      ],
+      "mse_p10": [
+        1.541031277179718
+      ],
+      "mse_p90": [
+        28.06121063232422
+      ],
+      "rel_media": [
+        5.922798513359422
+      ],
+      "rel_mediana": [
+        3.4538751690826563
+      ],
+      "rel_p10": [
+        2.901752123375281
+      ],
+      "rel_p90": [
+        7.91901416773023
+      ],
+      "nmse_agregado": [
+        3.160616068521078
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.14138126373291,
+      "rel_mediana_por_paso": [
+        3.4538751690826563
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          4794.825153092356
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    },
+    "E2c_fuera_k10": {
+      "pasos": [
+        0
+      ],
+      "n": 1000,
+      "mse_media": [
+        13.089315399080515
+      ],
+      "mse_mediana": [
+        11.134998798370361
+      ],
+      "mse_p10": [
+        1.541031277179718
+      ],
+      "mse_p90": [
+        28.06121063232422
+      ],
+      "rel_media": [
+        5.922798513359422
+      ],
+      "rel_mediana": [
+        3.4538751690826563
+      ],
+      "rel_p10": [
+        2.901752123375281
+      ],
+      "rel_p90": [
+        7.91901416773023
+      ],
+      "nmse_agregado": [
+        3.160616068521078
+      ],
+      "no_finitas": [
+        0
+      ],
+      "divergen_escala": [
+        0
+      ],
+      "energia_media": 4.14138126373291,
+      "rel_mediana_por_paso": [
+        3.4538751690826563
+      ],
+      "cociente_ood_id": {
+        "mediana": [
+          4794.825153092356
+        ],
+        "ambas_divergen": [
+          0
+        ],
+        "solo_ood_diverge": [
+          0
+        ]
+      }
+    }
+  },
+  "env": {
+    "python": "3.13.7",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "cuda": "13.0",
+    "cudnn": 92400,
+    "device": "cuda",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+    "torch_threads": 6,
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "git": "557fa463ae8db804eca7b23785b19900a33e4495",
+    "git_dirty": true,
+    "git_changes": [
+      "?? figures/03_experimentos/E2/",
+      "?? results/03_experimentos/E2/"
+    ],
+    "uv_lock_sha256": "f22c725492eaf22c124a7ce2a4a18c93fdc780352c9c623f987953e5a608df02",
+    "argv": [
+      "scripts/eval_e2_ood_sinusoides.py",
+      "--device",
+      "cuda"
+    ],
+    "date": "2026-12-05T16:01:09.715040+00:00"
+  }
+}

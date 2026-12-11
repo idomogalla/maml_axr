@@ -1,0 +1,28 @@
+$ scripts/eval_e6_semillas.py
+# 2026-12-06T23:01:39.619050+00:00
+[sinusoides] PyTorch                     S1-MAML K=5 paso  1 (n=10): media 0.639 (sigma 0.026, sigma/SE 0.72) | mediana 0.337 (sigma 0.008, sigma/SE_boot 0.33, sigma/IC95_boot 0.17)
+[sinusoides] PyTorch                     S1-MAML K=5 paso  5 (n=10): media diverge | mediana 0.150 (sigma 0.016, sigma/SE_boot 1.18, sigma/IC95_boot 0.61)
+[sinusoides] PyTorch                     S1-MAML K=5 paso 10 (n=10): media diverge | mediana 0.130 (sigma 0.012, sigma/SE_boot 1.00, sigma/IC95_boot 0.51)
+[sinusoides] código de los autores (TF1) S1-MAML K=5 paso  1 (n=3): media 0.694 (sigma 0.065, sigma/SE 1.66) | mediana 0.367 (sigma 0.025, sigma/SE_boot 1.08, sigma/IC95_boot 0.55)
+[sinusoides] código de los autores (TF1) S1-MAML K=5 paso  5 (n=3): media diverge | mediana 0.181 (sigma 0.040, sigma/SE_boot 2.33, sigma/IC95_boot 1.17)
+[sinusoides] código de los autores (TF1) S1-MAML K=5 paso 10 (n=3): media diverge | mediana 0.152 (sigma 0.034, sigma/SE_boot 2.54, sigma/IC95_boot 1.34)
+[solapamiento] mayor_100: tareas por corrida {'PyT s0': 0, 'PyT s1': 15, 'PyT s2': 3, 'PyT s3': 1, 'PyT s4': 1, 'PyT s5': 3, 'PyT s6': 2, 'PyT s7': 1, 'PyT s8': 4, 'PyT s9': 2, 'TF1 c0': 9, 'TF1 c1': 5, 'TF1 c2': 2} | unión 25 | en >= 2 corridas 6
+[solapamiento] mayor_10: tareas por corrida {'PyT s0': 7, 'PyT s1': 22, 'PyT s2': 6, 'PyT s3': 9, 'PyT s4': 1, 'PyT s5': 9, 'PyT s6': 6, 'PyT s7': 2, 'PyT s8': 14, 'PyT s9': 5, 'TF1 c0': 27, 'TF1 c1': 5, 'TF1 c2': 3} | unión 55 | en >= 2 corridas 19
+[nav2d] N2-MAML             paso 3 (n=10): por semilla -8.61 / -8.61 / -3.10 / -8.56 / -4.03 / -7.08 / -7.36 / -8.84 / -9.22 / -8.47 | sigma 2.13 | IC95 metas 1.20 | sigma/SE 3.48 | sigma/IC95 1.78
+[nav2d] E9-N2-100IT         paso 3 (n=10): por semilla -3.22 / -3.16 / -3.10 / -2.74 / -4.03 / -3.42 / -3.42 / -3.40 / -3.52 / -3.48 | sigma 0.33 | IC95 metas 0.40 | sigma/SE 1.62 | sigma/IC95 0.83
+[nav2d] E1-N2-FOMAML        paso 3 (n=3): por semilla -3.50 / -5.68 / -3.37 | sigma 1.30 | IC95 metas 0.94 | sigma/SE 2.70 | sigma/IC95 1.38
+[nav2d] E1-N2-FOMAML-100IT  paso 3 (n=3): por semilla -2.80 / -2.69 / -3.37 | sigma 0.36 | IC95 metas 0.42 | sigma/SE 1.68 | sigma/IC95 0.86
+[nav2d] N2-ORACLE           paso 0 (n=3): por semilla -1.72 / -3.29 / -4.44 | sigma 1.37 | IC95 metas 0.21 | sigma/SE 12.46 | sigma/IC95 6.36
+[H4] N2-MAML             n=10: paper en IC 1/10 (10%), en IC del pkl 1/10 (10%) | Spearman std {'rho': 0.6969696969696969, 'p': 0.02509667588225185, 'n': 10} | Spearman it. evaluada {'rho': -0.6727272727272726, 'p': 0.03304122254543772, 'n': 10}
+[H4] E9-N2-100IT         n=10: paper en IC 8/10 (80%), en IC del pkl 9/10 (90%) | Spearman std {'rho': 0.23636363636363633, 'p': 0.5108853175152003, 'n': 10} | Spearman it. evaluada {'rho': -0.43769199144964654, 'p': 0.2058499967431106, 'n': 10}
+[H4] E9-N2-COD           n=3: paper en IC 2/3 (67%), en IC del pkl 2/3 (67%) | Spearman std {'rho': 0.5, 'p': 0.6666666666666666, 'n': 3} | Spearman it. evaluada None
+[H4] E1-N2-FOMAML        n=3: paper en IC 2/3 (67%), en IC del pkl 2/3 (67%) | Spearman std {'rho': 1.0, 'p': 0.0, 'n': 3} | Spearman it. evaluada {'rho': -1.0, 'p': 0.0, 'n': 3}
+[H4] E1-N2-FOMAML-100IT  n=3: paper en IC 2/3 (67%), en IC del pkl 3/3 (100%) | Spearman std {'rho': -0.5, 'p': 0.6666666666666666, 'n': 3} | Spearman it. evaluada {'rho': 1.0, 'p': 0.0, 'n': 3}
+[H4] conjunto (26 modelos distintos; duplicados [{'spec': 'E9-N2-100IT', 'semilla': 2, 'igual_a': 'N2-MAML'}, {'spec': 'E9-N2-100IT', 'semilla': 4, 'igual_a': 'N2-MAML'}, {'spec': 'E1-N2-FOMAML-100IT', 'semilla': 2, 'igual_a': 'E1-N2-FOMAML'}]): Spearman std {'rho': 0.5972649572649572, 'p': 0.0012750908016827174, 'n': 26} | Spearman it. evaluada {'rho': -0.8307657152854924, 'p': 1.4930163176052093e-07, 'n': 26}
+[H4] solo best (23 modelos): Spearman std {'rho': 0.7262845849802372, 'p': 8.714737703174314e-05, 'n': 23} | Spearman it. evaluada {'rho': -0.7701434455496214, 'p': 1.7230748923054038e-05, 'n': 23}
+[H4] Fisher 100 vs 500 it.: {'paper_en_ic_semilla_p': 0.005477494641581329, 'en_ic_pkl_publicado_p': 0.001093333910671372}
+[hipótesis] {"H1": false, "H2": false, "H3": "descriptiva: Jaccard 0.25 (no vacios 0.29), obs/esp 84/1.60", "H4": "descriptiva: N2-MAML 1/10 vs E9-N2-100IT 9/10 en IC del pkl"}
+Control 1: 594 comprobaciones contra los resúmenes de la réplica, todas iguales
+Control 2: 21 corridas E6-* revisadas, todas coinciden con su spec par
+Control 3: 12/12 train.log de TF1, todos con 69 puntos finitos
+{"salida": "figures\\03_experimentos\\E6"}

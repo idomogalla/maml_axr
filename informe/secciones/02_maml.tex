@@ -1,0 +1,122 @@
+% 02_maml.tex
+% Fuentes: Finn et al. (2017) (Secciones 2.1, 2.2, 3.1, 3.2, 5.2, 5.3; Algoritmos 1-3; Ecuaciones 1-4).
+% La Ecuación eq:meta-gradiente se obtiene aplicando la regla de la cadena.
+\section{Meta-aprendizaje y el algoritmo MAML}\label{sec:maml}
+
+\subsection{Planteo del problema}\label{sec:maml-problema}
+
+En el aprendizaje supervisado habitual se entrena un modelo con muchos ejemplos de una misma tarea y se lo evalúa con ejemplos nuevos de esa tarea. En el meta-aprendizaje la unidad de entrenamiento pasa a ser la tarea completa: el modelo se entrena sobre una distribución de tareas $p(\Tarea)$ para adaptarse rápido a tareas nuevas con pocos datos \parencite[Sección~2.1]{finn2017maml}.
+
+Para abarcar tanto el aprendizaje supervisado como el aprendizaje por refuerzo, el \paper define una tarea de forma general \parencite[Sección~2.1]{finn2017maml}. Sea $f$ un modelo que recibe observaciones $\mathbf{x}$ y produce salidas $\mathbf{a}$. Una tarea queda dada por:
+\begin{equation}
+  \Tarea = \bigl\{ \Perdida(\mathbf{x}_1, \mathbf{a}_1, \ldots, \mathbf{x}_H, \mathbf{a}_H),\; q(\mathbf{x}_1),\; q(\mathbf{x}_{t+1} \mid \mathbf{x}_t, \mathbf{a}_t),\; H \bigr\},
+  \label{eq:tarea}
+\end{equation}
+donde $\Perdida$ es la función de pérdida, $q(\mathbf{x}_1)$ es la distribución de las observaciones iniciales, $q(\mathbf{x}_{t+1} \mid \mathbf{x}_t, \mathbf{a}_t)$ es la distribución de transición y $H$ es la longitud u horizonte del episodio (la cantidad de pasos de tiempo de cada interacción). En problemas supervisados con datos independientes, $H = 1$ y no hay transiciones; en aprendizaje por refuerzo, las salidas son acciones que determinan el estado siguiente y la pérdida es el opuesto del retorno (Sección~\ref{sec:maml-rl}).
+
+Todas las tareas de una distribución $p(\Tarea)$ comparten el mismo formato de entradas y salidas (de modo que un mismo modelo $f$ pueda aplicarse a cualquiera de ellas), pero difieren en su función de pérdida, en la distribución de datos o en la dinámica del entorno: por ejemplo, funciones continuas con propiedades estadísticas similares en regresión, distintos conjuntos de clases en clasificación, o procesos de decisión de Markov con nuevas metas o entornos en aprendizaje por refuerzo \parencite[Secciones~2.1, 3.1 y 3.2]{finn2017maml}. En el planteo \emph{K-shot}, el modelo debe aprender una tarea nueva $\Tarea_i \sim p(\Tarea)$ a partir de $K$ muestras. Durante el meta-entrenamiento, se ajusta el modelo con $K$ muestras de cada tarea sorteada y se mide su error con muestras nuevas de la misma tarea; ese error de prueba cumple el papel del error de entrenamiento del meta-aprendizaje \parencite[Sección~2.1]{finn2017maml}. Al finalizar, se evalúa sobre tareas nuevas de la misma distribución $p(\Tarea)$ reservadas fuera del meta-entrenamiento.
+
+\subsection{El algoritmo}\label{sec:maml-algoritmo}
+
+MAML busca parámetros iniciales $\theta$ sensibles a los cambios de tarea, de modo que pequeños movimientos en la dirección del gradiente de una tarea produzcan grandes mejoras en su pérdida \parencite[Sección~2.2]{finn2017maml}. Solo supone que el modelo está parametrizado por un vector $\theta$ y que la pérdida es lo bastante suave en $\theta$ como para aplicar descenso por gradiente.
+
+El procedimiento opera en dos lazos. En el lazo interno, el modelo se adapta a la tarea $\Tarea_i$ con un paso de gradiente calculado con sus $K$ ejemplos \parencite[Sección~2.2]{finn2017maml}:
+\begin{equation}
+  \theta_i' = \theta - \alpha \nabla_\theta \Perdida_{\Tarea_i}(f_\theta),
+  \label{eq:paso-interno}
+\end{equation}
+donde $\alpha$ es el tamaño de paso interno (fijo o aprendible); pueden aplicarse varios pasos sucesivos. En el lazo externo, los parámetros iniciales $\theta$ se actualizan para minimizar la pérdida del modelo \emph{ya adaptado} sobre el lote de tareas \parencite[Sección~2.2]{finn2017maml}:
+\begin{equation}
+  \min_\theta \sum_{\Tarea_i \sim p(\Tarea)} \Perdida_{\Tarea_i}\bigl(f_{\theta_i'}\bigr)
+  = \sum_{\Tarea_i \sim p(\Tarea)} \Perdida_{\Tarea_i}\bigl(f_{\theta - \alpha \nabla_\theta \Perdida_{\Tarea_i}(f_\theta)}\bigr),
+  \label{eq:meta-objetivo}
+\end{equation}
+lo que se optimiza con descenso por gradiente estocástico de tamaño de paso $\beta$ \parencite[Ecuación~1]{finn2017maml}:
+\begin{equation}
+  \theta \leftarrow \theta - \beta \nabla_\theta \sum_{\Tarea_i \sim p(\Tarea)} \Perdida_{\Tarea_i}\bigl(f_{\theta_i'}\bigr).
+  \label{eq:meta-paso}
+\end{equation}
+A diferencia de entrenar un único modelo sobre todas las tareas mezcladas, la optimización busca el $\theta$ que mejor queda después de adaptarse a cada tarea. El Algoritmo~\ref{alg:maml} y la Figura~\ref{fig:esquema-maml} resumen el procedimiento.
+
+\begin{algorithm}[htbp]
+  \caption{MAML en su forma general \parencite[Algoritmo~1]{finn2017maml}.}\label{alg:maml}
+  \KwRequire{$p(\Tarea)$: distribución de tareas; $\alpha$, $\beta$: tamaños de paso}
+  Inicializar $\theta$ al azar\;
+  \While{no se cumpla el criterio de fin}{
+    Sortear un lote de tareas $\Tarea_i \sim p(\Tarea)$\;
+    \ForAll{$\Tarea_i$}{
+      Evaluar $\nabla_\theta \Perdida_{\Tarea_i}(f_\theta)$ con $K$ ejemplos\;
+      Calcular los parámetros adaptados: $\theta_i' = \theta - \alpha \nabla_\theta \Perdida_{\Tarea_i}(f_\theta)$\;
+    }
+    Actualizar $\theta \leftarrow \theta - \beta \nabla_\theta \sum_{\Tarea_i} \Perdida_{\Tarea_i}(f_{\theta_i'})$\;
+  }
+\end{algorithm}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[
+      caja/.style={draw, rounded corners, align=center, minimum height=1.0cm, text width=3.4cm, font=\small},
+      flecha/.style={-Stealth, thick},
+      node distance=0.75cm and 1.0cm]
+    \node[caja] (theta) {Parámetros\\iniciales $\theta$};
+    \node[caja, right=of theta] (interno) {Paso interno con\\$K$ ejemplos de $\Tarea_i$\\(Ecuación~\ref{eq:paso-interno})};
+    \node[caja, right=of interno] (adaptado) {Parámetros\\adaptados $\theta_i'$};
+    \node[caja, below=of adaptado] (perdida) {Pérdida con\\nuevos ejemplos\\de $\Tarea_i$};
+    \node[caja, below=of theta] (meta) {Meta-gradiente y\\actualización de $\theta$\\(Ecuación~\ref{eq:meta-paso})};
+    \draw[flecha] (theta) -- (interno);
+    \draw[flecha] (interno) -- (adaptado);
+    \draw[flecha] (adaptado) -- (perdida);
+    \draw[flecha] (perdida) -- node[above, font=\footnotesize, align=center] {suma sobre las\\tareas del lote} (meta);
+    \draw[flecha] (meta) -- (theta);
+  \end{tikzpicture}
+  \caption{Esquema de una iteración de MAML. El lazo interno adapta una copia de los parámetros a cada tarea; el lazo externo modifica los parámetros iniciales según la pérdida de las copias adaptadas.}
+  \label{fig:esquema-maml}
+\end{figure}
+
+Como $\theta_i'$ depende de $\theta$, calcular el gradiente de la Ecuación~\ref{eq:meta-paso} exige derivar a través del paso interno. Sean $\Perdida^{\mathcal{D}}_i$ la pérdida con los $K$ ejemplos de adaptación y $\Perdida^{\mathcal{D}'}_i$ la calculada con los ejemplos nuevos del meta-objetivo. Aplicando la regla de la cadena a la Ecuación~\ref{eq:paso-interno}, para una tarea y un paso interno se obtiene:
+\begin{equation}
+  \nabla_\theta \Perdida^{\mathcal{D}'}_i\bigl(f_{\theta_i'}\bigr)
+  = \bigl( I - \alpha \nabla_\theta^2 \Perdida^{\mathcal{D}}_i(f_\theta) \bigr)\, \nabla_{\theta'} \Perdida^{\mathcal{D}'}_i\bigl(f_{\theta'}\bigr)\Big|_{\theta' = \theta_i'},
+  \label{eq:meta-gradiente}
+\end{equation}
+donde $I$ es la matriz identidad y $\nabla_\theta^2 \Perdida^{\mathcal{D}}_i(f_\theta)$ es la Hessiana de la pérdida interna. Con varios pasos internos aparece un producto de factores de este tipo. En la práctica no hace falta formar la Hessiana completa: las bibliotecas de diferenciación automática calculan directamente los productos Hessiana-vector conservando el grafo de cómputo del paso interno \parencite[Sección~2.2]{finn2017maml}.
+
+\subsection{Aproximación de primer orden}\label{sec:maml-fomaml}
+
+El término con la Hessiana concentra buena parte del costo computacional de MAML. Si se lo descarta, la Ecuación~\ref{eq:meta-gradiente} se reduce a:
+\begin{equation}
+  \nabla_\theta \Perdida^{\mathcal{D}'}_i\bigl(f_{\theta_i'}\bigr) \approx \nabla_{\theta'} \Perdida^{\mathcal{D}'}_i\bigl(f_{\theta'}\bigr)\Big|_{\theta' = \theta_i'},
+  \label{eq:fomaml}
+\end{equation}
+variante conocida como MAML de primer orden (FOMAML). El gradiente sigue evaluándose en los parámetros adaptados $\theta_i'$, lo cual conserva el efecto de meta-aprendizaje \parencite[Sección~5.2]{finn2017maml}.
+
+El \paper evalúa esta aproximación únicamente en MiniImagenet, donde obtiene prácticamente la misma precisión que MAML con una aceleración cercana al 33\,\%, y sugiere como explicación parcial que las redes con activaciones ReLU (\emph{Rectified Linear Unit}, unidad lineal rectificada) son localmente casi lineales y tendrían derivadas segundas cercanas a cero \parencite[Sección~5.2 y Tabla~1]{finn2017maml}. Esa interpretación se examina directamente en regresión de sinusoides y navegación 2D en la Sección~\ref{sec:disc-fomaml}.
+
+\subsection{MAML en aprendizaje supervisado}\label{sec:maml-supervisado}
+
+En regresión y clasificación el horizonte es $H = 1$: cada tarea entrega observaciones independientes y la pérdida compara la salida del modelo con el valor objetivo \parencite[Sección~3.1]{finn2017maml}. En regresión se usa el error cuadrático medio \parencite[Ecuación~2]{finn2017maml}:
+\begin{equation}
+  \Perdida_{\Tarea_i}(f_\phi) = \sum_{\mathbf{x}^{(j)}, \mathbf{y}^{(j)} \sim \Tarea_i} \bigl\| f_\phi(\mathbf{x}^{(j)}) - \mathbf{y}^{(j)} \bigr\|_2^2,
+  \label{eq:mse}
+\end{equation}
+y en clasificación, la entropía cruzada \parencite[Ecuación~3]{finn2017maml}, donde una tarea de $N$ clases con $K$ ejemplos aporta $NK$ muestras en total. En la versión supervisada \parencite[Algoritmo~2]{finn2017maml}, el paso interno usa un conjunto $\mathcal{D}_i$ de $K$ ejemplos y el meta-objetivo se evalúa sobre otro conjunto $\mathcal{D}_i'$ de la misma tarea, premiando a las inicializaciones que generalizan a datos nuevos. Durante la prueba, todos los pasos de adaptación utilizan los mismos $K$ ejemplos \parencite[Sección~5.1]{finn2017maml}.
+
+\subsection{MAML en aprendizaje por refuerzo}\label{sec:maml-rl}
+
+En aprendizaje por refuerzo el entorno se modela como un proceso de decisión de Markov y el modelo $f_\theta$ es una política estocástica $\pi_\theta(\mathbf{a} \mid \mathbf{x})$ \parencite[Sección~3.2]{finn2017maml}. Con horizonte $H$, la pérdida de una tarea es el opuesto del retorno esperado \parencite[Ecuación~4]{finn2017maml}:
+\begin{equation}
+  \Perdida_{\Tarea_i}(f_\phi) = - \Esp_{\mathbf{x}_t, \mathbf{a}_t \sim f_\phi, q_{\Tarea_i}} \Bigl[ \sum_{t=1}^{H} R_i(\mathbf{x}_t, \mathbf{a}_t) \Bigr].
+  \label{eq:perdida-rl}
+\end{equation}
+
+Como esta pérdida depende de la dinámica desconocida del entorno, su gradiente se estima por métodos de gradiente de política. Sea $J(\theta) = -\Perdida_{\Tarea_i}(f_\theta)$ el retorno esperado; aplicando $\nabla_\theta P = P\,\nabla_\theta \log P$, las probabilidades de transición desaparecen al derivar y se obtiene:
+\begin{equation}
+  \nabla_\theta J(\theta) = \Esp\Bigl[ \sum_{t=1}^{H} \nabla_\theta \log \pi_\theta(\mathbf{a}_t \mid \mathbf{x}_t)\, \bigl( G_t - b(\mathbf{x}_t) \bigr) \Bigr],
+  \qquad G_t = \sum_{t'=t}^{H} \gamma^{\,t'-t} R_i(\mathbf{x}_{t'}, \mathbf{a}_{t'}),
+  \label{eq:reinforce}
+\end{equation}
+donde $G_t$ es el retorno acumulado con factor de descuento $\gamma$ (la Ecuación~\ref{eq:perdida-rl} corresponde a $\gamma = 1$; el código oficial usa $\gamma = 0.99$) y $b(\mathbf{x}_t)$ es una \emph{baseline} que reduce la varianza sin sesgar la esperanza. El \paper usa REINFORCE \parencite{williams1992} para los pasos internos, estimando la esperanza por Monte Carlo con $K$ trayectorias completas y ajustando la \emph{baseline} lineal de \textcite{duan2016benchmark} por separado en cada tarea e iteración \parencite[Sección~5.3]{finn2017maml}.
+
+Dado que el gradiente de política es \emph{on-policy}, el Algoritmo~3 del \paper muestrea $K$ trayectorias con $f_\theta$ para el paso interno y vuelve a muestrear trayectorias nuevas con la política adaptada $f_{\theta_i'}$ para el meta-objetivo \parencite[Sección~3.2]{finn2017maml}. Del mismo modo, en la prueba cada paso de adaptación requiere recolectar trayectorias nuevas con la política vigente \parencite[Sección~3.2 y Figura~5]{finn2017maml}.
+
+Para el lazo externo, el \paper utiliza TRPO (\emph{Trust Region Policy Optimization}) \parencite{schulman2015trpo}, que maximiza la mejora del objetivo sujetando la divergencia de Kullback-Leibler (KL) promedio entre la política nueva y la anterior \parencite[Sección~5.3]{finn2017maml}. TRPO resuelve el sistema lineal mediante gradiente conjugado, que requiere productos entre la Hessiana de la divergencia y un vector; como en MAML la política adaptada $\theta_i'(\theta)$ ya contiene un gradiente, derivar dos veces respecto de $\theta$ requeriría derivadas terceras, por lo que los productos Hessiana-vector se aproximan por diferencias finitas \parencite[Sección~5.3]{finn2017maml}.

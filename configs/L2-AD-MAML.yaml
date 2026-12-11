@@ -1,0 +1,58 @@
+spec: L2-AD-MAML
+family: L2
+task: AD
+method: maml
+seeds:
+- 0
+env:
+  horizon: 200
+  comvel: subtree
+policy:
+  hidden:
+  - 100
+  - 100
+  nonlinearity: relu
+  init_std: 1.0
+algorithm:
+  discount: 0.99
+  gae_lambda: 1.0
+  baseline_reg: 1.0e-05
+  center_advantages: true
+training:
+  iterations: 600
+  tasks: 40
+  sampling:
+    mode: budget
+    trajectories: 40
+  alpha: 0.1
+  inner_steps: 1
+  first_order: false
+  max_kl: 0.01
+  cg_iters: 10
+  cg_reg: 1.0e-05
+  backtrack_ratio: 0.8
+  max_backtracks: 15
+  hvp_base_eps: 1.0
+  evaluated_model:
+    snapshot: 575
+  checkpoint_every: 25
+  snapshot_every: 25
+  extra_snapshots:
+  - 499
+evaluation:
+  goals: 40
+  goals_seed: 2
+  steps: 3
+  sampling:
+    mode: budget
+    trajectories: 40
+  alpha_first: 0.1
+  alpha_rest_factor: 0.01
+  sampling_seed: goal
+evaluation_other:
+  family_protocol: L1
+  sampling:
+    mode: exact
+    trajectories: 40
+  alpha_rest_factor: 0.5
+published: icml_antdirec_results_maml

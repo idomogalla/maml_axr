@@ -1,0 +1,35 @@
+spec: O1-20w5s
+seeds:
+- 0
+split:
+  seed: 1
+  train: 1100
+  val: 100
+task:
+  n_way: 20
+  k_shot: 5
+model:
+  type: conv
+  filters: 64
+training:
+  iterations: 60000
+  meta_batch: 16
+  inner_steps: 5
+  alpha: 0.1
+  lr: 0.001
+  first_order: false
+  task_seed: 5
+  validation_every: 500
+  checkpoint_every: 1000
+evaluation:
+  tasks: 600
+  steps: 10
+  alpha: 0.1
+  seed: 6
+  paper_step: 5
+paper:
+  accuracy: 98.9
+  ci95: 0.2
+  source: Tabla 1 (Omniglot)
+seed: 0
+smoke: false

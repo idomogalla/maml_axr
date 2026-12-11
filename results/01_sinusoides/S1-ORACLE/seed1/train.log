@@ -1,0 +1,112 @@
+$ scripts/run_sinusoid.py --spec S1-ORACLE --seed 1
+# 2026-12-04T03:27:08.643848+00:00
+S1-ORACLE seed 1 | device cuda | 70000 iterations
+S1-ORACLE seed 1 | 1/70000 | validation pre 3.7416 post 3.7416 | 0.00 ms/it | 0:00:00 transcurrido, ~4:20:07 restante
+S1-ORACLE seed 1 | 1000/70000 | train pre 0.6287 post 0.6287 | validation pre 0.6187 post 0.6187 | 1.71 ms/it | 0:00:01 transcurrido, ~0:02:13 restante
+S1-ORACLE seed 1 | 2000/70000 | train pre 0.0572 post 0.0572 | validation pre 0.0517 post 0.0517 | 1.72 ms/it | 0:00:03 transcurrido, ~0:02:04 restante
+S1-ORACLE seed 1 | 3000/70000 | train pre 0.0154 post 0.0154 | validation pre 0.0144 post 0.0144 | 1.73 ms/it | 0:00:05 transcurrido, ~0:02:00 restante
+S1-ORACLE seed 1 | 4000/70000 | train pre 0.0116 post 0.0116 | validation pre 0.0122 post 0.0122 | 1.72 ms/it | 0:00:07 transcurrido, ~0:01:57 restante
+S1-ORACLE seed 1 | 5000/70000 | train pre 0.0115 post 0.0115 | validation pre 0.0150 post 0.0150 | 1.73 ms/it | 0:00:08 transcurrido, ~0:01:55 restante
+S1-ORACLE seed 1 | 6000/70000 | train pre 0.0103 post 0.0103 | validation pre 0.0104 post 0.0104 | 1.73 ms/it | 0:00:10 transcurrido, ~0:01:52 restante
+S1-ORACLE seed 1 | 7000/70000 | train pre 0.0093 post 0.0093 | validation pre 0.0097 post 0.0097 | 1.73 ms/it | 0:00:12 transcurrido, ~0:01:51 restante
+S1-ORACLE seed 1 | 8000/70000 | train pre 0.0093 post 0.0093 | validation pre 0.0089 post 0.0089 | 1.75 ms/it | 0:00:14 transcurrido, ~0:01:50 restante
+S1-ORACLE seed 1 | 9000/70000 | train pre 0.0084 post 0.0084 | validation pre 0.0089 post 0.0089 | 1.74 ms/it | 0:00:15 transcurrido, ~0:01:47 restante
+S1-ORACLE seed 1 | 10000/70000 | train pre 0.0080 post 0.0080 | validation pre 0.0087 post 0.0087 | 1.74 ms/it | 0:00:17 transcurrido, ~0:01:45 restante
+S1-ORACLE seed 1 | 11000/70000 | train pre 0.0080 post 0.0080 | validation pre 0.0091 post 0.0091 | 1.74 ms/it | 0:00:19 transcurrido, ~0:01:43 restante
+S1-ORACLE seed 1 | 12000/70000 | train pre 0.0079 post 0.0079 | validation pre 0.0101 post 0.0101 | 1.74 ms/it | 0:00:21 transcurrido, ~0:01:41 restante
+S1-ORACLE seed 1 | 13000/70000 | train pre 0.0077 post 0.0077 | validation pre 0.0083 post 0.0083 | 1.73 ms/it | 0:00:22 transcurrido, ~0:01:39 restante
+S1-ORACLE seed 1 | 14000/70000 | train pre 0.0076 post 0.0076 | validation pre 0.0139 post 0.0139 | 1.74 ms/it | 0:00:24 transcurrido, ~0:01:38 restante
+S1-ORACLE seed 1 | 15000/70000 | train pre 0.0075 post 0.0075 | validation pre 0.0084 post 0.0084 | 1.74 ms/it | 0:00:26 transcurrido, ~0:01:36 restante
+S1-ORACLE seed 1 | 16000/70000 | train pre 0.0072 post 0.0072 | validation pre 0.0085 post 0.0085 | 1.75 ms/it | 0:00:28 transcurrido, ~0:01:35 restante
+S1-ORACLE seed 1 | 17000/70000 | train pre 0.0070 post 0.0070 | validation pre 0.0075 post 0.0075 | 1.75 ms/it | 0:00:30 transcurrido, ~0:01:33 restante
+S1-ORACLE seed 1 | 18000/70000 | train pre 0.0068 post 0.0068 | validation pre 0.0079 post 0.0079 | 1.75 ms/it | 0:00:31 transcurrido, ~0:01:31 restante
+S1-ORACLE seed 1 | 19000/70000 | train pre 0.0063 post 0.0063 | validation pre 0.0072 post 0.0072 | 1.75 ms/it | 0:00:33 transcurrido, ~0:01:29 restante
+S1-ORACLE seed 1 | 20000/70000 | train pre 0.0067 post 0.0067 | validation pre 0.0067 post 0.0067 | 1.75 ms/it | 0:00:35 transcurrido, ~0:01:28 restante
+S1-ORACLE seed 1 | 21000/70000 | train pre 0.0068 post 0.0068 | validation pre 0.0062 post 0.0062 | 1.75 ms/it | 0:00:37 transcurrido, ~0:01:26 restante
+S1-ORACLE seed 1 | 22000/70000 | train pre 0.0058 post 0.0058 | validation pre 0.0064 post 0.0064 | 1.75 ms/it | 0:00:38 transcurrido, ~0:01:24 restante
+S1-ORACLE seed 1 | 23000/70000 | train pre 0.0057 post 0.0057 | validation pre 0.0074 post 0.0074 | 1.75 ms/it | 0:00:40 transcurrido, ~0:01:22 restante
+S1-ORACLE seed 1 | 24000/70000 | train pre 0.0052 post 0.0052 | validation pre 0.0063 post 0.0063 | 1.75 ms/it | 0:00:42 transcurrido, ~0:01:21 restante
+S1-ORACLE seed 1 | 25000/70000 | train pre 0.0053 post 0.0053 | validation pre 0.0049 post 0.0049 | 1.76 ms/it | 0:00:44 transcurrido, ~0:01:19 restante
+S1-ORACLE seed 1 | 26000/70000 | train pre 0.0051 post 0.0051 | validation pre 0.0081 post 0.0081 | 1.76 ms/it | 0:00:45 transcurrido, ~0:01:17 restante
+S1-ORACLE seed 1 | 27000/70000 | train pre 0.0049 post 0.0049 | validation pre 0.0049 post 0.0049 | 1.76 ms/it | 0:00:47 transcurrido, ~0:01:16 restante
+S1-ORACLE seed 1 | 28000/70000 | train pre 0.0052 post 0.0052 | validation pre 0.0047 post 0.0047 | 1.76 ms/it | 0:00:49 transcurrido, ~0:01:14 restante
+S1-ORACLE seed 1 | 29000/70000 | train pre 0.0049 post 0.0049 | validation pre 0.0044 post 0.0044 | 1.76 ms/it | 0:00:51 transcurrido, ~0:01:12 restante
+S1-ORACLE seed 1 | 30000/70000 | train pre 0.0044 post 0.0044 | validation pre 0.0043 post 0.0043 | 1.76 ms/it | 0:00:53 transcurrido, ~0:01:10 restante
+S1-ORACLE seed 1 | 31000/70000 | train pre 0.0047 post 0.0047 | validation pre 0.0052 post 0.0052 | 1.76 ms/it | 0:00:54 transcurrido, ~0:01:09 restante
+S1-ORACLE seed 1 | 32000/70000 | train pre 0.0046 post 0.0046 | validation pre 0.0041 post 0.0041 | 1.76 ms/it | 0:00:56 transcurrido, ~0:01:07 restante
+S1-ORACLE seed 1 | 33000/70000 | train pre 0.0038 post 0.0038 | validation pre 0.0041 post 0.0041 | 1.76 ms/it | 0:00:58 transcurrido, ~0:01:05 restante
+S1-ORACLE seed 1 | 34000/70000 | train pre 0.0036 post 0.0036 | validation pre 0.0038 post 0.0038 | 1.76 ms/it | 0:01:00 transcurrido, ~0:01:03 restante
+S1-ORACLE seed 1 | 35000/70000 | train pre 0.0047 post 0.0047 | validation pre 0.0040 post 0.0040 | 1.76 ms/it | 0:01:01 transcurrido, ~0:01:01 restante
+S1-ORACLE seed 1 | 36000/70000 | train pre 0.0045 post 0.0045 | validation pre 0.0036 post 0.0036 | 1.76 ms/it | 0:01:03 transcurrido, ~0:01:00 restante
+S1-ORACLE seed 1 | 37000/70000 | train pre 0.0044 post 0.0044 | validation pre 0.0033 post 0.0033 | 1.76 ms/it | 0:01:05 transcurrido, ~0:00:58 restante
+S1-ORACLE seed 1 | 38000/70000 | train pre 0.0036 post 0.0036 | validation pre 0.0035 post 0.0035 | 1.76 ms/it | 0:01:06 transcurrido, ~0:00:56 restante
+S1-ORACLE seed 1 | 39000/70000 | train pre 0.0039 post 0.0039 | validation pre 0.0050 post 0.0050 | 1.76 ms/it | 0:01:08 transcurrido, ~0:00:54 restante
+S1-ORACLE seed 1 | 40000/70000 | train pre 0.0037 post 0.0037 | validation pre 0.0034 post 0.0034 | 1.76 ms/it | 0:01:10 transcurrido, ~0:00:53 restante
+S1-ORACLE seed 1 | 41000/70000 | train pre 0.0037 post 0.0037 | validation pre 0.0036 post 0.0036 | 1.76 ms/it | 0:01:12 transcurrido, ~0:00:51 restante
+S1-ORACLE seed 1 | 42000/70000 | train pre 0.0040 post 0.0040 | validation pre 0.0036 post 0.0036 | 1.76 ms/it | 0:01:14 transcurrido, ~0:00:49 restante
+S1-ORACLE seed 1 | 43000/70000 | train pre 0.0037 post 0.0037 | validation pre 0.0036 post 0.0036 | 1.76 ms/it | 0:01:15 transcurrido, ~0:00:47 restante
+S1-ORACLE seed 1 | 44000/70000 | train pre 0.0039 post 0.0039 | validation pre 0.0039 post 0.0039 | 1.76 ms/it | 0:01:17 transcurrido, ~0:00:45 restante
+S1-ORACLE seed 1 | 45000/70000 | train pre 0.0034 post 0.0034 | validation pre 0.0033 post 0.0033 | 1.76 ms/it | 0:01:19 transcurrido, ~0:00:44 restante
+S1-ORACLE seed 1 | 46000/70000 | train pre 0.0036 post 0.0036 | validation pre 0.0034 post 0.0034 | 1.76 ms/it | 0:01:21 transcurrido, ~0:00:42 restante
+S1-ORACLE seed 1 | 47000/70000 | train pre 0.0040 post 0.0040 | validation pre 0.0033 post 0.0033 | 1.76 ms/it | 0:01:23 transcurrido, ~0:00:40 restante
+S1-ORACLE seed 1 | 48000/70000 | train pre 0.0037 post 0.0037 | validation pre 0.0034 post 0.0034 | 1.76 ms/it | 0:01:24 transcurrido, ~0:00:38 restante
+S1-ORACLE seed 1 | 49000/70000 | train pre 0.0038 post 0.0038 | validation pre 0.0037 post 0.0037 | 1.76 ms/it | 0:01:26 transcurrido, ~0:00:37 restante
+S1-ORACLE seed 1 | 50000/70000 | train pre 0.0034 post 0.0034 | validation pre 0.0029 post 0.0029 | 1.76 ms/it | 0:01:28 transcurrido, ~0:00:35 restante
+S1-ORACLE seed 1 | 51000/70000 | train pre 0.0034 post 0.0034 | validation pre 0.0030 post 0.0030 | 1.76 ms/it | 0:01:30 transcurrido, ~0:00:33 restante
+S1-ORACLE seed 1 | 52000/70000 | train pre 0.0036 post 0.0036 | validation pre 0.0036 post 0.0036 | 1.76 ms/it | 0:01:31 transcurrido, ~0:00:31 restante
+S1-ORACLE seed 1 | 53000/70000 | train pre 0.0041 post 0.0041 | validation pre 0.0032 post 0.0032 | 1.76 ms/it | 0:01:33 transcurrido, ~0:00:29 restante
+S1-ORACLE seed 1 | 54000/70000 | train pre 0.0033 post 0.0033 | validation pre 0.0030 post 0.0030 | 1.76 ms/it | 0:01:35 transcurrido, ~0:00:28 restante
+S1-ORACLE seed 1 | 55000/70000 | train pre 0.0037 post 0.0037 | validation pre 0.0033 post 0.0033 | 1.76 ms/it | 0:01:37 transcurrido, ~0:00:26 restante
+S1-ORACLE seed 1 | 56000/70000 | train pre 0.0032 post 0.0032 | validation pre 0.0035 post 0.0035 | 1.76 ms/it | 0:01:38 transcurrido, ~0:00:24 restante
+S1-ORACLE seed 1 | 57000/70000 | train pre 0.0031 post 0.0031 | validation pre 0.0030 post 0.0030 | 1.76 ms/it | 0:01:40 transcurrido, ~0:00:22 restante
+S1-ORACLE seed 1 | 58000/70000 | train pre 0.0034 post 0.0034 | validation pre 0.0031 post 0.0031 | 1.76 ms/it | 0:01:42 transcurrido, ~0:00:21 restante
+S1-ORACLE seed 1 | 59000/70000 | train pre 0.0032 post 0.0032 | validation pre 0.0029 post 0.0029 | 1.76 ms/it | 0:01:44 transcurrido, ~0:00:19 restante
+S1-ORACLE seed 1 | 60000/70000 | train pre 0.0032 post 0.0032 | validation pre 0.0028 post 0.0028 | 1.76 ms/it | 0:01:45 transcurrido, ~0:00:17 restante
+S1-ORACLE seed 1 | 61000/70000 | train pre 0.0035 post 0.0035 | validation pre 0.0036 post 0.0036 | 1.76 ms/it | 0:01:47 transcurrido, ~0:00:15 restante
+S1-ORACLE seed 1 | 62000/70000 | train pre 0.0031 post 0.0031 | validation pre 0.0030 post 0.0030 | 1.76 ms/it | 0:01:49 transcurrido, ~0:00:14 restante
+S1-ORACLE seed 1 | 63000/70000 | train pre 0.0031 post 0.0031 | validation pre 0.0025 post 0.0025 | 1.76 ms/it | 0:01:51 transcurrido, ~0:00:12 restante
+S1-ORACLE seed 1 | 64000/70000 | train pre 0.0036 post 0.0036 | validation pre 0.0026 post 0.0026 | 1.76 ms/it | 0:01:53 transcurrido, ~0:00:10 restante
+S1-ORACLE seed 1 | 65000/70000 | train pre 0.0029 post 0.0029 | validation pre 0.0028 post 0.0028 | 1.76 ms/it | 0:01:54 transcurrido, ~0:00:08 restante
+S1-ORACLE seed 1 | 66000/70000 | train pre 0.0032 post 0.0032 | validation pre 0.0041 post 0.0041 | 1.76 ms/it | 0:01:56 transcurrido, ~0:00:07 restante
+S1-ORACLE seed 1 | 67000/70000 | train pre 0.0030 post 0.0030 | validation pre 0.0036 post 0.0036 | 1.76 ms/it | 0:01:58 transcurrido, ~0:00:05 restante
+S1-ORACLE seed 1 | 68000/70000 | train pre 0.0031 post 0.0031 | validation pre 0.0026 post 0.0026 | 1.76 ms/it | 0:02:00 transcurrido, ~0:00:03 restante
+S1-ORACLE seed 1 | 69000/70000 | train pre 0.0030 post 0.0030 | validation pre 0.0026 post 0.0026 | 1.76 ms/it | 0:02:01 transcurrido, ~0:00:01 restante
+S1-ORACLE seed 1 | 70000/70000 | train pre 0.0029 post 0.0029 | validation pre 0.0026 post 0.0026 | 1.76 ms/it | 0:02:03 transcurrido, ~0:00:00 restante
+Evaluando el último modelo...
+Evaluación de S1-ORACLE seed 1:
+[oficial] K = 5: media paso 1/5/10 = 0.5551/4462617326461530481604165632.0000/nan | mediana = 0.0525/10.0359/nan | tareas con subida > 10% 599/600, rebote > 2x 597, no finitas 3
+   AVISO no finito: tarea 2, A = 4.394, fase = 2.810, MSE por paso [0.004, 0.316, 182.886, 253502208.0, 31103156.0, 2.6775703109918025e+30, 1.0891944970860944e+27, inf, inf, inf, inf]
+   AVISO no finito: tarea 564, A = 2.013, fase = 2.626, MSE por paso [0.003, 0.088, 12.825, 175.387, 14.087, 226.834, 2583.801, 5487929.0, 1040.785, inf, nan]
+   AVISO no finito: tarea 168, A = 1.435, fase = 1.881, MSE por paso [0.005, 0.07, 5.085, 214.27, 374.109, 152719088.0, 593840256.0, 3.303013675224269e+17, inf, inf, inf]
+   rebote: tarea 577, A = 4.769, fase = 3.065, MSE por paso [0.003, 0.154, 317.169, 17541.051, 2954570760192.0, 8.488511579177403e+22, 2.151945436470064e+36, 8.60777775971333e+32, 8.266909422471051e+32, 7.939540047644655e+32, 7.62513422616715e+32]
+   rebote: tarea 110, A = 3.533, fase = 2.923, MSE por paso [0.001, 0.069, 32.798, 282.281, 373703.094, 95289008128.0, 7.256765484322532e+20, 4.523397602914847e+31, 1.8093444947660142e+28, 1.7376945073638366e+28, 1.6688818358037291e+28]
+[oficial] K = 10: media paso 1/5/10 = 0.2951/46624640693447507968.0000/nan | mediana = 0.0420/11.5139/nan | tareas con subida > 10% 600/600, rebote > 2x 600, no finitas 4
+   AVISO no finito: tarea 246, A = 3.778, fase = 0.980, MSE por paso [0.001, 0.025, 8.811, 379.999, 2986.181, 22663314.0, 2.962027995330305e+24, inf, inf, inf, inf]
+   AVISO no finito: tarea 408, A = 1.343, fase = 2.168, MSE por paso [0.001, 0.004, 0.017, 0.111, 5.088, 60.736, 280.239, 6566.297, 566016.75, 28957128704.0, inf]
+   AVISO no finito: tarea 519, A = 3.326, fase = 1.821, MSE por paso [0.003, 0.21, 1.743, 67.176, 627.92, 198943.219, 207307136.0, 7.545232519357006e+18, inf, nan, nan]
+   AVISO no finito: tarea 272, A = 0.255, fase = 2.948, MSE por paso [0.002, 0.004, 0.029, 3.215, 86.178, 794.61, 59583.512, 1025138163712.0, inf, inf, nan]
+   rebote: tarea 414, A = 1.536, fase = 2.024, MSE por paso [0.002, 0.047, 4.324, 127.744, 147.804, 1168657.0, 2654649.0, 3.346679286582514e+23, 2.1709973198865013e+20, 8.04070441094099e+31, 6.433295915659359e+28]
+[oficial] K = 20: media paso 1/5/10 = 0.2334/10386524.3940/nan | mediana = 0.0311/13.2374/nan | tareas con subida > 10% 600/600, rebote > 2x 599, no finitas 3
+   AVISO no finito: tarea 306, A = 4.659, fase = 1.632, MSE por paso [0.002, 0.07, 8.179, 42.018, 31.256, 323.113, 8076.509, 39525052416.0, 2.5825215407391513e+30, inf, nan]
+   AVISO no finito: tarea 66, A = 3.933, fase = 1.712, MSE por paso [0.005, 0.515, 78.204, 214.239, 109532.0, 13963011.0, 9.341523072358915e+22, 8.300797043108973e+22, inf, nan, nan]
+   AVISO no finito: tarea 427, A = 3.509, fase = 0.665, MSE por paso [0.001, 0.011, 0.375, 39.704, 180.892, 55.823, 4259.174, 21374.262, 6476503973888.0, 3.145760491427594e+18, inf]
+   rebote: tarea 275, A = 4.160, fase = 2.697, MSE por paso [0.002, 0.008, 0.692, 53.14, 945.973, 31390.318, 228280008704.0, 2.2567560250751692e+22, 2.2222528247978722e+36, 8.889009882988084e+32, 8.537004727667384e+32]
+   rebote: tarea 17, A = 4.399, fase = 1.406, MSE por paso [0.002, 0.119, 30.382, 1091.754, 23617.951, 165928.859, 2944686754889728.0, 1.1318430470829984e+30, 4.527371116354802e+26, 4.3480875796373005e+26, 4.175903087909125e+26]
+[grilla] K = 5: media paso 1/5/10 = 0.3148/149414014453931074732353912832.0000/nan | mediana = 0.0648/11.2326/nan | tareas con subida > 10% 999/1000, rebote > 2x 996, no finitas 9
+   AVISO no finito: tarea 967, A = 4.204, fase = 2.533, MSE por paso [0.003, 0.553, 41.484, 226.982, 721.825, 17276139520.0, 326162496.0, inf, 4.511078261956711e+34, 4.332440048055721e+34, 4.160875423539207e+34]
+   AVISO no finito: tarea 605, A = 1.220, fase = 2.411, MSE por paso [0.003, 0.396, 14.003, 7.879, 16.699, 138.842, 666.891, 3004.185, 206752.031, 445011525632.0, inf]
+   AVISO no finito: tarea 600, A = 1.005, fase = 2.299, MSE por paso [0.003, 0.055, 0.658, 5.748, 18.428, 76.254, 417.469, 168464.016, 409024969310208.0, 3.091350168966634e+19, inf]
+   AVISO no finito: tarea 567, A = 4.747, fase = 1.940, MSE por paso [0.002, 2.587, 231.0, 9951923.0, 416162880.0, 1.4941401445391942e+32, inf, inf, inf, inf, inf]
+   AVISO no finito: tarea 952, A = 3.527, fase = 0.218, MSE por paso [0.003, 0.734, 111.22, 586.091, 5544.065, 895874752.0, 7.47562420154472e+25, 2.595841172549663e+34, inf, 4.787009257601714e+30, 4.597443946688497e+30]
+[grilla] K = 10: media paso 1/5/10 = 0.2494/527847064.8010/nan | mediana = 0.0427/12.3733/nan | tareas con subida > 10% 999/1000, rebote > 2x 998, no finitas 6
+   AVISO no finito: tarea 25, A = 3.726, fase = 1.331, MSE por paso [0.004, 0.113, 19.279, 110.098, 75.903, 26080.432, 38793076.0, 886696266694656.0, inf, nan, nan]
+   AVISO no finito: tarea 919, A = 2.667, fase = 2.489, MSE por paso [0.002, 0.012, 0.067, 3.837, 157.285, 433.938, 6334.602, 766244.375, 1132401786880.0, 41914640.0, inf]
+   AVISO no finito: tarea 501, A = 4.363, fase = 1.842, MSE por paso [0.003, 0.418, 20.927, 220.083, 3011.007, 48596356.0, 1.2222797127974927e+27, 4.936403838184115e+23, inf, inf, inf]
+   AVISO no finito: tarea 385, A = 4.669, fase = 0.191, MSE por paso [0.002, 0.419, 280.881, 9359.84, 707.079, 485703024640.0, 3.719284061321057e+23, inf, nan, nan, nan]
+   AVISO no finito: tarea 779, A = 4.078, fase = 0.294, MSE por paso [0.003, 0.074, 13.547, 1094.094, 25843.83, 19522279424.0, 1396108820480.0, inf, nan, nan, nan]
+[grilla] K = 20: media paso 1/5/10 = 0.1978/3294260580.5299/nan | mediana = 0.0265/13.6312/nan | tareas con subida > 10% 999/1000, rebote > 2x 999, no finitas 6
+   AVISO no finito: tarea 567, A = 4.747, fase = 1.940, MSE por paso [0.002, 0.099, 12.131, 117.757, 2210.373, 54004392.0, 1.9231553882796497e+25, inf, inf, nan, nan]
+   AVISO no finito: tarea 430, A = 4.791, fase = 2.830, MSE por paso [0.003, 0.165, 4.533, 97.224, 25837.725, 3291548483584.0, inf, inf, nan, nan, nan]
+   AVISO no finito: tarea 607, A = 2.491, fase = 1.784, MSE por paso [0.002, 0.045, 4.894, 232.459, 71.007, 4174.625, 2491.942, 15850104.0, 3.6041427658788045e+18, inf, nan]
+   AVISO no finito: tarea 329, A = 4.816, fase = 1.890, MSE por paso [0.003, 0.078, 27.25, 133.581, 844.678, 2980.507, 25466365952.0, 1.2028294105149483e+21, inf, inf, nan]
+   AVISO no finito: tarea 279, A = 4.364, fase = 0.822, MSE por paso [0.002, 0.091, 24.039, 756.555, 12405.058, 12468416.0, 1.13711286110846e+24, inf, inf, inf, inf]

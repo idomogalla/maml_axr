@@ -1,0 +1,24 @@
+% 06_locomocion.tex — planteo y diseño experimental de locomoción simulada (L1 y L2).
+% Los resultados figuran exclusivamente en la Sección 7.4.
+\section{Aprendizaje por refuerzo: locomoción simulada}\label{sec:locomocion}
+
+Para evaluar la escalabilidad de MAML en control continuo de mayor dimensión, el \paper lo aplica a dos robots simulados en MuJoCo \parencite{todorov2012mujoco}: un guepardo plano (\emph{Half-Cheetah}, 20 observaciones y 6 acciones) y un cuadrúpedo tridimensional (\emph{Ant}, 125 observaciones y 8 acciones) \parencite[Sección~5.3]{finn2017maml}. Cada robot enfrenta dos familias de tareas con horizonte $H = 200$ (el cuadrúpedo termina antes si el estado deja de ser finito o la altura del torso sale de $[0.2;\, 1.0]$).
+
+Para identificar los cuatro entornos de forma compacta se utilizan siglas formadas por el robot (\corrida{C} de \emph{Cheetah} y \corrida{A} de \emph{Ant}) y el tipo de meta (\corrida{V} de velocidad y \corrida{D} de dirección):
+\begin{itemize}
+  \item \emph{Tareas de velocidad} (\corrida{CV} para el guepardo en $[0;\, 2]$ y \corrida{AV} para el cuadrúpedo en $[0;\, 3]$): la recompensa es menos el error absoluto respecto de la velocidad objetivo.
+  \item \emph{Tareas de dirección} (\corrida{CD} para el guepardo y \corrida{AD} para el cuadrúpedo): el agente debe correr hacia adelante o hacia atrás ($+1$ o $-1$), con recompensa igual a la velocidad en esa dirección.
+\end{itemize}
+
+La política mantiene la arquitectura de $100 \times 100$ neuronas ReLU, entrenada con $\alpha = 0.1$, 40 tareas por iteración, 20 trayectorias por paso (40 en \corrida{AD}) y hasta 500 iteraciones, y adaptada en prueba con tamaño de paso $\alpha_1 = 0.1$ en el primer gradiente y $0.05$ en los siguientes \parencite[Sección~5.3 y Apéndice~A.2]{finn2017maml}, sobre las 40 metas fijas del código oficial. La Figura~5 del \paper grafica el retorno en los pasos 0 a 3 (omitiendo la política al azar en velocidad por caer debajo de $-200$ en \corrida{CV} y $-25$ en \corrida{AV}), y la Tabla~5 del \paper \parencite[Apéndice~C.2]{finn2017maml} informa los valores de MAML y del método con vector de contexto en \corrida{CD}.
+
+Al igual que en navegación 2D, los datos publicados coinciden exactamente con la Tabla~5 del \paper y con las cotas del epígrafe, y el método con vector de contexto no se replicó por falta de especificación (sus cifras del \paper se incluyen como referencia en la Sección~\ref{sec:res-locomocion}). Dado que el código oficial depende de MuJoCo~1.31 y rllab, se cargaron los archivos XML originales de definición física de los robots sin modificaciones sobre MuJoCo~4.1.0 y entornos de Gymnasium traducidos del código oficial.
+
+Al contrastar el \paper con el código oficial surgieron varias diferencias, entre ellas los costos de control y contacto en la recompensa, el presupuesto de transiciones, la cantidad de iteraciones y \emph{checkpoints} evaluados, la reducción del tamaño de paso de prueba a $0.01\,\alpha_1$ en \corrida{AD} y el hecho de que el preentrenado del código oficial entrena sobre 1 meta fija en el guepardo u 8 metas fijas en el cuadrúpedo.
+
+Para separar sus efectos se diseñaron dos familias completas de corridas (32 configuraciones en total, semilla 0, ejecutadas en Google Colab con GPU NVIDIA L4 y 11 procesos paralelos de física), identificadas con el prefijo \corrida{L} de locomoción:
+\begin{itemize}
+  \item \emph{Familia \corrida{L1} (especificación del \paper):} recompensa pura de velocidad (con bono positivo $+1.0$ en \corrida{AV}), trayectorias exactas, 500 iteraciones, mejor \emph{checkpoint} y preentrenado con una meta nueva por episodio.
+  \item \emph{Familia \corrida{L2} (especificación del código oficial):} recompensa completa del código oficial, presupuesto de transiciones, hiperparámetros y \emph{checkpoints} exactos del código oficial (iteraciones 475 en \corrida{CV}, 100 en \corrida{CD}, 375 en \corrida{AV} y 575 en \corrida{AD}) y preentrenado con 1 u 8 metas fijas.
+\end{itemize}
+Las corridas individuales se nombran combinando familia, entorno y método (por ejemplo, \corrida{L2-CD-MAML} o \corrida{L2-CD-PRE} para el modelo preentrenado). Además, sobre las mismas trayectorias de prueba se recalculó el retorno en la escala de la otra familia, se ejecutaron evaluaciones cruzadas de hiperparámetros (como el factor de tamaño de paso en \corrida{AD}) y se diseñó una prueba de perturbación numérica ($10^{-12}$ en la altura inicial del torso) para acotar el efecto del redondeo. Los resultados de ambas familias y sus controles se presentan en la Sección~\ref{sec:res-locomocion}.

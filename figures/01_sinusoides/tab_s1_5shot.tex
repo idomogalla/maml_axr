@@ -1,0 +1,60 @@
+% K = 5; media $\pm$ IC 95\%. diverge (n/N): n tareas de N con MSE no finito o > 100 en ese paso;
+% en la fila de la media, cuántas corridas o semillas tienen alguna tarea que diverge.
+\begin{tabular}{lllrrr}
+\hline
+Método & Fuente & Corrida & 1 paso & 5 pasos & 10 pasos \\
+\hline
+MAML & paper (Tabla 2) &  & 0.67 & 0.38 & 0.35 \\
+Preentrenado & paper (Tabla 2) &  & 2.41 & 2.23 & 2.19 \\
+\hline
+MAML & código de los autores, protocolo oficial & corrida 0 & $0.651 \pm 0.069$ & diverge (3/600) & diverge (3/600) \\
+MAML & código de los autores, protocolo oficial & corrida 1 & $0.769 \pm 0.089$ & diverge (1/600) & diverge (3/600) \\
+MAML & código de los autores, protocolo oficial & corrida 2 & $0.664 \pm 0.071$ & diverge (1/600) & diverge (1/600) \\
+MAML & código de los autores, protocolo oficial & media de 3 corridas (IC entre corridas) & $0.694 \pm 0.161$ & diverge (3/3 corridas) & diverge (3/3 corridas) \\
+FOMAML & código de los autores, protocolo oficial & corrida 0 & $1.043 \pm 0.120$ & $0.622 \pm 0.164$ & $0.491 \pm 0.084$ \\
+FOMAML & código de los autores, protocolo oficial & corrida 1 & $0.947 \pm 0.104$ & $0.544 \pm 0.145$ & $0.511 \pm 0.125$ \\
+FOMAML & código de los autores, protocolo oficial & corrida 2 & $0.824 \pm 0.088$ & $0.556 \pm 0.138$ & $0.477 \pm 0.106$ \\
+FOMAML & código de los autores, protocolo oficial & media de 3 corridas (IC entre corridas) & $0.938 \pm 0.273$ & $0.574 \pm 0.105$ & $0.493 \pm 0.043$ \\
+Oráculo & código de los autores, protocolo oficial & corrida 0 & $0.270 \pm 0.095$ & diverge (121/600) & diverge (36/600) \\
+Oráculo & código de los autores, protocolo oficial & corrida 1 & $0.443 \pm 0.114$ & diverge (106/600) & diverge (29/600) \\
+Oráculo & código de los autores, protocolo oficial & corrida 2 & $1.053 \pm 0.231$ & diverge (78/600) & diverge (44/600) \\
+Oráculo & código de los autores, protocolo oficial & media de 3 corridas (IC entre corridas) & $0.589 \pm 1.022$ & diverge (3/3 corridas) & diverge (3/3 corridas) \\
+Preentrenado & código de los autores, protocolo oficial & corrida 0 & $2.445 \pm 0.223$ & $2.306 \pm 0.233$ & $2.258 \pm 0.238$ \\
+Preentrenado & código de los autores, protocolo oficial & corrida 1 & $2.403 \pm 0.213$ & $2.263 \pm 0.232$ & $2.233 \pm 0.239$ \\
+Preentrenado & código de los autores, protocolo oficial & corrida 2 & $2.399 \pm 0.215$ & $2.253 \pm 0.224$ & $2.237 \pm 0.236$ \\
+Preentrenado & código de los autores, protocolo oficial & media de 3 corridas (IC entre corridas) & $2.416 \pm 0.063$ & $2.274 \pm 0.071$ & $2.243 \pm 0.033$ \\
+MAML & nuestra traducción, protocolo oficial & semilla 0 & $0.656 \pm 0.071$ & $0.436 \pm 0.089$ & $0.401 \pm 0.095$ \\
+MAML & nuestra traducción, protocolo oficial & semilla 1 & $0.671 \pm 0.072$ & diverge (9/600) & diverge (13/600) \\
+MAML & nuestra traducción, protocolo oficial & semilla 2 & $0.628 \pm 0.067$ & diverge (1/600) & diverge (3/600) \\
+MAML & nuestra traducción, protocolo oficial & media de 3 semillas (IC entre semillas) & $0.652 \pm 0.054$ & diverge (2/3 semillas) & diverge (2/3 semillas) \\
+FOMAML & nuestra traducción, protocolo oficial & semilla 0 & $0.982 \pm 0.106$ & $0.564 \pm 0.100$ & $0.502 \pm 0.107$ \\
+FOMAML & nuestra traducción, protocolo oficial & semilla 1 & $0.968 \pm 0.094$ & diverge (1/600) & diverge (1/600) \\
+FOMAML & nuestra traducción, protocolo oficial & semilla 2 & $1.189 \pm 0.120$ & $0.618 \pm 0.078$ & $0.582 \pm 0.075$ \\
+FOMAML & nuestra traducción, protocolo oficial & media de 3 semillas (IC entre semillas) & $1.047 \pm 0.308$ & diverge (1/3 semillas) & diverge (1/3 semillas) \\
+Oráculo & nuestra traducción, protocolo oficial & semilla 0 & $0.324 \pm 0.085$ & diverge (16/600) & diverge (12/600) \\
+Oráculo & nuestra traducción, protocolo oficial & semilla 1 & $0.555 \pm 0.214$ & diverge (98/600) & diverge (40/600) \\
+Oráculo & nuestra traducción, protocolo oficial & semilla 2 & $0.972 \pm 0.223$ & diverge (56/600) & diverge (32/600) \\
+Oráculo & nuestra traducción, protocolo oficial & media de 3 semillas (IC entre semillas) & $0.617 \pm 0.816$ & diverge (3/3 semillas) & diverge (3/3 semillas) \\
+Preentrenado & nuestra traducción, protocolo oficial & semilla 0 & $2.355 \pm 0.208$ & $2.161 \pm 0.211$ & $2.120 \pm 0.221$ \\
+Preentrenado & nuestra traducción, protocolo oficial & semilla 1 & $2.542 \pm 0.228$ & $2.429 \pm 0.240$ & $2.396 \pm 0.250$ \\
+Preentrenado & nuestra traducción, protocolo oficial & semilla 2 & $2.360 \pm 0.206$ & $2.131 \pm 0.207$ & $2.088 \pm 0.216$ \\
+Preentrenado & nuestra traducción, protocolo oficial & media de 3 semillas (IC entre semillas) & $2.419 \pm 0.265$ & $2.241 \pm 0.408$ & $2.201 \pm 0.421$ \\
+\hline
+MAML & nuestra traducción, grilla & semilla 0 & $0.634 \pm 0.042$ & $0.406 \pm 0.044$ & diverge (1/1000) \\
+MAML & nuestra traducción, grilla & semilla 1 & $0.643 \pm 0.043$ & diverge (5/1000) & diverge (7/1000) \\
+MAML & nuestra traducción, grilla & semilla 2 & $0.617 \pm 0.042$ & $0.389 \pm 0.041$ & $0.324 \pm 0.033$ \\
+MAML & nuestra traducción, grilla & media de 3 semillas (IC entre semillas) & $0.631 \pm 0.032$ & diverge (1/3 semillas) & diverge (2/3 semillas) \\
+FOMAML & nuestra traducción, grilla & semilla 0 & $1.015 \pm 0.075$ & $0.572 \pm 0.057$ & $0.516 \pm 0.053$ \\
+FOMAML & nuestra traducción, grilla & semilla 1 & $1.015 \pm 0.074$ & $0.548 \pm 0.054$ & $0.498 \pm 0.049$ \\
+FOMAML & nuestra traducción, grilla & semilla 2 & $1.077 \pm 0.074$ & $0.543 \pm 0.047$ & $0.510 \pm 0.045$ \\
+FOMAML & nuestra traducción, grilla & media de 3 semillas (IC entre semillas) & $1.036 \pm 0.089$ & $0.554 \pm 0.038$ & $0.508 \pm 0.023$ \\
+Oráculo & nuestra traducción, grilla & semilla 0 & $0.293 \pm 0.048$ & diverge (58/1000) & diverge (22/1000) \\
+Oráculo & nuestra traducción, grilla & semilla 1 & $0.315 \pm 0.053$ & diverge (162/1000) & diverge (69/1000) \\
+Oráculo & nuestra traducción, grilla & semilla 2 & $0.884 \pm 0.128$ & diverge (102/1000) & diverge (59/1000) \\
+Oráculo & nuestra traducción, grilla & media de 3 semillas (IC entre semillas) & $0.497 \pm 0.832$ & diverge (3/3 semillas) & diverge (3/3 semillas) \\
+Preentrenado & nuestra traducción, grilla & semilla 0 & $2.380 \pm 0.146$ & $2.142 \pm 0.136$ & $2.093 \pm 0.139$ \\
+Preentrenado & nuestra traducción, grilla & semilla 1 & $2.538 \pm 0.157$ & $2.358 \pm 0.151$ & $2.326 \pm 0.154$ \\
+Preentrenado & nuestra traducción, grilla & semilla 2 & $2.389 \pm 0.146$ & $2.149 \pm 0.138$ & $2.095 \pm 0.140$ \\
+Preentrenado & nuestra traducción, grilla & media de 3 semillas (IC entre semillas) & $2.436 \pm 0.220$ & $2.216 \pm 0.304$ & $2.171 \pm 0.333$ \\
+\hline
+\end{tabular}

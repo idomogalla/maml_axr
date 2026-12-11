@@ -1,0 +1,33 @@
+spec: N0-SANITY-N1
+seeds:
+- 0
+method: sanity
+env:
+  reward: dist2
+  termination: paper
+  radius: 0.01
+  action_bound: 0.1
+  goal_range: 0.5
+  horizon: 100
+policy:
+  hidden:
+  - 100
+  - 100
+  nonlinearity: relu
+  init_std: 1.0
+algorithm:
+  discount: 0.99
+  gae_lambda: 1.0
+  baseline_reg: 1.0e-05
+  center_advantages: true
+training:
+  goal:
+  - 0.3
+  - -0.2
+  iterations: 200
+  trajectories: 20
+  optimizer: adam
+  lr: 0.01
+  gate_window: 20
+  gate_improvement: 0.5
+evaluation: null

@@ -1,0 +1,41 @@
+# Entorno virtual y cachés de Python / Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Pruebas rápidas (--smoke), diagnósticos locales y logs de MuJoCo
+results/smoke/
+results/01_sinusoides/smoke/
+results/01_sinusoides/oficial_tf1/smoke/
+results/diagnosticos/
+figures/smoke/
+figures/01_sinusoides/smoke/
+MUJOCO_LOG.TXT
+
+# LaTeX (el PDF final versionado está en entrega/Monografia_MAML.pdf)
+informe/build/
+informe/main.pdf
+informe/*.aux
+informe/*.log
+informe/*.out
+informe/*.toc
+informe/*.fls
+informe/*.fdb_latexmk
+informe/*.synctex.gz
+informe/*.bbl
+informe/*.blg
+informe/*.bcf
+informe/*.run.xml
+informe/*.pen
+informe/*-SAVE-ERROR
+
+# Quarto (archivos intermedios de renderizado; maml.html es autocontenido)
+.quarto/
+presentacion/*_files/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

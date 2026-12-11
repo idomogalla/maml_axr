@@ -1,0 +1,83 @@
+% preambulo.tex — paquetes, formato y macros de la monografía.
+% Se carga desde main.tex.
+
+% --- Idioma y codificación ---------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+% es-tabla: "Tabla" en lugar de "Cuadro"; es-noquoting: evita que < y > sean atajos.
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% --- Página -------------------------------------------------------------------
+\usepackage[a4paper,margin=2.5cm,headheight=15pt]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\parskip}{0.4em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% --- Matemática ---------------------------------------------------------------
+\usepackage{amsmath,amssymb,amsthm,bm}
+% Separador decimal: coma. En modo matemático babel (spanish)
+% convierte el punto entre dígitos en coma: $0.67$ -> 0,67 (así las tablas de
+% ../figures/ quedan con coma sin editarlas). En texto usar \num{0.67} (siunitx).
+% icomma evita el espacio después de la coma si se escribe $0,67$.
+\usepackage{icomma}
+\usepackage[output-decimal-marker={,},group-separator={\,},group-minimum-digits=4,
+            separate-uncertainty=true,detect-all]{siunitx}
+
+% --- Figuras, tablas y algoritmos ---------------------------------------------
+\usepackage{graphicx}
+\graphicspath{{../figures/}}
+\usepackage{booktabs,array,multirow,tabularx}
+\usepackage{float}
+\usepackage[section]{placeins}
+\usepackage[labelfont=bf,font=small,format=hang]{caption}
+\usepackage{subcaption}
+\usepackage[ruled,vlined,linesnumbered,spanish]{algorithm2e}
+\SetAlgorithmName{Algoritmo}{algoritmo}{Lista de algoritmos}
+\SetKwInput{KwIn}{Entrada}
+\SetKwInput{KwOut}{Salida}
+\SetKwInput{KwRequire}{Requiere}
+\SetKwFor{While}{mientras}{hacer}{fin}
+\SetKwFor{For}{para}{hacer}{fin}
+\SetKwFor{ForAll}{para cada}{hacer}{fin}
+\SetKwIF{If}{ElseIf}{Else}{si}{entonces}{sino si}{sino}{fin}
+\SetKw{Return}{devolver}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+% --- Bibliografía (biblatex + biber) ------------------------------------------
+\usepackage[spanish=spanish]{csquotes}
+\usepackage[backend=biber,style=authoryear,maxcitenames=2,maxbibnames=10,
+            uniquelist=false,uniquename=init,dashed=false,giveninits=true,doi=false,url=true,
+            isbn=false]{biblatex}
+\addbibresource{bibliografia.bib}
+\DeclareDelimFormat{nameyeardelim}{\addcomma\space}
+
+% --- Enlaces internos ---------------------------------------------------------
+\usepackage[hidelinks,pdfusetitle]{hyperref}
+\usepackage{bookmark}
+
+% --- Macros propias -----------------------------------------------------------
+
+% xspace deja el espacio que sigue a las macros de texto (\paper, \papers).
+\usepackage{xspace}
+
+% Anglicismos frecuentes, siempre en cursiva.
+\newcommand{\paper}{\emph{paper}\xspace}
+\newcommand{\papers}{\emph{papers}\xspace}
+
+% Identificadores de corrida y de spec (S1-MAML, N2-PRE, E9-N2-100IT, ...).
+\newcommand{\corrida}[1]{\texttt{#1}}
+
+% Notación de MAML (Finn et al., 2017, Sección 2.2).
+\newcommand{\Tarea}{\mathcal{T}}
+\newcommand{\Perdida}{\mathcal{L}}
+\newcommand{\Esp}{\mathbb{E}}

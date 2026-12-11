@@ -1,0 +1,44 @@
+spec: S1-FOMAML
+seeds:
+- 0
+- 1
+- 2
+task:
+  amplitude:
+  - 0.1
+  - 5.0
+  phase:
+  - 0.0
+  - 3.141592653589793
+  x:
+  - -5.0
+  - 5.0
+model:
+  inputs: 1
+  hidden:
+  - 40
+  - 40
+  init: official
+  oracle: false
+training:
+  iterations: 70000
+  tasks: 25
+  support_points: 10
+  query_points: 10
+  optimizer: Adam
+  lr: 0.001
+  inner_steps: 1
+  alpha: 0.01
+  first_order: true
+evaluation:
+  seed: 1234
+  tasks: 1000
+  grid_points: 100
+  steps: 10
+  alpha_by_k:
+    5: 0.01
+    10: 0.01
+    20: 0.01
+seed: 2
+smoke: false
+validation_seed: 1235

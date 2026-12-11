@@ -1,0 +1,277 @@
+{
+  "spec": "N1-ORACLE",
+  "seed": 0,
+  "modelo_evaluado": "last",
+  "std_politica": [
+    0.3254696726799011,
+    0.4172145426273346
+  ],
+  "recompensa": "dist2",
+  "terminacion": "paper",
+  "alpha_test": [
+    0.0,
+    0.0
+  ],
+  "oraculo": true,
+  "horizonte": 100,
+  "segundos": {
+    "id": 0.07439429999794811,
+    "ood": 0.06851470001856796
+  },
+  "protocolo": {
+    "env": {
+      "reward": "dist2",
+      "termination": "paper",
+      "radius": 0.01,
+      "action_bound": 0.1,
+      "goal_range": 0.5,
+      "horizon": 100
+    },
+    "policy": {
+      "hidden": [
+        100,
+        100
+      ],
+      "nonlinearity": "relu",
+      "init_std": 1.0
+    },
+    "algorithm": {
+      "discount": 0.99,
+      "gae_lambda": 1.0,
+      "baseline_reg": 1e-05,
+      "center_advantages": true
+    },
+    "evaluation": {
+      "goals": 40,
+      "goals_seed": 1,
+      "trajectories": 40,
+      "steps": 0,
+      "alpha_first": 0.0,
+      "alpha_rest": 0.0,
+      "seed": 4,
+      "figure_goal": 6
+    },
+    "evaluated_model": "last",
+    "goals": {
+      "count": 40,
+      "seed": 1,
+      "inner": 0.5,
+      "outer": 1.0
+    },
+    "figure_goal_id": 6,
+    "figure_goal_ood": 0,
+    "smoke": false
+  },
+  "resumen": {
+    "principal": {
+      "id": {
+        "goals": 40,
+        "retorno_media": [
+          -0.22904621140682502
+        ],
+        "retorno_ic95": [
+          0.033424421826027596
+        ],
+        "retorno_mediana": [
+          -0.22296535565293527
+        ],
+        "rel_mediana": [
+          0.013124881511622735
+        ],
+        "rel_p25": [
+          0.011890021830671537
+        ],
+        "rel_p75": [
+          0.014951766471791236
+        ],
+        "rel_agregado": [
+          0.01290218291572835
+        ],
+        "rel_media_aux": [
+          0.01697123942184456
+        ],
+        "rel_ic95_aux": [
+          0.00498006751593
+        ],
+        "dist_final_mediana": [
+          0.008527070473995762
+        ],
+        "dist_final_p25": [
+          0.007022218209311081
+        ],
+        "dist_final_p75": [
+          0.009099467341425756
+        ],
+        "dist_final_media": [
+          0.008552549318805098
+        ],
+        "dist_final_ic95": [
+          0.0006139118919019984
+        ],
+        "fraccion_termina_env": [
+          0.9550000000000001
+        ],
+        "fraccion_llega_001": [
+          0.9550000000000001
+        ]
+      },
+      "ood": {
+        "goals": 40,
+        "retorno_media": [
+          -2.195424852979618
+        ],
+        "retorno_ic95": [
+          0.43205848351660386
+        ],
+        "retorno_mediana": [
+          -1.8025404477267077
+        ],
+        "rel_mediana": [
+          0.023026476609974783
+        ],
+        "rel_p25": [
+          0.019704067874096894
+        ],
+        "rel_p75": [
+          0.026355644646854012
+        ],
+        "rel_agregado": [
+          0.026058853701148518
+        ],
+        "rel_media_aux": [
+          0.024343831522909705
+        ],
+        "rel_ic95_aux": [
+          0.0026968973319938462
+        ],
+        "dist_final_mediana": [
+          0.010558145598084991
+        ],
+        "dist_final_p25": [
+          0.008120879451733851
+        ],
+        "dist_final_p75": [
+          0.015870328395884245
+        ],
+        "dist_final_media": [
+          0.02536299397878382
+        ],
+        "dist_final_ic95": [
+          0.014576299806574284
+        ],
+        "fraccion_termina_env": [
+          0.8287500000000001
+        ],
+        "fraccion_llega_001": [
+          0.8287500000000001
+        ]
+      },
+      "recompensa": "dist2"
+    },
+    "dist": {
+      "id": {
+        "goals": 40,
+        "retorno_media": [
+          -1.937862891556638
+        ],
+        "retorno_ic95": [
+          0.1191656584000904
+        ],
+        "retorno_mediana": [
+          -2.0469337570703674
+        ],
+        "rel_mediana": [
+          0.048637786854766454
+        ],
+        "rel_p25": [
+          0.04206615471607096
+        ],
+        "rel_p75": [
+          0.05652926085697613
+        ],
+        "rel_agregado": [
+          0.04834704031382057
+        ],
+        "rel_media_aux": [
+          0.05415890533150637
+        ],
+        "rel_ic95_aux": [
+          0.00775676769120365
+        ],
+        "dist_final_mediana": [
+          0.008527070473995762
+        ],
+        "dist_final_p25": [
+          0.007022218209311081
+        ],
+        "dist_final_p75": [
+          0.009099467341425756
+        ],
+        "dist_final_media": [
+          0.008552549318805098
+        ],
+        "dist_final_ic95": [
+          0.0006139118919019984
+        ],
+        "fraccion_termina_env": [
+          0.9550000000000001
+        ],
+        "fraccion_llega_001": [
+          0.9550000000000001
+        ]
+      },
+      "ood": {
+        "goals": 40,
+        "retorno_media": [
+          -6.276573977115885
+        ],
+        "retorno_ic95": [
+          1.3848455816033334
+        ],
+        "retorno_mediana": [
+          -5.147269682545833
+        ],
+        "rel_mediana": [
+          0.05766732277669356
+        ],
+        "rel_p25": [
+          0.04924614846843661
+        ],
+        "rel_p75": [
+          0.06307226858644023
+        ],
+        "rel_agregado": [
+          0.06942881590032399
+        ],
+        "rel_media_aux": [
+          0.06670791318798652
+        ],
+        "rel_ic95_aux": [
+          0.011570234021581843
+        ],
+        "dist_final_mediana": [
+          0.010558145598084991
+        ],
+        "dist_final_p25": [
+          0.008120879451733851
+        ],
+        "dist_final_p75": [
+          0.015870328395884245
+        ],
+        "dist_final_media": [
+          0.02536299397878382
+        ],
+        "dist_final_ic95": [
+          0.014576299806574284
+        ],
+        "fraccion_termina_env": [
+          0.8287500000000001
+        ],
+        "fraccion_llega_001": [
+          0.8287500000000001
+        ]
+      },
+      "recompensa": "dist"
+    }
+  }
+}

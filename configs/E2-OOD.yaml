@@ -1,0 +1,32 @@
+# Experiment E2 — sinusoides fuera de distribución. Solo evaluación.
+# Todo es [NUESTRO] salvo lo que viene de S1.
+spec: E2-OOD
+specs: [S1-MAML, S1-FOMAML, S1-PRE, S1-ORACLE]   # modelos "last" de results/01_sinusoides/
+seeds: [0, 1, 2]
+tf1_specs: [S1-MAML, S1-FOMAML, S1-PRE]           # columna opcional del código de los autores (corridas 0-2)
+ks: [5, 10]
+steps: 10                    # pasos 0..10 con los mismos K puntos (Sección 5.1)
+oracle_steps: 0              # S1-ORACLE: solo el paso 0 (sin adaptar)
+summary_steps: [0, 1, 5, 10]
+profile_steps: [0, 10]       # perfil por x de E2c
+# alpha de test: el de configs/S1-*.yaml (evaluation.alpha_by_k)
+tasks:
+  count: 1000
+  points: 20                 # como _evaluate_grid (max K de S1 = 20): mismo flujo del generador
+  seed: 1234                 # evaluation.seed de S1
+example_task: 0              # tarea de índice 0 para fig_e2_ejemplos (sin elegir)
+variants:                    # rangos de entrenamiento: A [0.1, 5], fase [0, pi], x [-5, 5]
+  ID:
+    grid: [-5.0, 5.0, 100]
+  E2a:
+    amplitude: [5.0, 10.0]
+    grid: [-5.0, 5.0, 100]
+  E2b:
+    phase: [3.141592653589793, 6.283185307179586]
+    grid: [-5.0, 5.0, 100]
+  E2c:
+    grid: [-10.0, 10.0, 200]
+    regions: {dentro: 5.0}   # dentro: |x| <= 5; fuera: |x| > 5 (cada región con su energía)
+divergence:                  # pasos 1-10: no finito o MSE > max(floor, energy_factor * energía)
+  floor: 100.0
+  energy_factor: 10.0

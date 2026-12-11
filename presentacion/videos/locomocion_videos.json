@@ -1,0 +1,2196 @@
+{
+  "origen_resultados": "results/06_locomocion",
+  "seed": 0,
+  "smoke": false,
+  "replica_autores": [
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_0.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -493.36,
+      "velocidad_media": 0.814,
+      "retorno_lote_adaptacion": -192.35
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_0.0_step_0.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -254.65,
+      "velocidad_media": 0.355,
+      "retorno_lote_adaptacion": -102.16
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_0.0_step_1.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -209.73,
+      "velocidad_media": 0.267,
+      "retorno_lote_adaptacion": -91.29
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_0.0_step_2.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -168.84,
+      "velocidad_media": 0.185,
+      "retorno_lote_adaptacion": -75.13
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_2.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -685.7,
+      "velocidad_media": 0.795,
+      "retorno_lote_adaptacion": -274.77
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_2.0_step_0.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -507.66,
+      "velocidad_media": 1.167,
+      "retorno_lote_adaptacion": -186.33
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_2.0_step_1.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -457.16,
+      "velocidad_media": 1.272,
+      "retorno_lote_adaptacion": -164.3
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/maml_goal_2.0_step_2.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-MAML",
+      "variante": "itr_475",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -467.04,
+      "velocidad_media": 1.254,
+      "retorno_lote_adaptacion": -181.18
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_0.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -881.52,
+      "velocidad_media": 1.535,
+      "retorno_lote_adaptacion": -367.09
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_0.0_step_0.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -744.87,
+      "velocidad_media": 1.273,
+      "retorno_lote_adaptacion": -349.08
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_0.0_step_1.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -746.44,
+      "velocidad_media": 1.277,
+      "retorno_lote_adaptacion": -334.88
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_0.0_step_2.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -719.19,
+      "velocidad_media": 1.224,
+      "retorno_lote_adaptacion": -324.27
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_2.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -358.25,
+      "velocidad_media": 1.517,
+      "retorno_lote_adaptacion": -149.77
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_2.0_step_0.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -350.57,
+      "velocidad_media": 1.587,
+      "retorno_lote_adaptacion": -140.73
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_2.0_step_1.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -373.25,
+      "velocidad_media": 1.578,
+      "retorno_lote_adaptacion": -141.98
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/pretrain_goal_2.0_step_2.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-PRE",
+      "variante": "itr_475",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -379.58,
+      "velocidad_media": 1.495,
+      "retorno_lote_adaptacion": -142.74
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_0.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -360.27,
+      "velocidad_media": 0.405,
+      "retorno_lote_adaptacion": -120.44
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_0.0_step_0.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -204.8,
+      "velocidad_media": -0.047,
+      "retorno_lote_adaptacion": -123.12
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_0.0_step_1.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -323.12,
+      "velocidad_media": 0.403,
+      "retorno_lote_adaptacion": -108.09
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_0.0_step_2.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -265.52,
+      "velocidad_media": 0.319,
+      "retorno_lote_adaptacion": -107.65
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_2.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -1172.57,
+      "velocidad_media": -0.157,
+      "retorno_lote_adaptacion": -443.64
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_2.0_step_0.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -1106.09,
+      "velocidad_media": -0.018,
+      "retorno_lote_adaptacion": -424.57
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_2.0_step_1.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -1002.14,
+      "velocidad_media": 0.191,
+      "retorno_lote_adaptacion": -398.74
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/random_goal_2.0_step_2.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -1070.91,
+      "velocidad_media": 0.049,
+      "retorno_lote_adaptacion": -404.85
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/oracle_goal_0.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-ORACLE",
+      "variante": "itr_975",
+      "metodo": "ORACLE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -79.3,
+      "velocidad_media": 0.047,
+      "retorno_lote_adaptacion": null
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CV/oracle_goal_2.0_prestep.mp4",
+      "tarea": "CV",
+      "spec": "L2-CV-ORACLE",
+      "variante": "itr_975",
+      "metodo": "ORACLE",
+      "meta": 2.0,
+      "meta_etiqueta": "vel. meta g = 2.0",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -261.75,
+      "velocidad_media": 1.668,
+      "retorno_lote_adaptacion": null
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_0.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 1.04,
+      "velocidad_media": -0.221,
+      "retorno_lote_adaptacion": -68.92
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_0.0_step_0.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 67.14,
+      "velocidad_media": -0.372,
+      "retorno_lote_adaptacion": 237.78
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_0.0_step_1.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 776.35,
+      "velocidad_media": -1.783,
+      "retorno_lote_adaptacion": 254.2
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_0.0_step_2.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 726.94,
+      "velocidad_media": -1.69,
+      "retorno_lote_adaptacion": 239.03
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_2.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -243.38,
+      "velocidad_media": -0.268,
+      "retorno_lote_adaptacion": -63.57
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_2.0_step_0.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 357.91,
+      "velocidad_media": 0.936,
+      "retorno_lote_adaptacion": 137.52
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_2.0_step_1.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 600.73,
+      "velocidad_media": 1.436,
+      "retorno_lote_adaptacion": 152.57
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/maml_goal_2.0_step_2.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-MAML",
+      "variante": "itr_100",
+      "metodo": "MAML",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 670.68,
+      "velocidad_media": 1.572,
+      "retorno_lote_adaptacion": 191.03
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_0.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -1279.5,
+      "velocidad_media": 2.304,
+      "retorno_lote_adaptacion": -530.55
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_0.0_step_0.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -64.55,
+      "velocidad_media": -0.107,
+      "retorno_lote_adaptacion": -80.93
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_0.0_step_1.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -71.07,
+      "velocidad_media": -0.113,
+      "retorno_lote_adaptacion": -82.73
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_0.0_step_2.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -11.73,
+      "velocidad_media": -0.224,
+      "retorno_lote_adaptacion": -77.73
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_2.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 1187.98,
+      "velocidad_media": 2.63,
+      "retorno_lote_adaptacion": 452.48
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_2.0_step_0.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 219.98,
+      "velocidad_media": 0.671,
+      "retorno_lote_adaptacion": 168.66
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_2.0_step_1.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 1004.99,
+      "velocidad_media": 2.271,
+      "retorno_lote_adaptacion": 327.72
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/pretrain_goal_2.0_step_2.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 87.29,
+      "velocidad_media": 0.422,
+      "retorno_lote_adaptacion": 55.38
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_0.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 43.82,
+      "velocidad_media": -0.292,
+      "retorno_lote_adaptacion": -20.68
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_0.0_step_0.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 147.34,
+      "velocidad_media": -0.506,
+      "retorno_lote_adaptacion": 46.13
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_0.0_step_1.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 257.85,
+      "velocidad_media": -0.76,
+      "retorno_lote_adaptacion": 43.92
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_0.0_step_2.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 77.12,
+      "velocidad_media": -0.426,
+      "retorno_lote_adaptacion": -128.04
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_2.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -103.72,
+      "velocidad_media": -0.018,
+      "retorno_lote_adaptacion": -55.29
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_2.0_step_0.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 1,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -38.79,
+      "velocidad_media": 0.13,
+      "retorno_lote_adaptacion": -1.93
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_2.0_step_1.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 2,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -83.94,
+      "velocidad_media": 0.054,
+      "retorno_lote_adaptacion": -29.26
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/random_goal_2.0_step_2.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 3,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": -41.28,
+      "velocidad_media": 0.153,
+      "retorno_lote_adaptacion": -25.86
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/oracle_goal_0.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-ORACLE",
+      "variante": "last",
+      "metodo": "ORACLE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 1745.77,
+      "velocidad_media": -3.738,
+      "retorno_lote_adaptacion": null
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/CD/oracle_goal_2.0_prestep.mp4",
+      "tarea": "CD",
+      "spec": "L2-CD-ORACLE",
+      "variante": "last",
+      "metodo": "ORACLE",
+      "meta": 2.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 500,
+      "largo_max": 500,
+      "caida": false,
+      "retorno_episodio": 545.27,
+      "velocidad_media": 1.34,
+      "retorno_lote_adaptacion": null
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_0.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -18.15,
+      "velocidad_media": 1.083,
+      "retorno_lote_adaptacion": -21.02
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_0.0_step_0.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 134.46,
+      "velocidad_media": 0.575,
+      "retorno_lote_adaptacion": 78.28
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_0.0_step_1.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 171.06,
+      "velocidad_media": 0.448,
+      "retorno_lote_adaptacion": 108.41
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_0.0_step_2.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 181.71,
+      "velocidad_media": 0.418,
+      "retorno_lote_adaptacion": 123.76
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_3.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -242.03,
+      "velocidad_media": 1.171,
+      "retorno_lote_adaptacion": -170.02
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_3.0_step_0.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -24.62,
+      "velocidad_media": 1.895,
+      "retorno_lote_adaptacion": -38.42
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_3.0_step_1.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 9.05,
+      "velocidad_media": 2.009,
+      "retorno_lote_adaptacion": -11.89
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/maml_goal_3.0_step_2.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-MAML",
+      "variante": "itr_375",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -225.63,
+      "velocidad_media": 1.227,
+      "retorno_lote_adaptacion": -46.38
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_0.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 106,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 22.32,
+      "velocidad_media": 0.81,
+      "retorno_lote_adaptacion": -28.84
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_0.0_step_0.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 115.01,
+      "velocidad_media": 0.534,
+      "retorno_lote_adaptacion": 25.97
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_0.0_step_1.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 21.94,
+      "velocidad_media": 0.862,
+      "retorno_lote_adaptacion": 69.9
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_0.0_step_2.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 139.07,
+      "velocidad_media": 0.398,
+      "retorno_lote_adaptacion": 84.29
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_3.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 0,
+      "largo": 64,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": -52.47,
+      "velocidad_media": 1.158,
+      "retorno_lote_adaptacion": -146.44
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_3.0_step_0.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -381.2,
+      "velocidad_media": 0.709,
+      "retorno_lote_adaptacion": -228.76
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_3.0_step_1.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -474.82,
+      "velocidad_media": 0.397,
+      "retorno_lote_adaptacion": -238.52
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/pretrain_goal_3.0_step_2.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-PRE",
+      "variante": "itr_575",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 3,
+      "largo": 38,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": -36.92,
+      "velocidad_media": 1.01,
+      "retorno_lote_adaptacion": -178.18
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_0.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 115,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 76.31,
+      "velocidad_media": 0.168,
+      "retorno_lote_adaptacion": 81.38
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_0.0_step_0.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 148.35,
+      "velocidad_media": 0.447,
+      "retorno_lote_adaptacion": 94.84
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_0.0_step_1.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 2,
+      "largo": 95,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 51.85,
+      "velocidad_media": -0.169,
+      "retorno_lote_adaptacion": 107.47
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_0.0_step_2.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 187.63,
+      "velocidad_media": 0.266,
+      "retorno_lote_adaptacion": 123.81
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_3.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -609.87,
+      "velocidad_media": -0.056,
+      "retorno_lote_adaptacion": -357.98
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_3.0_step_0.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -576.76,
+      "velocidad_media": 0.055,
+      "retorno_lote_adaptacion": -360.18
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_3.0_step_1.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -550.2,
+      "velocidad_media": 0.145,
+      "retorno_lote_adaptacion": -384.3
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/random_goal_3.0_step_2.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -585.08,
+      "velocidad_media": 0.028,
+      "retorno_lote_adaptacion": -327.89
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/oracle_goal_0.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-ORACLE",
+      "variante": "itr_550",
+      "metodo": "ORACLE",
+      "meta": 0.0,
+      "meta_etiqueta": "vel. meta g = 0.0",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 220.22,
+      "velocidad_media": 0.269,
+      "retorno_lote_adaptacion": null
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AV/oracle_goal_3.0_prestep.mp4",
+      "tarea": "AV",
+      "spec": "L2-AV-ORACLE",
+      "variante": "itr_550",
+      "metodo": "ORACLE",
+      "meta": 3.0,
+      "meta_etiqueta": "vel. meta g = 3.0",
+      "paso": 0,
+      "largo": 60,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 18.9,
+      "velocidad_media": 2.336,
+      "retorno_lote_adaptacion": null
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_0.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 356.41,
+      "velocidad_media": -1.166,
+      "retorno_lote_adaptacion": -1.77
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_0.0_step_0.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 1,
+      "largo": 170,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 688.48,
+      "velocidad_media": -4.028,
+      "retorno_lote_adaptacion": 586.18
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_0.0_step_1.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 635.42,
+      "velocidad_media": -2.098,
+      "retorno_lote_adaptacion": 587.87
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_0.0_step_2.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 780.79,
+      "velocidad_media": -2.581,
+      "retorno_lote_adaptacion": 567.41
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_3.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 276.09,
+      "velocidad_media": 0.897,
+      "retorno_lote_adaptacion": 33.18
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_3.0_step_0.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 854.03,
+      "velocidad_media": 2.826,
+      "retorno_lote_adaptacion": 507.91
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_3.0_step_1.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 758.81,
+      "velocidad_media": 2.508,
+      "retorno_lote_adaptacion": 489.63
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/maml_goal_3.0_step_2.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-MAML",
+      "variante": "itr_575",
+      "metodo": "MAML",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 724.06,
+      "velocidad_media": 2.392,
+      "retorno_lote_adaptacion": 509.18
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_0.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 50.87,
+      "velocidad_media": -0.152,
+      "retorno_lote_adaptacion": 227.37
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_0.0_step_0.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 101.89,
+      "velocidad_media": -0.321,
+      "retorno_lote_adaptacion": 86.68
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_0.0_step_1.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 2,
+      "largo": 173,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 37.65,
+      "velocidad_media": -0.199,
+      "retorno_lote_adaptacion": 89.1
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_0.0_step_2.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 219.79,
+      "velocidad_media": -0.713,
+      "retorno_lote_adaptacion": 95.19
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_3.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -430.23,
+      "velocidad_media": -1.453,
+      "retorno_lote_adaptacion": -206.83
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_3.0_step_0.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 1,
+      "largo": 235,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": -132.88,
+      "velocidad_media": -0.583,
+      "retorno_lote_adaptacion": -138.77
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_3.0_step_1.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 2,
+      "largo": 179,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": -212.92,
+      "velocidad_media": -1.206,
+      "retorno_lote_adaptacion": -143.6
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/pretrain_goal_3.0_step_2.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-PRE",
+      "variante": "last",
+      "metodo": "PRE",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -282.7,
+      "velocidad_media": -0.961,
+      "retorno_lote_adaptacion": -139.68
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_0.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -104.67,
+      "velocidad_media": 0.373,
+      "retorno_lote_adaptacion": -2.09
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_0.0_step_0.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 1,
+      "largo": 165,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 46.19,
+      "velocidad_media": -0.257,
+      "retorno_lote_adaptacion": -21.14
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_0.0_step_1.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 2,
+      "largo": 112,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": -16.62,
+      "velocidad_media": 0.171,
+      "retorno_lote_adaptacion": -13.86
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_0.0_step_2.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": -47.26,
+      "velocidad_media": 0.181,
+      "retorno_lote_adaptacion": -2.4
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_3.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 158,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": -17.02,
+      "velocidad_media": -0.133,
+      "retorno_lote_adaptacion": 0.27
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_3.0_step_0.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 1,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 48.76,
+      "velocidad_media": 0.139,
+      "retorno_lote_adaptacion": 1.59
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_3.0_step_1.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 2,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 40.74,
+      "velocidad_media": 0.111,
+      "retorno_lote_adaptacion": 12.6
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/random_goal_3.0_step_2.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-RANDOM",
+      "variante": "random",
+      "metodo": "RANDOM",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 3,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 35.4,
+      "velocidad_media": 0.094,
+      "retorno_lote_adaptacion": 14.89
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/oracle_goal_0.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-ORACLE",
+      "variante": "itr_1975",
+      "metodo": "ORACLE",
+      "meta": 0.0,
+      "meta_etiqueta": "d = −1 (← atrás)",
+      "paso": 0,
+      "largo": 300,
+      "largo_max": 300,
+      "caida": false,
+      "retorno_episodio": 449.39,
+      "velocidad_media": -1.482,
+      "retorno_lote_adaptacion": null
+    },
+    {
+      "archivo": "presentacion/videos/replica_autores/AD/oracle_goal_3.0_prestep.mp4",
+      "tarea": "AD",
+      "spec": "L2-AD-ORACLE",
+      "variante": "itr_1975",
+      "metodo": "ORACLE",
+      "meta": 3.0,
+      "meta_etiqueta": "d = +1 (adelante →)",
+      "paso": 0,
+      "largo": 108,
+      "largo_max": 300,
+      "caida": true,
+      "retorno_episodio": 100.9,
+      "velocidad_media": 0.915,
+      "retorno_lote_adaptacion": null
+    }
+  ],
+  "ejemplos_propios": [
+    {
+      "nombre": "loco_CV_maml_vs_baselines",
+      "mp4": "presentacion/videos/ejemplos/loco_CV_maml_vs_baselines.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_CV_maml_vs_baselines.gif",
+      "descripcion": "4 paneles lado a lado (MAML, Preentrenado, Aleatorio, Oráculo) en Guepardo 2D — velocidad objetivo (familia L2, checkpoints del paper), pasos 0->3",
+      "tarea": "CV",
+      "meta": 2.0,
+      "resumen": {
+        "MAML": {
+          "0": {
+            "ret": -265.1,
+            "vx": 0.843,
+            "len": 200
+          },
+          "1": {
+            "ret": -192.66,
+            "vx": 1.221,
+            "len": 200
+          },
+          "2": {
+            "ret": -168.41,
+            "vx": 1.345,
+            "len": 200
+          },
+          "3": {
+            "ret": -183.53,
+            "vx": 1.273,
+            "len": 200
+          }
+        },
+        "PRE": {
+          "0": {
+            "ret": -135.61,
+            "vx": 1.564,
+            "len": 200
+          },
+          "1": {
+            "ret": -137.72,
+            "vx": 1.668,
+            "len": 200
+          },
+          "2": {
+            "ret": -138.11,
+            "vx": 1.679,
+            "len": 200
+          },
+          "3": {
+            "ret": -142.3,
+            "vx": 1.563,
+            "len": 200
+          }
+        },
+        "RANDOM": {
+          "0": {
+            "ret": -445.36,
+            "vx": -0.037,
+            "len": 200
+          },
+          "1": {
+            "ret": -381.9,
+            "vx": 0.29,
+            "len": 200
+          },
+          "2": {
+            "ret": -402.02,
+            "vx": 0.19,
+            "len": 200
+          },
+          "3": {
+            "ret": -408.55,
+            "vx": 0.157,
+            "len": 200
+          }
+        },
+        "ORACLE": {
+          "0": {
+            "ret": -124.36,
+            "vx": 1.559,
+            "len": 200
+          }
+        }
+      }
+    },
+    {
+      "nombre": "loco_CD_maml_vs_baselines",
+      "mp4": "presentacion/videos/ejemplos/loco_CD_maml_vs_baselines.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_CD_maml_vs_baselines.gif",
+      "descripcion": "4 paneles lado a lado (MAML, Preentrenado, Aleatorio, Oráculo) en Guepardo 2D — adelante / atrás (familia L2, checkpoints del paper), pasos 0->3",
+      "tarea": "CD",
+      "meta": 2.0,
+      "resumen": {
+        "MAML": {
+          "0": {
+            "ret": -69.98,
+            "vx": -0.13,
+            "len": 200
+          },
+          "1": {
+            "ret": 81.12,
+            "vx": 0.624,
+            "len": 200
+          },
+          "2": {
+            "ret": 150.11,
+            "vx": 0.979,
+            "len": 200
+          },
+          "3": {
+            "ret": 244.45,
+            "vx": 1.449,
+            "len": 200
+          }
+        },
+        "PRE": {
+          "0": {
+            "ret": 496.99,
+            "vx": 2.738,
+            "len": 200
+          },
+          "1": {
+            "ret": 122.99,
+            "vx": 0.853,
+            "len": 200
+          },
+          "2": {
+            "ret": 387.3,
+            "vx": 2.2,
+            "len": 200
+          },
+          "3": {
+            "ret": 15.34,
+            "vx": 0.317,
+            "len": 200
+          }
+        },
+        "RANDOM": {
+          "0": {
+            "ret": -97.44,
+            "vx": -0.296,
+            "len": 200
+          },
+          "1": {
+            "ret": 2.28,
+            "vx": 0.218,
+            "len": 200
+          },
+          "2": {
+            "ret": -4.2,
+            "vx": 0.2,
+            "len": 200
+          },
+          "3": {
+            "ret": 33.34,
+            "vx": 0.397,
+            "len": 200
+          }
+        },
+        "ORACLE": {
+          "0": {
+            "ret": 366.01,
+            "vx": 2.078,
+            "len": 200
+          }
+        }
+      }
+    },
+    {
+      "nombre": "loco_AV_maml_vs_baselines",
+      "mp4": "presentacion/videos/ejemplos/loco_AV_maml_vs_baselines.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_AV_maml_vs_baselines.gif",
+      "descripcion": "4 paneles lado a lado (MAML, Preentrenado, Aleatorio, Oráculo) en Hormiga 3D — velocidad objetivo (familia L2, checkpoints del paper), pasos 0->3",
+      "tarea": "AV",
+      "meta": 3.0,
+      "resumen": {
+        "MAML": {
+          "0": {
+            "ret": -163.86,
+            "vx": 1.159,
+            "len": 200
+          },
+          "1": {
+            "ret": -51.54,
+            "vx": 1.719,
+            "len": 200
+          },
+          "2": {
+            "ret": -10.25,
+            "vx": 1.927,
+            "len": 200
+          },
+          "3": {
+            "ret": -72.93,
+            "vx": 1.614,
+            "len": 200
+          }
+        },
+        "PRE": {
+          "0": {
+            "ret": -52.47,
+            "vx": 1.158,
+            "len": 64
+          },
+          "1": {
+            "ret": -201.54,
+            "vx": 0.972,
+            "len": 200
+          },
+          "2": {
+            "ret": -285.68,
+            "vx": 0.552,
+            "len": 200
+          },
+          "3": {
+            "ret": -36.92,
+            "vx": 1.01,
+            "len": 38
+          }
+        },
+        "RANDOM": {
+          "0": {
+            "ret": -419.89,
+            "vx": -0.123,
+            "len": 200
+          },
+          "1": {
+            "ret": -394.73,
+            "vx": 0.004,
+            "len": 200
+          },
+          "2": {
+            "ret": -373.66,
+            "vx": 0.111,
+            "len": 200
+          },
+          "3": {
+            "ret": -382.64,
+            "vx": 0.065,
+            "len": 200
+          }
+        },
+        "ORACLE": {
+          "0": {
+            "ret": 18.9,
+            "vx": 2.336,
+            "len": 60
+          }
+        }
+      }
+    },
+    {
+      "nombre": "loco_AD_maml_vs_baselines",
+      "mp4": "presentacion/videos/ejemplos/loco_AD_maml_vs_baselines.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_AD_maml_vs_baselines.gif",
+      "descripcion": "4 paneles lado a lado (MAML, Preentrenado, Aleatorio, Oráculo) en Hormiga 3D — adelante / atrás (familia L2, checkpoints del paper), pasos 0->3",
+      "tarea": "AD",
+      "meta": 3.0,
+      "resumen": {
+        "MAML": {
+          "0": {
+            "ret": 158.95,
+            "vx": 0.771,
+            "len": 200
+          },
+          "1": {
+            "ret": 574.37,
+            "vx": 2.851,
+            "len": 200
+          },
+          "2": {
+            "ret": 585.66,
+            "vx": 2.907,
+            "len": 200
+          },
+          "3": {
+            "ret": 372.3,
+            "vx": 1.839,
+            "len": 200
+          }
+        },
+        "PRE": {
+          "0": {
+            "ret": -316.48,
+            "vx": -1.602,
+            "len": 200
+          },
+          "1": {
+            "ret": -117.88,
+            "vx": -0.606,
+            "len": 200
+          },
+          "2": {
+            "ret": -212.92,
+            "vx": -1.206,
+            "len": 179
+          },
+          "3": {
+            "ret": -174.33,
+            "vx": -0.89,
+            "len": 200
+          }
+        },
+        "RANDOM": {
+          "0": {
+            "ret": -17.02,
+            "vx": -0.133,
+            "len": 158
+          },
+          "1": {
+            "ret": 14.45,
+            "vx": 0.049,
+            "len": 200
+          },
+          "2": {
+            "ret": 39.89,
+            "vx": 0.175,
+            "len": 200
+          },
+          "3": {
+            "ret": 33.92,
+            "vx": 0.146,
+            "len": 200
+          }
+        },
+        "ORACLE": {
+          "0": {
+            "ret": 100.9,
+            "vx": 0.915,
+            "len": 108
+          }
+        }
+      }
+    },
+    {
+      "nombre": "loco_CD_maml_adelante_vs_atras",
+      "mp4": "presentacion/videos/ejemplos/loco_CD_maml_adelante_vs_atras.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_CD_maml_adelante_vs_atras.gif",
+      "descripcion": "Misma política inicial de MAML (mejor modelo entrenado, it. 384/500) adaptando a atrás vs adelante en pasos 0->3",
+      "tarea": "CD",
+      "metas": [
+        0.0,
+        2.0
+      ],
+      "resumen": {
+        "atras": {
+          "0": {
+            "ret": 3.99,
+            "vx": -0.263
+          },
+          "1": {
+            "ret": 276.36,
+            "vx": -1.639
+          },
+          "2": {
+            "ret": 338.28,
+            "vx": -1.953
+          },
+          "3": {
+            "ret": 330.79,
+            "vx": -1.918
+          }
+        },
+        "adelante": {
+          "0": {
+            "ret": -68.87,
+            "vx": -0.108
+          },
+          "1": {
+            "ret": 262.06,
+            "vx": 1.555
+          },
+          "2": {
+            "ret": 209.8,
+            "vx": 1.294
+          },
+          "3": {
+            "ret": 331.69,
+            "vx": 1.915
+          }
+        }
+      }
+    },
+    {
+      "nombre": "loco_AD_maml_adelante_vs_atras",
+      "mp4": "presentacion/videos/ejemplos/loco_AD_maml_adelante_vs_atras.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_AD_maml_adelante_vs_atras.gif",
+      "descripcion": "Misma política inicial de MAML (checkpoint del paper, it. 575/600) adaptando a atrás vs adelante en pasos 0->3",
+      "tarea": "AD",
+      "metas": [
+        0.0,
+        3.0
+      ],
+      "resumen": {
+        "atras": {
+          "0": {
+            "ret": 89.37,
+            "vx": -0.424
+          },
+          "1": {
+            "ret": 688.48,
+            "vx": -4.028
+          },
+          "2": {
+            "ret": 635.41,
+            "vx": -3.156
+          },
+          "3": {
+            "ret": 348.53,
+            "vx": -1.72
+          }
+        },
+        "adelante": {
+          "0": {
+            "ret": 158.95,
+            "vx": 0.771
+          },
+          "1": {
+            "ret": 574.37,
+            "vx": 2.851
+          },
+          "2": {
+            "ret": 585.66,
+            "vx": 2.907
+          },
+          "3": {
+            "ret": 372.3,
+            "vx": 1.839
+          }
+        }
+      }
+    },
+    {
+      "nombre": "loco_CD_pre_L1_vs_L2",
+      "mp4": "presentacion/videos/ejemplos/loco_CD_pre_L1_vs_L2.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_CD_pre_L1_vs_L2.gif",
+      "descripcion": "Hallazgo Delta6: preentrenado en todas las tareas (L1, best it. 979) vs 1 meta fija (L2, última it.) evaluados en atrás (d=-1)",
+      "tarea": "CD",
+      "meta": 0.0,
+      "resumen": {
+        "L1-CD-PRE": {
+          "0": {
+            "ret": -37.49,
+            "vx": 0.187
+          },
+          "1": {
+            "ret": -5.18,
+            "vx": 0.026
+          },
+          "2": {
+            "ret": -39.31,
+            "vx": 0.197
+          },
+          "3": {
+            "ret": -15.04,
+            "vx": 0.075
+          }
+        },
+        "L2-CD-PRE": {
+          "0": {
+            "ret": -598.91,
+            "vx": 2.739
+          },
+          "1": {
+            "ret": -83.57,
+            "vx": 0.188
+          },
+          "2": {
+            "ret": -95.78,
+            "vx": 0.22
+          },
+          "3": {
+            "ret": -38.54,
+            "vx": -0.056
+          }
+        }
+      }
+    },
+    {
+      "nombre": "loco_CD_maml_itr100_vs_best",
+      "mp4": "presentacion/videos/ejemplos/loco_CD_maml_itr100_vs_best.mp4",
+      "gif": "presentacion/videos/ejemplos/loco_CD_maml_itr100_vs_best.gif",
+      "descripcion": "Hallazgo P3/Delta5: MAML en el checkpoint del paper (it. 100) vs mejor modelo entrenado (it. 384) en adelante (d=+1)",
+      "tarea": "CD",
+      "meta": 2.0,
+      "resumen": {
+        "itr_100": {
+          "0": {
+            "ret": -69.98,
+            "vx": -0.13
+          },
+          "1": {
+            "ret": 81.12,
+            "vx": 0.624
+          },
+          "2": {
+            "ret": 150.11,
+            "vx": 0.979
+          },
+          "3": {
+            "ret": 244.45,
+            "vx": 1.449
+          }
+        },
+        "best": {
+          "0": {
+            "ret": -68.87,
+            "vx": -0.108
+          },
+          "1": {
+            "ret": 262.06,
+            "vx": 1.555
+          },
+          "2": {
+            "ret": 209.8,
+            "vx": 1.294
+          },
+          "3": {
+            "ret": 331.69,
+            "vx": 1.915
+          }
+        }
+      }
+    }
+  ],
+  "segundos_totales": 174.6
+}

@@ -1,0 +1,340 @@
+$ docker run --rm -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONUNBUFFERED=1 -v F:\Github\AprendizajePorRefuerzo\Repositorio Paper\maml-master:/maml:ro -v F:\Github\AprendizajePorRefuerzo\scripts\tf1:/extra:ro -v F:\Github\AprendizajePorRefuerzo\results\01_sinusoides\oficial_tf1\S1-FOMAML\corrida1:/out:ro -v C:\Users\nacho\AppData\Local\Temp\e7_tf1_g77465ja:/io tensorflow/tensorflow:1.15.5-py3 python /extra/predecir_oficial.py --datasource=sinusoid --norm=None --entrada=/io/entrada.json --salida=/io/salida.json --checkpoint_dir=/out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm
+K = 5, alpha = 0.01: 1000 tareas, modelo /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+K = 10, alpha = 0.01: 1000 tareas, modelo /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+WARN: Cannot define MaxPoolGrad, likely already defined for this version of tensorflow: "Registering two gradient with name 'MaxPoolGrad'! (Previous registration was in register /usr/local/lib/python3.6/dist-packages/tensorflow_core/python/framework/registry.py:66)"
+WARNING:tensorflow:From /extra/predecir_oficial.py:106: The name tf.app.run is deprecated. Please use tf.compat.v1.app.run instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:55: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+W1206 01:32:26.360126 139626690631488 module_wrapper.py:139] From /extra/predecir_oficial.py:55: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+W1206 01:32:26.360515 139626690631488 module_wrapper.py:139] From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+WARNING:tensorflow:From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+W1206 01:32:26.363480 139626690631488 module_wrapper.py:139] From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+W1206 01:32:26.364983 139626690631488 module_wrapper.py:139] From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+W1206 01:32:26.365309 139626690631488 module_wrapper.py:139] From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+WARNING:tensorflow:From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+W1206 01:32:27.820955 139626690631488 deprecation.py:323] From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+W1206 01:32:27.838425 139626690631488 module_wrapper.py:139] From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+W1206 01:32:28.742652 139626690631488 module_wrapper.py:139] From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+INFO:tensorflow:Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+I1206 01:32:28.742868 139626690631488 summary_op_util.py:66] Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+I1206 01:32:28.744266 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+I1206 01:32:28.744963 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+I1206 01:32:28.745675 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+I1206 01:32:28.746355 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+I1206 01:32:28.747141 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+I1206 01:32:28.748071 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+I1206 01:32:28.748831 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+I1206 01:32:28.749602 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+I1206 01:32:28.750321 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+I1206 01:32:28.751096 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+W1206 01:32:28.779650 139626690631488 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+W1206 01:32:28.779843 139626690631488 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+W1206 01:32:28.779965 139626690631488 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:65: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+W1206 01:32:28.799914 139626690631488 module_wrapper.py:139] From /extra/predecir_oficial.py:65: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+2026-12-06 01:32:28.800434: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2026-12-06 01:32:28.806615: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3593295000 Hz
+2026-12-06 01:32:28.809939: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x3a90ee0 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-12-06 01:32:28.809986: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): Host, Default Version
+WARNING:tensorflow:From /extra/predecir_oficial.py:66: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+W1206 01:32:28.812577 139626690631488 module_wrapper.py:139] From /extra/predecir_oficial.py:66: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+INFO:tensorflow:Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+I1206 01:32:29.007729 139626690631488 saver.py:1284] Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+INFO:tensorflow:Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+I1206 01:32:36.226792 139626690631488 summary_op_util.py:66] Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+I1206 01:32:36.227705 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+I1206 01:32:36.228403 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+I1206 01:32:36.229108 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+I1206 01:32:36.229801 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+I1206 01:32:36.230568 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+I1206 01:32:36.231512 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+I1206 01:32:36.232546 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+I1206 01:32:36.233326 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+I1206 01:32:36.233993 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+I1206 01:32:36.234702 139626690631488 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+INFO:tensorflow:Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+I1206 01:32:36.454725 139626690631488 saver.py:1284] Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+
+$ docker run --rm -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONUNBUFFERED=1 -v F:\Github\AprendizajePorRefuerzo\Repositorio Paper\maml-master:/maml:ro -v F:\Github\AprendizajePorRefuerzo\scripts\tf1:/extra:ro -v F:\Github\AprendizajePorRefuerzo\results\01_sinusoides\oficial_tf1\S1-FOMAML\corrida1:/out:ro -v C:\Users\nacho\AppData\Local\Temp\e7_tf1_svspp162:/io tensorflow/tensorflow:1.15.5-py3 python /extra/predecir_oficial.py --datasource=sinusoid --norm=None --entrada=/io/entrada.json --salida=/io/salida.json --checkpoint_dir=/out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm
+K = 5, alpha = 0.01: 1000 tareas, modelo /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+K = 10, alpha = 0.01: 1000 tareas, modelo /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+WARN: Cannot define MaxPoolGrad, likely already defined for this version of tensorflow: "Registering two gradient with name 'MaxPoolGrad'! (Previous registration was in register /usr/local/lib/python3.6/dist-packages/tensorflow_core/python/framework/registry.py:66)"
+WARNING:tensorflow:From /extra/predecir_oficial.py:106: The name tf.app.run is deprecated. Please use tf.compat.v1.app.run instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:55: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+W1206 01:32:49.398863 139882100856640 module_wrapper.py:139] From /extra/predecir_oficial.py:55: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+W1206 01:32:49.399153 139882100856640 module_wrapper.py:139] From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+WARNING:tensorflow:From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+W1206 01:32:49.402156 139882100856640 module_wrapper.py:139] From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+W1206 01:32:49.403556 139882100856640 module_wrapper.py:139] From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+W1206 01:32:49.403844 139882100856640 module_wrapper.py:139] From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+WARNING:tensorflow:From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+W1206 01:32:50.802515 139882100856640 deprecation.py:323] From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+W1206 01:32:50.820904 139882100856640 module_wrapper.py:139] From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+W1206 01:32:51.743776 139882100856640 module_wrapper.py:139] From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+INFO:tensorflow:Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+I1206 01:32:51.743981 139882100856640 summary_op_util.py:66] Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+I1206 01:32:51.745207 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+I1206 01:32:51.745908 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+I1206 01:32:51.746767 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+I1206 01:32:51.747464 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+I1206 01:32:51.748237 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+I1206 01:32:51.748917 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+I1206 01:32:51.749631 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+I1206 01:32:51.750345 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+I1206 01:32:51.751097 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+I1206 01:32:51.751825 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+W1206 01:32:51.780847 139882100856640 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+W1206 01:32:51.781027 139882100856640 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+W1206 01:32:51.781224 139882100856640 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:65: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+W1206 01:32:51.801801 139882100856640 module_wrapper.py:139] From /extra/predecir_oficial.py:65: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+2026-12-06 01:32:51.802258: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2026-12-06 01:32:51.809131: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3593295000 Hz
+2026-12-06 01:32:51.812762: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x5702b80 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-12-06 01:32:51.812798: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): Host, Default Version
+WARNING:tensorflow:From /extra/predecir_oficial.py:66: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+W1206 01:32:51.816833 139882100856640 module_wrapper.py:139] From /extra/predecir_oficial.py:66: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+INFO:tensorflow:Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+I1206 01:32:51.998967 139882100856640 saver.py:1284] Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+INFO:tensorflow:Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+I1206 01:32:59.040232 139882100856640 summary_op_util.py:66] Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+I1206 01:32:59.041372 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+I1206 01:32:59.042397 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+I1206 01:32:59.043386 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+I1206 01:32:59.044278 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+I1206 01:32:59.045108 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+I1206 01:32:59.046175 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+I1206 01:32:59.047192 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+I1206 01:32:59.048119 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+I1206 01:32:59.049224 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+I1206 01:32:59.050215 139882100856640 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+INFO:tensorflow:Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+I1206 01:32:59.268101 139882100856640 saver.py:1284] Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+
+$ docker run --rm -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONUNBUFFERED=1 -v F:\Github\AprendizajePorRefuerzo\Repositorio Paper\maml-master:/maml:ro -v F:\Github\AprendizajePorRefuerzo\scripts\tf1:/extra:ro -v F:\Github\AprendizajePorRefuerzo\results\01_sinusoides\oficial_tf1\S1-FOMAML\corrida1:/out:ro -v C:\Users\nacho\AppData\Local\Temp\e7_tf1_u1c3z57_:/io tensorflow/tensorflow:1.15.5-py3 python /extra/predecir_oficial.py --datasource=sinusoid --norm=None --entrada=/io/entrada.json --salida=/io/salida.json --checkpoint_dir=/out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm
+K = 5, alpha = 0.01: 1000 tareas, modelo /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+K = 10, alpha = 0.01: 1000 tareas, modelo /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+WARN: Cannot define MaxPoolGrad, likely already defined for this version of tensorflow: "Registering two gradient with name 'MaxPoolGrad'! (Previous registration was in register /usr/local/lib/python3.6/dist-packages/tensorflow_core/python/framework/registry.py:66)"
+WARNING:tensorflow:From /extra/predecir_oficial.py:106: The name tf.app.run is deprecated. Please use tf.compat.v1.app.run instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:55: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+W1206 01:33:11.382347 139936498272064 module_wrapper.py:139] From /extra/predecir_oficial.py:55: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+W1206 01:33:11.382670 139936498272064 module_wrapper.py:139] From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+WARNING:tensorflow:From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+W1206 01:33:11.385634 139936498272064 module_wrapper.py:139] From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+W1206 01:33:11.386944 139936498272064 module_wrapper.py:139] From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+W1206 01:33:11.387187 139936498272064 module_wrapper.py:139] From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+WARNING:tensorflow:From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+W1206 01:33:12.743261 139936498272064 deprecation.py:323] From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+W1206 01:33:12.760214 139936498272064 module_wrapper.py:139] From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+W1206 01:33:13.652080 139936498272064 module_wrapper.py:139] From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+INFO:tensorflow:Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+I1206 01:33:13.652291 139936498272064 summary_op_util.py:66] Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+I1206 01:33:13.653425 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+I1206 01:33:13.654182 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+I1206 01:33:13.654864 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+I1206 01:33:13.655592 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+I1206 01:33:13.656344 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+I1206 01:33:13.657086 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+I1206 01:33:13.657814 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+I1206 01:33:13.658493 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+I1206 01:33:13.659160 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+I1206 01:33:13.659969 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+W1206 01:33:13.686809 139936498272064 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+W1206 01:33:13.686986 139936498272064 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:62: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+W1206 01:33:13.687104 139936498272064 module_wrapper.py:139] From /extra/predecir_oficial.py:62: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From /extra/predecir_oficial.py:65: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+W1206 01:33:13.705303 139936498272064 module_wrapper.py:139] From /extra/predecir_oficial.py:65: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+2026-12-06 01:33:13.705654: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2026-12-06 01:33:13.712333: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3593295000 Hz
+2026-12-06 01:33:13.715776: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x4a93350 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-12-06 01:33:13.715814: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): Host, Default Version
+WARNING:tensorflow:From /extra/predecir_oficial.py:66: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+W1206 01:33:13.719469 139936498272064 module_wrapper.py:139] From /extra/predecir_oficial.py:66: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+INFO:tensorflow:Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+I1206 01:33:13.910878 139936498272064 saver.py:1284] Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+INFO:tensorflow:Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+I1206 01:33:21.433525 139936498272064 summary_op_util.py:66] Summary name metatrain_Pre-update loss is illegal; using metatrain_Pre-update_loss instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+I1206 01:33:21.435256 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 1 is illegal; using metatrain_Post-update_loss__step_1 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+I1206 01:33:21.436157 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 2 is illegal; using metatrain_Post-update_loss__step_2 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+I1206 01:33:21.436875 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 3 is illegal; using metatrain_Post-update_loss__step_3 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+I1206 01:33:21.437543 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 4 is illegal; using metatrain_Post-update_loss__step_4 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+I1206 01:33:21.438301 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 5 is illegal; using metatrain_Post-update_loss__step_5 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+I1206 01:33:21.439074 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 6 is illegal; using metatrain_Post-update_loss__step_6 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+I1206 01:33:21.439738 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 7 is illegal; using metatrain_Post-update_loss__step_7 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+I1206 01:33:21.440447 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 8 is illegal; using metatrain_Post-update_loss__step_8 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+I1206 01:33:21.441131 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 9 is illegal; using metatrain_Post-update_loss__step_9 instead.
+INFO:tensorflow:Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+I1206 01:33:21.441858 139936498272064 summary_op_util.py:66] Summary name metatrain_Post-update loss, step 10 is illegal; using metatrain_Post-update_loss__step_10 instead.
+INFO:tensorflow:Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+I1206 01:33:21.671476 139936498272064 saver.py:1284] Restoring parameters from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01stopgradnonorm/model69999
+
+segundos: {'derecha': 22.794675500015728, 'izquierda': 22.080710600013845, 'todo': 22.78605689998949} (total 68.1)

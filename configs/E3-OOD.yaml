@@ -1,0 +1,28 @@
+# Experiment E3 — Navegación 2D fuera de distribución. Solo evaluación.
+# Todo es [NUESTRO] salvo el protocolo de cada corrida evaluada
+# (configs/<SPEC>.yaml: alpha de test, terminación, recompensa, 40 trayectorias, pasos 0..4, eval_seed 4).
+spec: E3-OOD
+seeds: [0, 1, 2]
+goals:
+  count: 40                  # como el protocolo oficial (test_maml_point.py:26)
+  seed: 1                    # E3_GOALS_SEED: fijada antes de ver resultados, no se cambia
+  inner: 0.5                 # OOD: max(|gx|, |gy|) > inner (el cuadrado de entrenamiento es [-0.5, 0.5]^2)
+  outer: 1.0                 # metas en el anillo [-1, 1]^2 \ [-0.5, 0.5]^2
+figure_goal_id: 6            # goals[6], la meta de la Fig. 4 (make_paths_plot.py:8)
+figure_goal_ood: 0           # goals_ood[0], sin elegir
+arrive_radius: 0.01          # fraccion_llega_001: final_distance < 0.01 (criterio uniforme)
+table_steps: [0, 1, 3]       # tab_e3_ood
+figure_steps: 4              # pasos 0..3, como la Fig. 4
+principal: [N2-MAML, N2-PRE, N2-RANDOM, N2-ORACLE, E9-N2-100IT, E9-N2-COD, E1-N2-FOMAML, E1-N2-FOMAML-100IT]
+secundario: [N1-MAML, N1-FOMAML, N1-PRE, N1-MAML-ADAM, N1-RANDOM, N1-ORACLE]
+pairs:                       # diferencia pareada MAML - preentrenado por meta, pasos 1 y 3
+  steps: [1, 3]
+  principal: [[E9-N2-100IT, N2-PRE], [N2-MAML, N2-PRE], [E9-N2-COD, N2-PRE], [E1-N2-FOMAML-100IT, N2-PRE],
+              [E1-N2-FOMAML, N2-PRE]]
+  secundario: [[N1-MAML, N1-PRE], [N1-FOMAML, N1-PRE], [N1-MAML-ADAM, N1-PRE]]
+h4:                          # fig_e3_variantes_h4: std sano contra std colapsado (escala -dist)
+  sano: [E9-N2-100IT, E1-N2-FOMAML-100IT, N1-MAML-ADAM]
+  colapsado: [N2-MAML, E1-N2-FOMAML, N1-MAML]
+distance_figure: [E9-N2-100IT, N2-MAML, N2-PRE, N2-ORACLE]
+trajectories: {specs: [E9-N2-100IT, N2-PRE], seed: 0, steps: [0, 3], lim: 1.25}
+smoke: {goals: 8, trajectories: 4, seeds: [0]}

@@ -1,0 +1,39 @@
+% main.tex — Monografía de Aprendizaje por Refuerzo sobre MAML (Finn, Abbeel y Levine, 2017).
+% Compilar desde informe/ con:  latexmk -pdf main.tex   (o .\compilar.ps1, que además
+% copia el PDF a ../entrega/).
+\documentclass[12pt,a4paper]{article}
+\input{preambulo}
+
+\begin{document}
+
+% La portada no lleva ancla de página (evita el destino duplicado page.1).
+\hypersetup{pageanchor=false}
+\input{portada}
+\hypersetup{pageanchor=true}
+
+\pagenumbering{roman}
+{\singlespacing\tableofcontents}
+\clearpage
+\pagenumbering{arabic}
+
+\input{secciones/01_introduccion}
+\newpage
+\input{secciones/02_maml}
+\input{secciones/03_sinusoides}
+\newpage
+\input{secciones/04_clasificacion}
+\newpage
+\input{secciones/05_navegacion}
+\newpage
+\input{secciones/06_locomocion}
+\newpage
+\input{secciones/07_discusion}
+\newpage
+\input{secciones/08_conclusiones}
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{Bibliografía}
+\printbibliography[title={Bibliografía}]
+
+\end{document}

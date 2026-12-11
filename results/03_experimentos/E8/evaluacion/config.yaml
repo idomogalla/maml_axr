@@ -1,0 +1,38 @@
+spec: E8-EVAL
+methods:
+- MAML
+- FOMAML
+train_specs:
+  MAML:
+    0.01: S1-MAML
+    0.001: E8-MAML
+  FOMAML:
+    0.01: S1-FOMAML
+    0.001: E8-FOMAML
+test_alphas:
+- 0.01
+- 0.001
+ks:
+- 5
+- 10
+- 20
+steps: 10
+grid_tasks: 1000
+grid_points: 100
+grid_seed: 1234
+official_tasks: 600
+diverge_mse: 100.0
+seeds:
+- 0
+- 1
+- 2
+corridas:
+- 0
+- 1
+- 2
+smoke:
+  tasks: 20
+  seeds:
+  - 0
+  corridas:
+  - 0

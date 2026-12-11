@@ -1,0 +1,476 @@
+$ scripts/eval_e2_ood_sinusoides.py --device cuda
+# 2026-12-05T15:59:43.547196+00:00
+S1-MAML semilla 0: modelo results\01_sinusoides\S1-MAML\seed0\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-MAML ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.754 / 0.141 / 0.0697 / 0.0615 | divergen 1
+  S1-MAML ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.754 / 0.0776 / 0.0272 / 0.0218 | divergen 0
+  S1-MAML E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.217 / 0.245 / 0.209 | cociente OOD/ID 1.1 / 1.79 / 3.55 / 3.48 | divergen 63
+  S1-MAML E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.163 / 0.122 / 0.0864 | cociente OOD/ID 1.1 / 2.48 / 5.08 / 4.22 | divergen 13
+  S1-MAML E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 0.86 / 0.706 / 0.624 | cociente OOD/ID 2.98 / 5.49 / 7.89 / 8.25 | divergen 24
+  S1-MAML E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 0.649 / 0.318 / 0.255 | cociente OOD/ID 2.98 / 6.95 / 10.2 / 9.59 | divergen 8
+  S1-MAML E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.753 / 0.14 / 0.069 / 0.061 | cociente OOD/ID 0.999 / 0.999 / 0.998 / 0.998 | divergen 1
+  S1-MAML E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.753 / 0.0778 / 0.0271 / 0.0215 | cociente OOD/ID 0.999 / 0.997 / 0.994 / 0.992 | divergen 0
+  S1-MAML E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 8.68 / 12.9 / 12.2 / 12 | cociente OOD/ID 15.7 / 94.6 / 192 / 222 | divergen 79
+  S1-MAML E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 8.68 / 12.5 / 12.2 / 12.1 | cociente OOD/ID 15.7 / 166 / 531 / 644 | divergen 63
+S1-MAML semilla 1: modelo results\01_sinusoides\S1-MAML\seed1\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-MAML ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.74 / 0.145 / 0.0968 / 0.0823 | divergen 12
+  S1-MAML ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.74 / 0.0786 / 0.0335 / 0.0249 | divergen 2
+  S1-MAML E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.764 / 0.232 / 0.774 / 0.64 | cociente OOD/ID 1.1 / 1.91 / 12.7 / 12.9 | divergen 651
+  S1-MAML E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.764 / 0.175 / 0.42 / 0.245 | cociente OOD/ID 1.1 / 2.64 / 15.4 / 13.1 | divergen 412
+  S1-MAML E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.2 / 0.912 / 0.78 / 0.731 | cociente OOD/ID 2.97 / 5.38 / 7.23 / 7.47 | divergen 39
+  S1-MAML E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.2 / 0.664 / 0.36 / 0.263 | cociente OOD/ID 2.97 / 7.21 / 9.83 / 9.66 | divergen 6
+  S1-MAML E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.739 / 0.145 / 0.0958 / 0.082 | cociente OOD/ID 0.999 / 0.998 / 0.998 / 0.998 | divergen 12
+  S1-MAML E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.739 / 0.0787 / 0.0335 / 0.0247 | cociente OOD/ID 0.999 / 0.997 / 0.994 / 0.993 | divergen 2
+  S1-MAML E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 6.51 / 13.5 / 12.4 / 12.6 | cociente OOD/ID 11.8 / 85.8 / 135 / 157 | divergen 186
+  S1-MAML E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 6.51 / 13.1 / 12.4 / 12.5 | cociente OOD/ID 11.8 / 153 / 398 / 498 | divergen 167
+S1-MAML semilla 2: modelo results\01_sinusoides\S1-MAML\seed2\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-MAML ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.754 / 0.138 / 0.0627 / 0.0554 | divergen 0
+  S1-MAML ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.754 / 0.076 / 0.0256 / 0.0205 | divergen 0
+  S1-MAML E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.777 / 0.23 / 0.217 / 0.19 | cociente OOD/ID 1.1 / 2.01 / 3.72 / 3.56 | divergen 100
+  S1-MAML E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.777 / 0.177 / 0.112 / 0.0851 | cociente OOD/ID 1.1 / 2.7 / 5.07 / 4.52 | divergen 36
+  S1-MAML E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.11 / 0.788 / 0.654 / 0.56 | cociente OOD/ID 2.89 / 5.07 / 8.3 / 8.32 | divergen 31
+  S1-MAML E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.11 / 0.589 / 0.29 / 0.218 | cociente OOD/ID 2.89 / 7.05 / 9.45 / 8.22 | divergen 5
+  S1-MAML E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.137 / 0.0625 / 0.0552 | cociente OOD/ID 0.999 / 0.999 / 0.998 / 0.998 | divergen 0
+  S1-MAML E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.0758 / 0.0253 / 0.0202 | cociente OOD/ID 0.999 / 0.997 / 0.992 / 0.99 | divergen 0
+  S1-MAML E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 14.1 / 18.5 / 17.4 / 17.3 | cociente OOD/ID 24.6 / 144 / 316 / 359 | divergen 244
+  S1-MAML E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 14.1 / 18 / 17.5 / 17.3 | cociente OOD/ID 24.6 / 254 / 832 / 988 | divergen 237
+S1-FOMAML semilla 0: modelo results\01_sinusoides\S1-FOMAML\seed0\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-FOMAML ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 1.67 / 0.233 / 0.112 / 0.101 | divergen 0
+  S1-FOMAML ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 1.67 / 0.141 / 0.0411 / 0.034 | divergen 0
+  S1-FOMAML E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.791 / 0.237 / 0.213 / 0.195 | cociente OOD/ID 0.647 / 1.17 / 2.21 / 2.23 | divergen 27
+  S1-FOMAML E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.791 / 0.188 / 0.1 / 0.0823 | cociente OOD/ID 0.647 / 1.62 / 2.86 / 2.68 | divergen 1
+  S1-FOMAML E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.86 / 1.16 / 0.817 / 0.775 | cociente OOD/ID 1.94 / 4.47 / 6.14 / 6.58 | divergen 0
+  S1-FOMAML E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.86 / 1.02 / 0.554 / 0.439 | cociente OOD/ID 1.94 / 6.17 / 10.8 / 10.5 | divergen 0
+  S1-FOMAML E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.66 / 0.232 / 0.112 / 0.0996 | cociente OOD/ID 0.997 / 1 / 0.998 / 0.998 | divergen 0
+  S1-FOMAML E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 1.66 / 0.141 / 0.0407 / 0.0338 | cociente OOD/ID 0.997 / 1 / 0.997 / 0.996 | divergen 0
+  S1-FOMAML E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 12.1 / 13.5 / 13.7 / 13.7 | cociente OOD/ID 9.7 / 66 / 146 / 161 | divergen 83
+  S1-FOMAML E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 12.1 / 13.3 / 13.4 / 13.5 | cociente OOD/ID 9.7 / 103 / 390 / 473 | divergen 83
+S1-FOMAML semilla 1: modelo results\01_sinusoides\S1-FOMAML\seed1\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-FOMAML ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 1.33 / 0.216 / 0.103 / 0.0958 | divergen 0
+  S1-FOMAML ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 1.33 / 0.128 / 0.0366 / 0.0315 | divergen 0
+  S1-FOMAML E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.266 / 0.23 / 0.204 | cociente OOD/ID 0.753 / 1.36 / 2.36 / 2.35 | divergen 34
+  S1-FOMAML E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.2 / 0.115 / 0.0823 | cociente OOD/ID 0.753 / 1.93 / 3.68 / 3.08 | divergen 17
+  S1-FOMAML E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.52 / 1.05 / 0.785 / 0.752 | cociente OOD/ID 2.2 / 4.21 / 6.16 / 6.28 | divergen 2
+  S1-FOMAML E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.52 / 0.888 / 0.499 / 0.401 | cociente OOD/ID 2.2 / 5.76 / 9.89 / 9.53 | divergen 0
+  S1-FOMAML E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.32 / 0.217 / 0.103 / 0.096 | cociente OOD/ID 0.997 / 1 / 0.999 / 0.999 | divergen 0
+  S1-FOMAML E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 1.32 / 0.127 / 0.0363 / 0.0311 | cociente OOD/ID 0.997 / 1 / 0.998 / 0.997 | divergen 0
+  S1-FOMAML E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 7.47 / 9.45 / 8.83 / 8.87 | cociente OOD/ID 7.89 / 37.2 / 86.1 / 93.3 | divergen 14
+  S1-FOMAML E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 7.47 / 9.39 / 9.37 / 9.39 | cociente OOD/ID 7.89 / 64.6 / 241 / 293 | divergen 13
+S1-FOMAML semilla 2: modelo results\01_sinusoides\S1-FOMAML\seed2\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-FOMAML ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 2.53 / 0.279 / 0.118 / 0.109 | divergen 0
+  S1-FOMAML ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.53 / 0.166 / 0.0413 / 0.0347 | divergen 0
+  S1-FOMAML E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.853 / 0.267 / 0.208 / 0.191 | cociente OOD/ID 0.489 / 1.11 / 2.04 / 1.95 | divergen 18
+  S1-FOMAML E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.853 / 0.203 / 0.0971 / 0.0756 | cociente OOD/ID 0.489 / 1.43 / 2.69 / 2.56 | divergen 1
+  S1-FOMAML E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 3.6 / 1.12 / 0.717 / 0.671 | cociente OOD/ID 1.63 / 3.85 / 4.94 / 4.8 | divergen 0
+  S1-FOMAML E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 3.6 / 0.897 / 0.404 / 0.301 | cociente OOD/ID 1.63 / 4.96 / 7.17 / 6.48 | divergen 0
+  S1-FOMAML E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 2.52 / 0.277 / 0.118 / 0.108 | cociente OOD/ID 0.996 / 1 / 0.998 / 0.998 | divergen 0
+  S1-FOMAML E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 2.52 / 0.166 / 0.0411 / 0.0344 | cociente OOD/ID 0.996 / 1 / 0.997 / 0.996 | divergen 0
+  S1-FOMAML E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 16.8 / 13.2 / 12.9 / 13 | cociente OOD/ID 8.48 / 49.7 / 119 / 127 | divergen 33
+  S1-FOMAML E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 16.8 / 12.8 / 13.1 / 13.1 | cociente OOD/ID 8.48 / 77.7 / 332 / 408 | divergen 32
+S1-PRE semilla 0: modelo results\01_sinusoides\S1-PRE\seed0\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-PRE ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.576 / 0.475 / 0.456 | divergen 0
+  S1-PRE ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.519 / 0.374 / 0.314 | divergen 0
+  S1-PRE E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.76 / 0.715 / 0.689 / 0.676 | cociente OOD/ID 1.1 / 1.36 / 1.55 / 1.61 | divergen 0
+  S1-PRE E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.76 / 0.772 / 0.672 / 0.596 | cociente OOD/ID 1.1 / 1.62 / 1.87 / 1.98 | divergen 0
+  S1-PRE E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.23 / 1.88 / 1.61 / 1.54 | cociente OOD/ID 3.03 / 3.16 / 2.99 / 2.96 | divergen 0
+  S1-PRE E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.23 / 1.6 / 1.15 / 0.975 | cociente OOD/ID 3.03 / 2.99 / 2.8 / 2.87 | divergen 0
+  S1-PRE E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.751 / 0.575 / 0.473 / 0.454 | cociente OOD/ID 0.999 / 0.998 / 0.998 / 0.997 | divergen 0
+  S1-PRE E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.751 / 0.52 / 0.372 / 0.311 | cociente OOD/ID 0.999 / 0.999 / 0.996 / 0.994 | divergen 0
+  S1-PRE E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.03 / 1.05 / 1.05 | cociente OOD/ID 1.34 / 1.82 / 2.24 / 2.37 | divergen 0
+  S1-PRE E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.09 / 1.11 / 1.13 | cociente OOD/ID 1.34 / 2.22 / 3.17 / 3.73 | divergen 0
+S1-PRE semilla 1: modelo results\01_sinusoides\S1-PRE\seed1\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-PRE ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.761 / 0.618 / 0.541 / 0.523 | divergen 0
+  S1-PRE ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.761 / 0.581 / 0.414 / 0.354 | divergen 0
+  S1-PRE E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.729 / 0.717 / 0.712 | cociente OOD/ID 1.09 / 1.27 / 1.44 / 1.49 | divergen 0
+  S1-PRE E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.763 / 0.675 / 0.595 | cociente OOD/ID 1.09 / 1.43 / 1.71 / 1.71 | divergen 0
+  S1-PRE E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 1.79 / 1.58 / 1.52 | cociente OOD/ID 2.99 / 2.84 / 2.75 / 2.7 | divergen 0
+  S1-PRE E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 1.58 / 1.14 / 0.944 | cociente OOD/ID 2.99 / 2.78 / 2.55 / 2.49 | divergen 0
+  S1-PRE E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.76 / 0.617 / 0.54 / 0.523 | cociente OOD/ID 0.999 / 0.999 / 0.998 / 0.998 | divergen 0
+  S1-PRE E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.76 / 0.58 / 0.413 / 0.353 | cociente OOD/ID 0.999 / 0.999 / 0.996 / 0.995 | divergen 0
+  S1-PRE E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.04 / 1.05 / 1.06 | cociente OOD/ID 1.33 / 1.76 / 2.1 / 2.23 | divergen 0
+  S1-PRE E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.12 / 1.16 / 1.18 | cociente OOD/ID 1.33 / 2.05 / 2.95 / 3.56 | divergen 0
+S1-PRE semilla 2: modelo results\01_sinusoides\S1-PRE\seed2\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-PRE ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.573 / 0.477 / 0.456 | divergen 0
+  S1-PRE ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.512 / 0.37 / 0.306 | divergen 0
+  S1-PRE E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.759 / 0.714 / 0.691 / 0.683 | cociente OOD/ID 1.1 / 1.35 / 1.54 / 1.62 | divergen 0
+  S1-PRE E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.759 / 0.763 / 0.665 / 0.583 | cociente OOD/ID 1.1 / 1.65 / 1.92 / 1.95 | divergen 0
+  S1-PRE E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.21 / 1.9 / 1.63 / 1.51 | cociente OOD/ID 3.02 / 3.11 / 3 / 2.96 | divergen 0
+  S1-PRE E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.21 / 1.64 / 1.16 / 0.969 | cociente OOD/ID 3.02 / 3 / 2.79 / 2.8 | divergen 0
+  S1-PRE E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.75 / 0.572 / 0.476 / 0.454 | cociente OOD/ID 0.999 / 0.998 / 0.998 / 0.998 | divergen 0
+  S1-PRE E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.75 / 0.511 / 0.368 / 0.304 | cociente OOD/ID 0.999 / 0.998 / 0.996 / 0.994 | divergen 0
+  S1-PRE E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.02 / 1.03 / 1.04 | cociente OOD/ID 1.36 / 1.81 / 2.22 / 2.38 | divergen 0
+  S1-PRE E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.06 / 1.09 / 1.1 | cociente OOD/ID 1.36 / 2.2 / 3.11 / 3.82 | divergen 0
+S1-ORACLE semilla 0: modelo results\01_sinusoides\S1-ORACLE\seed0\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-ORACLE ID_k5            MSE rel. mediana (pasos [0]) 0.000721 | divergen 0
+  S1-ORACLE ID_k10           MSE rel. mediana (pasos [0]) 0.000721 | divergen 0
+  S1-ORACLE E2a_k5           MSE rel. mediana (pasos [0]) 0.214 | cociente OOD/ID 280 | divergen 0
+  S1-ORACLE E2a_k10          MSE rel. mediana (pasos [0]) 0.214 | cociente OOD/ID 280 | divergen 0
+  S1-ORACLE E2b_k5           MSE rel. mediana (pasos [0]) 0.28 | cociente OOD/ID 234 | divergen 0
+  S1-ORACLE E2b_k10          MSE rel. mediana (pasos [0]) 0.28 | cociente OOD/ID 234 | divergen 0
+  S1-ORACLE E2c_dentro_k5    MSE rel. mediana (pasos [0]) 0.000715 | cociente OOD/ID 0.997 | divergen 0
+  S1-ORACLE E2c_dentro_k10   MSE rel. mediana (pasos [0]) 0.000715 | cociente OOD/ID 0.997 | divergen 0
+  S1-ORACLE E2c_fuera_k5     MSE rel. mediana (pasos [0]) 3.45 | cociente OOD/ID 4.79e+03 | divergen 0
+  S1-ORACLE E2c_fuera_k10    MSE rel. mediana (pasos [0]) 3.45 | cociente OOD/ID 4.79e+03 | divergen 0
+S1-ORACLE semilla 1: modelo results\01_sinusoides\S1-ORACLE\seed1\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-ORACLE ID_k5            MSE rel. mediana (pasos [0]) 0.000815 | divergen 0
+  S1-ORACLE ID_k10           MSE rel. mediana (pasos [0]) 0.000815 | divergen 0
+  S1-ORACLE E2a_k5           MSE rel. mediana (pasos [0]) 0.191 | cociente OOD/ID 245 | divergen 0
+  S1-ORACLE E2a_k10          MSE rel. mediana (pasos [0]) 0.191 | cociente OOD/ID 245 | divergen 0
+  S1-ORACLE E2b_k5           MSE rel. mediana (pasos [0]) 0.65 | cociente OOD/ID 478 | divergen 0
+  S1-ORACLE E2b_k10          MSE rel. mediana (pasos [0]) 0.65 | cociente OOD/ID 478 | divergen 0
+  S1-ORACLE E2c_dentro_k5    MSE rel. mediana (pasos [0]) 0.000805 | cociente OOD/ID 0.993 | divergen 0
+  S1-ORACLE E2c_dentro_k10   MSE rel. mediana (pasos [0]) 0.000805 | cociente OOD/ID 0.993 | divergen 0
+  S1-ORACLE E2c_fuera_k5     MSE rel. mediana (pasos [0]) 5.8 | cociente OOD/ID 6.26e+03 | divergen 0
+  S1-ORACLE E2c_fuera_k10    MSE rel. mediana (pasos [0]) 5.8 | cociente OOD/ID 6.26e+03 | divergen 0
+S1-ORACLE semilla 2: modelo results\01_sinusoides\S1-ORACLE\seed2\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-ORACLE ID_k5            MSE rel. mediana (pasos [0]) 0.00105 | divergen 0
+  S1-ORACLE ID_k10           MSE rel. mediana (pasos [0]) 0.00105 | divergen 0
+  S1-ORACLE E2a_k5           MSE rel. mediana (pasos [0]) 0.499 | cociente OOD/ID 468 | divergen 0
+  S1-ORACLE E2a_k10          MSE rel. mediana (pasos [0]) 0.499 | cociente OOD/ID 468 | divergen 0
+  S1-ORACLE E2b_k5           MSE rel. mediana (pasos [0]) 0.445 | cociente OOD/ID 295 | divergen 0
+  S1-ORACLE E2b_k10          MSE rel. mediana (pasos [0]) 0.445 | cociente OOD/ID 295 | divergen 0
+  S1-ORACLE E2c_dentro_k5    MSE rel. mediana (pasos [0]) 0.00103 | cociente OOD/ID 0.994 | divergen 0
+  S1-ORACLE E2c_dentro_k10   MSE rel. mediana (pasos [0]) 0.00103 | cociente OOD/ID 0.994 | divergen 0
+  S1-ORACLE E2c_fuera_k5     MSE rel. mediana (pasos [0]) 4.78 | cociente OOD/ID 4.62e+03 | divergen 0
+  S1-ORACLE E2c_fuera_k10    MSE rel. mediana (pasos [0]) 4.78 | cociente OOD/ID 4.62e+03 | divergen 0
+
+Control contra la spec 01: 12/12 OK
+
+[PyTorch] MSE relativo, mediana (todas las corridas juntas) en los pasos [0, 1, 5, 10]; cociente OOD/ID y tareas que divergen (pasos 1-10)
+  MAML          ID_k5           rel 0.752 / 0.142 / 0.0754 / 0.0651  OOD/ID -                            divergen 10
+  MAML          E2a_k5          rel 0.768 / 0.226 / 0.308 / 0.256    OOD/ID 1.1 / 1.91 / 4.87 / 4.81     divergen 481
+  MAML          E2b_k5          rel 2.16 / 0.859 / 0.715 / 0.633     OOD/ID 2.93 / 5.29 / 7.76 / 7.99    divergen 60
+  MAML          E2c_dentro_k5   rel 0.751 / 0.141 / 0.0753 / 0.0646  OOD/ID 0.999 / 0.999 / 0.998 / 0.998 divergen 10
+  MAML          E2c_fuera_k5    rel 9.51 / 14.8 / 14.1 / 14.1        OOD/ID 15.9 / 106 / 200 / 231       divergen 311
+  MAML          ID_k10          rel 0.752 / 0.0771 / 0.0281 / 0.0224 OOD/ID -                            divergen 1
+  MAML          E2a_k10         rel 0.768 / 0.171 / 0.165 / 0.109    OOD/ID 1.1 / 2.61 / 6.59 / 5.78     divergen 294
+  MAML          E2b_k10         rel 2.16 / 0.64 / 0.325 / 0.244      OOD/ID 2.93 / 7.06 / 9.84 / 9.04    divergen 15
+  MAML          E2c_dentro_k10  rel 0.751 / 0.0769 / 0.0277 / 0.0221 OOD/ID 0.999 / 0.997 / 0.993 / 0.992 divergen 1
+  MAML          E2c_fuera_k10   rel 9.51 / 14.3 / 14 / 14.1          OOD/ID 15.9 / 185 / 567 / 705       divergen 248
+  FOMAML        ID_k5           rel 1.76 / 0.241 / 0.111 / 0.101     OOD/ID -                            divergen 0
+  FOMAML        E2a_k5          rel 0.795 / 0.257 / 0.219 / 0.195    OOD/ID 0.631 / 1.2 / 2.19 / 2.17    divergen 72
+  FOMAML        E2b_k5          rel 2.99 / 1.11 / 0.77 / 0.73        OOD/ID 1.89 / 4.12 / 5.69 / 5.98    divergen 4
+  FOMAML        E2c_dentro_k5   rel 1.75 / 0.241 / 0.11 / 0.1        OOD/ID 0.997 / 1 / 0.998 / 0.998    divergen 0
+  FOMAML        E2c_fuera_k5    rel 11.8 / 12 / 11.5 / 11.5          OOD/ID 8.69 / 49.5 / 116 / 126      divergen 108
+  FOMAML        ID_k10          rel 1.76 / 0.145 / 0.0396 / 0.0331   OOD/ID -                            divergen 0
+  FOMAML        E2a_k10         rel 0.795 / 0.196 / 0.103 / 0.0794   OOD/ID 0.631 / 1.64 / 3.11 / 2.75   divergen 17
+  FOMAML        E2b_k10         rel 2.99 / 0.932 / 0.483 / 0.375     OOD/ID 1.89 / 5.57 / 9.07 / 8.68    divergen 0
+  FOMAML        E2c_dentro_k10  rel 1.75 / 0.144 / 0.0395 / 0.0329   OOD/ID 0.997 / 1 / 0.997 / 0.997    divergen 0
+  FOMAML        E2c_fuera_k10   rel 11.8 / 11.7 / 11.8 / 11.9        OOD/ID 8.69 / 82.5 / 314 / 383      divergen 82
+  Preentrenado  ID_k5           rel 0.757 / 0.582 / 0.501 / 0.476    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k5          rel 0.761 / 0.718 / 0.698 / 0.691    OOD/ID 1.1 / 1.33 / 1.51 / 1.56     divergen 0
+  Preentrenado  E2b_k5          rel 2.21 / 1.86 / 1.61 / 1.52        OOD/ID 3 / 3.05 / 2.9 / 2.87        divergen 0
+  Preentrenado  E2c_dentro_k5   rel 0.755 / 0.582 / 0.5 / 0.474      OOD/ID 0.999 / 0.998 / 0.998 / 0.997 divergen 0
+  Preentrenado  E2c_fuera_k5    rel 1.01 / 1.03 / 1.04 / 1.05        OOD/ID 1.34 / 1.8 / 2.2 / 2.32      divergen 0
+  Preentrenado  ID_k10          rel 0.757 / 0.533 / 0.387 / 0.329    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k10         rel 0.761 / 0.766 / 0.671 / 0.59     OOD/ID 1.1 / 1.57 / 1.83 / 1.85     divergen 1
+  Preentrenado  E2b_k10         rel 2.21 / 1.61 / 1.15 / 0.967       OOD/ID 3 / 2.92 / 2.72 / 2.68       divergen 0
+  Preentrenado  E2c_dentro_k10  rel 0.755 / 0.532 / 0.385 / 0.328    OOD/ID 0.999 / 0.999 / 0.996 / 0.995 divergen 0
+  Preentrenado  E2c_fuera_k10   rel 1.01 / 1.09 / 1.12 / 1.13        OOD/ID 1.34 / 2.16 / 3.09 / 3.69    divergen 0
+  Oráculo       ID_k5           rel 0.000827                         OOD/ID -                            divergen -
+  Oráculo       E2a_k5          rel 0.271                            OOD/ID 333                          divergen -
+  Oráculo       E2b_k5          rel 0.429                            OOD/ID 315                          divergen -
+  Oráculo       E2c_dentro_k5   rel 0.000822                         OOD/ID 0.995                        divergen -
+  Oráculo       E2c_fuera_k5    rel 4.61                             OOD/ID 5.11e+03                     divergen -
+  Oráculo       ID_k10          rel 0.000827                         OOD/ID -                            divergen -
+  Oráculo       E2a_k10         rel 0.271                            OOD/ID 333                          divergen -
+  Oráculo       E2b_k10         rel 0.429                            OOD/ID 315                          divergen -
+  Oráculo       E2c_dentro_k10  rel 0.000822                         OOD/ID 0.995                        divergen -
+  Oráculo       E2c_fuera_k10   rel 4.61                             OOD/ID 5.11e+03                     divergen -
+
+====================================================================================================
+$ scripts/eval_e2_ood_sinusoides.py --tf1
+# 2026-12-05T16:06:50.443064+00:00
+S1-MAML corrida 0 ID: Docker (1000 tareas)
+S1-MAML corrida 0 E2a: Docker (1000 tareas)
+S1-MAML corrida 0 E2b: Docker (1000 tareas)
+S1-MAML corrida 0 E2c: Docker (1000 tareas)
+  S1-MAML corrida 0 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.744 / 0.138 / 0.119 / 0.0945 | divergen 6
+  S1-MAML corrida 0 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.744 / 0.0793 / 0.0403 / 0.0281 | divergen 2
+  S1-MAML corrida 0 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.767 / 0.211 / 0.507 / 0.425 | cociente OOD/ID 1.1 / 1.84 / 5.36 / 5.84 | divergen 248
+  S1-MAML corrida 0 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.767 / 0.16 / 0.374 / 0.217 | cociente OOD/ID 1.1 / 2.46 / 9.55 / 8.98 | divergen 131
+  S1-MAML corrida 0 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.18 / 0.87 / 1.07 / 0.879 | cociente OOD/ID 2.94 / 5.29 / 8.11 / 8.11 | divergen 74
+  S1-MAML corrida 0 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.18 / 0.649 / 0.442 / 0.286 | cociente OOD/ID 2.94 / 7.25 / 9.34 / 9.07 | divergen 18
+  S1-MAML corrida 0 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.743 / 0.138 / 0.119 / 0.0941 | cociente OOD/ID 0.999 / 0.999 / 0.998 / 0.998 | divergen 6
+  S1-MAML corrida 0 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.743 / 0.0785 / 0.0397 / 0.0275 | cociente OOD/ID 0.999 / 0.997 / 0.994 / 0.992 | divergen 2
+  S1-MAML corrida 0 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 9.99 / 14.2 / 14.1 / 13.7 | cociente OOD/ID 18.2 / 106 / 143 / 176 | divergen 119
+  S1-MAML corrida 0 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 9.99 / 13.5 / 13.5 / 13.3 | cociente OOD/ID 18.2 / 186 / 434 / 602 | divergen 100
+S1-MAML corrida 1 ID: Docker (1000 tareas)
+S1-MAML corrida 1 E2a: Docker (1000 tareas)
+S1-MAML corrida 1 E2b: Docker (1000 tareas)
+S1-MAML corrida 1 E2c: Docker (1000 tareas)
+  S1-MAML corrida 1 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.743 / 0.157 / 0.0862 / 0.0703 | divergen 0
+  S1-MAML corrida 1 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.743 / 0.09 / 0.0288 / 0.0228 | divergen 0
+  S1-MAML corrida 1 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.757 / 0.244 / 0.309 / 0.267 | cociente OOD/ID 1.11 / 1.8 / 4.51 / 4.42 | divergen 111
+  S1-MAML corrida 1 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.757 / 0.189 / 0.191 / 0.111 | cociente OOD/ID 1.11 / 2.54 / 7.35 / 5.97 | divergen 44
+  S1-MAML corrida 1 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.22 / 0.813 / 0.71 / 0.644 | cociente OOD/ID 3.07 / 4.51 / 7.18 / 7.44 | divergen 11
+  S1-MAML corrida 1 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.22 / 0.568 / 0.354 / 0.274 | cociente OOD/ID 3.07 / 5.63 / 10.4 / 9.49 | divergen 10
+  S1-MAML corrida 1 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.741 / 0.156 / 0.0863 / 0.0698 | cociente OOD/ID 0.999 / 0.999 / 0.998 / 0.998 | divergen 0
+  S1-MAML corrida 1 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.741 / 0.0894 / 0.0287 / 0.0226 | cociente OOD/ID 0.999 / 0.998 / 0.993 / 0.992 | divergen 0
+  S1-MAML corrida 1 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 10.2 / 16.1 / 15.3 / 15.5 | cociente OOD/ID 17.9 / 104 / 205 / 251 | divergen 202
+  S1-MAML corrida 1 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 10.2 / 16 / 15.8 / 16 | cociente OOD/ID 17.9 / 173 / 594 / 743 | divergen 216
+S1-MAML corrida 2 ID: Docker (1000 tareas)
+S1-MAML corrida 2 E2a: Docker (1000 tareas)
+S1-MAML corrida 2 E2b: Docker (1000 tareas)
+S1-MAML corrida 2 E2c: Docker (1000 tareas)
+  S1-MAML corrida 2 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.741 / 0.148 / 0.0674 / 0.061 | divergen 0
+  S1-MAML corrida 2 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.741 / 0.0796 / 0.0258 / 0.021 | divergen 0
+  S1-MAML corrida 2 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.242 / 0.221 / 0.2 | cociente OOD/ID 1.1 / 1.89 / 3.79 / 3.85 | divergen 26
+  S1-MAML corrida 2 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.198 / 0.118 / 0.09 | cociente OOD/ID 1.1 / 2.69 / 5.59 / 4.89 | divergen 2
+  S1-MAML corrida 2 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 1 / 0.68 / 0.634 | cociente OOD/ID 2.95 / 5.51 / 8.06 / 8.35 | divergen 2
+  S1-MAML corrida 2 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 0.808 / 0.375 / 0.289 | cociente OOD/ID 2.95 / 7.06 / 11.8 / 10.9 | divergen 0
+  S1-MAML corrida 2 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.74 / 0.148 / 0.0675 / 0.0607 | cociente OOD/ID 0.999 / 0.999 / 0.999 / 0.999 | divergen 0
+  S1-MAML corrida 2 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.74 / 0.079 / 0.0256 / 0.0207 | cociente OOD/ID 0.999 / 0.998 / 0.996 / 0.994 | divergen 0
+  S1-MAML corrida 2 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 8.04 / 12.2 / 11.1 / 11 | cociente OOD/ID 14.4 / 91.9 / 184 / 199 | divergen 106
+  S1-MAML corrida 2 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 8.04 / 11.8 / 11.3 / 11.4 | cociente OOD/ID 14.4 / 160 / 492 / 585 | divergen 76
+S1-FOMAML corrida 0 ID: Docker (1000 tareas)
+S1-FOMAML corrida 0 E2a: Docker (1000 tareas)
+S1-FOMAML corrida 0 E2b: Docker (1000 tareas)
+S1-FOMAML corrida 0 E2c: Docker (1000 tareas)
+  S1-FOMAML corrida 0 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 1.95 / 0.237 / 0.105 / 0.0948 | divergen 0
+  S1-FOMAML corrida 0 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 1.95 / 0.15 / 0.0402 / 0.031 | divergen 0
+  S1-FOMAML corrida 0 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.773 / 0.232 / 0.193 / 0.175 | cociente OOD/ID 0.561 / 1.07 / 2.04 / 2.1 | divergen 6
+  S1-FOMAML corrida 0 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.773 / 0.181 / 0.0958 / 0.0741 | cociente OOD/ID 0.561 / 1.46 / 3.02 / 2.74 | divergen 1
+  S1-FOMAML corrida 0 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 3.35 / 1.15 / 0.749 / 0.705 | cociente OOD/ID 1.92 / 4.11 / 6.06 / 6.31 | divergen 0
+  S1-FOMAML corrida 0 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 3.35 / 0.959 / 0.492 / 0.386 | cociente OOD/ID 1.92 / 5.67 / 9.65 / 10.1 | divergen 0
+  S1-FOMAML corrida 0 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.94 / 0.237 / 0.105 / 0.0942 | cociente OOD/ID 0.996 / 0.999 / 0.998 / 0.998 | divergen 0
+  S1-FOMAML corrida 0 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 1.94 / 0.15 / 0.0395 / 0.0304 | cociente OOD/ID 0.996 / 0.999 / 0.994 / 0.993 | divergen 0
+  S1-FOMAML corrida 0 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 11.6 / 10.7 / 10.7 / 11 | cociente OOD/ID 7.51 / 41.9 / 104 / 122 | divergen 25
+  S1-FOMAML corrida 0 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 11.6 / 10.4 / 11 / 11.1 | cociente OOD/ID 7.51 / 66.4 / 306 / 390 | divergen 35
+S1-FOMAML corrida 1 ID: Docker (1000 tareas)
+S1-FOMAML corrida 1 E2a: Docker (1000 tareas)
+S1-FOMAML corrida 1 E2b: Docker (1000 tareas)
+S1-FOMAML corrida 1 E2c: Docker (1000 tareas)
+  S1-FOMAML corrida 1 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 1.85 / 0.235 / 0.0975 / 0.0879 | divergen 0
+  S1-FOMAML corrida 1 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 1.85 / 0.138 / 0.0353 / 0.028 | divergen 0
+  S1-FOMAML corrida 1 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.857 / 0.225 / 0.186 / 0.172 | cociente OOD/ID 0.619 / 1.13 / 2.13 / 2.18 | divergen 13
+  S1-FOMAML corrida 1 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.857 / 0.175 / 0.0921 / 0.067 | cociente OOD/ID 0.619 / 1.57 / 2.96 / 2.75 | divergen 0
+  S1-FOMAML corrida 1 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.79 / 1 / 0.727 / 0.684 | cociente OOD/ID 1.7 / 3.91 / 5.9 / 6.08 | divergen 0
+  S1-FOMAML corrida 1 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.79 / 0.856 / 0.437 / 0.343 | cociente OOD/ID 1.7 / 5.69 / 10 / 9.94 | divergen 0
+  S1-FOMAML corrida 1 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.84 / 0.236 / 0.0971 / 0.088 | cociente OOD/ID 0.997 / 1 / 0.999 / 0.999 | divergen 0
+  S1-FOMAML corrida 1 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 1.84 / 0.138 / 0.0351 / 0.0277 | cociente OOD/ID 0.997 / 1 / 0.997 / 0.996 | divergen 0
+  S1-FOMAML corrida 1 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 12.6 / 14.9 / 14.3 / 14.4 | cociente OOD/ID 9.24 / 71.8 / 175 / 193 | divergen 115
+  S1-FOMAML corrida 1 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 12.6 / 14.4 / 14.7 / 14.8 | cociente OOD/ID 9.24 / 117 / 524 / 674 | divergen 119
+S1-FOMAML corrida 2 ID: Docker (1000 tareas)
+S1-FOMAML corrida 2 E2a: Docker (1000 tareas)
+S1-FOMAML corrida 2 E2b: Docker (1000 tareas)
+S1-FOMAML corrida 2 E2c: Docker (1000 tareas)
+  S1-FOMAML corrida 2 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 1.12 / 0.174 / 0.078 / 0.0711 | divergen 0
+  S1-FOMAML corrida 2 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 1.12 / 0.104 / 0.0298 / 0.024 | divergen 0
+  S1-FOMAML corrida 2 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.776 / 0.243 / 0.191 / 0.168 | cociente OOD/ID 0.83 / 1.62 / 2.71 / 2.68 | divergen 19
+  S1-FOMAML corrida 2 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.776 / 0.192 / 0.0945 / 0.0717 | cociente OOD/ID 0.83 / 2.24 / 3.74 / 3.27 | divergen 7
+  S1-FOMAML corrida 2 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.25 / 1.02 / 0.674 / 0.615 | cociente OOD/ID 2.39 / 4.99 / 7.14 / 7.05 | divergen 21
+  S1-FOMAML corrida 2 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.25 / 0.849 / 0.355 / 0.269 | cociente OOD/ID 2.39 / 6.45 / 9.99 / 9 | divergen 7
+  S1-FOMAML corrida 2 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.11 / 0.174 / 0.0777 / 0.0708 | cociente OOD/ID 0.999 / 1 / 0.999 / 0.999 | divergen 0
+  S1-FOMAML corrida 2 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 1.11 / 0.104 / 0.0297 / 0.0239 | cociente OOD/ID 0.999 / 0.999 / 0.997 / 0.996 | divergen 0
+  S1-FOMAML corrida 2 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 4.57 / 8.67 / 7.88 / 8.02 | cociente OOD/ID 5.34 / 52.4 / 111 / 127 | divergen 63
+  S1-FOMAML corrida 2 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 4.57 / 8.45 / 8.16 / 8.16 | cociente OOD/ID 5.34 / 85.3 / 330 / 395 | divergen 39
+S1-PRE corrida 0 ID: Docker (1000 tareas)
+S1-PRE corrida 0 E2a: Docker (1000 tareas)
+S1-PRE corrida 0 E2b: Docker (1000 tareas)
+S1-PRE corrida 0 E2c: Docker (1000 tareas)
+  S1-PRE corrida 0 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.745 / 0.585 / 0.504 / 0.492 | divergen 0
+  S1-PRE corrida 0 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.745 / 0.537 / 0.399 / 0.334 | divergen 0
+  S1-PRE corrida 0 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.763 / 0.725 / 0.711 / 0.708 | cociente OOD/ID 1.11 / 1.35 / 1.52 / 1.56 | divergen 0
+  S1-PRE corrida 0 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.763 / 0.778 / 0.689 / 0.599 | cociente OOD/ID 1.11 / 1.57 / 1.84 / 1.85 | divergen 0
+  S1-PRE corrida 0 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 1.81 / 1.58 / 1.5 | cociente OOD/ID 2.99 / 3 / 2.8 / 2.78 | divergen 0
+  S1-PRE corrida 0 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 1.57 / 1.08 / 0.889 | cociente OOD/ID 2.99 / 2.83 / 2.57 / 2.52 | divergen 0
+  S1-PRE corrida 0 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.744 / 0.584 / 0.502 / 0.491 | cociente OOD/ID 0.999 / 0.998 / 0.998 / 0.997 | divergen 0
+  S1-PRE corrida 0 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.744 / 0.537 / 0.398 / 0.333 | cociente OOD/ID 0.999 / 0.998 / 0.996 / 0.995 | divergen 0
+  S1-PRE corrida 0 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.03 / 1.05 / 1.05 | cociente OOD/ID 1.36 / 1.79 / 2.18 / 2.29 | divergen 0
+  S1-PRE corrida 0 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.11 / 1.13 / 1.13 | cociente OOD/ID 1.36 / 2.18 / 3.04 / 3.55 | divergen 0
+S1-PRE corrida 1 ID: Docker (1000 tareas)
+S1-PRE corrida 1 E2a: Docker (1000 tareas)
+S1-PRE corrida 1 E2b: Docker (1000 tareas)
+S1-PRE corrida 1 E2c: Docker (1000 tareas)
+  S1-PRE corrida 1 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.76 / 0.59 / 0.513 / 0.494 | divergen 0
+  S1-PRE corrida 1 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.76 / 0.546 / 0.391 / 0.341 | divergen 0
+  S1-PRE corrida 1 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.754 / 0.716 / 0.702 / 0.692 | cociente OOD/ID 1.09 / 1.33 / 1.52 / 1.54 | divergen 0
+  S1-PRE corrida 1 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.754 / 0.769 / 0.673 / 0.6 | cociente OOD/ID 1.09 / 1.54 / 1.83 / 1.88 | divergen 0
+  S1-PRE corrida 1 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.27 / 1.85 / 1.64 / 1.56 | cociente OOD/ID 3.09 / 3.06 / 2.92 / 2.9 | divergen 0
+  S1-PRE corrida 1 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.27 / 1.64 / 1.14 / 0.95 | cociente OOD/ID 3.09 / 2.91 / 2.73 / 2.68 | divergen 0
+  S1-PRE corrida 1 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.759 / 0.589 / 0.513 / 0.492 | cociente OOD/ID 0.999 / 0.998 / 0.998 / 0.997 | divergen 0
+  S1-PRE corrida 1 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.759 / 0.545 / 0.388 / 0.338 | cociente OOD/ID 0.999 / 0.999 / 0.996 / 0.995 | divergen 0
+  S1-PRE corrida 1 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.03 / 1.05 / 1.06 | cociente OOD/ID 1.33 / 1.78 / 2.14 / 2.23 | divergen 0
+  S1-PRE corrida 1 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.11 / 1.13 / 1.13 | cociente OOD/ID 1.33 / 2.11 / 3.05 / 3.72 | divergen 0
+S1-PRE corrida 2 ID: Docker (1000 tareas)
+S1-PRE corrida 2 E2a: Docker (1000 tareas)
+S1-PRE corrida 2 E2b: Docker (1000 tareas)
+S1-PRE corrida 2 E2c: Docker (1000 tareas)
+  S1-PRE corrida 2 ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.748 / 0.587 / 0.506 / 0.496 | divergen 0
+  S1-PRE corrida 2 ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.748 / 0.529 / 0.391 / 0.335 | divergen 0
+  S1-PRE corrida 2 E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.719 / 0.704 / 0.708 | cociente OOD/ID 1.11 / 1.35 / 1.51 / 1.53 | divergen 0
+  S1-PRE corrida 2 E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.775 / 0.675 / 0.596 | cociente OOD/ID 1.11 / 1.59 / 1.82 / 1.82 | divergen 0
+  S1-PRE corrida 2 E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 1.79 / 1.55 / 1.47 | cociente OOD/ID 2.97 / 3.01 / 2.84 / 2.73 | divergen 0
+  S1-PRE corrida 2 E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.19 / 1.58 / 1.07 / 0.886 | cociente OOD/ID 2.97 / 2.85 / 2.62 / 2.46 | divergen 0
+  S1-PRE corrida 2 E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.747 / 0.585 / 0.504 / 0.495 | cociente OOD/ID 0.999 / 0.998 / 0.998 / 0.997 | divergen 0
+  S1-PRE corrida 2 E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.747 / 0.528 / 0.389 / 0.333 | cociente OOD/ID 0.999 / 0.998 / 0.996 / 0.995 | divergen 0
+  S1-PRE corrida 2 E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.03 / 1.05 / 1.06 | cociente OOD/ID 1.35 / 1.8 / 2.18 / 2.26 | divergen 0
+  S1-PRE corrida 2 E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.12 / 1.12 / 1.12 | cociente OOD/ID 1.35 / 2.21 / 3.03 / 3.63 | divergen 0
+
+Control contra la spec 01: 12/12 OK
+
+[PyTorch] MSE relativo, mediana (todas las corridas juntas) en los pasos [0, 1, 5, 10]; cociente OOD/ID y tareas que divergen (pasos 1-10)
+  MAML          ID_k5           rel 0.752 / 0.142 / 0.0754 / 0.0651  OOD/ID -                            divergen 10
+  MAML          E2a_k5          rel 0.768 / 0.226 / 0.308 / 0.256    OOD/ID 1.1 / 1.91 / 4.87 / 4.81     divergen 481
+  MAML          E2b_k5          rel 2.16 / 0.859 / 0.715 / 0.633     OOD/ID 2.93 / 5.29 / 7.76 / 7.99    divergen 60
+  MAML          E2c_dentro_k5   rel 0.751 / 0.141 / 0.0753 / 0.0646  OOD/ID 0.999 / 0.999 / 0.998 / 0.998 divergen 10
+  MAML          E2c_fuera_k5    rel 9.51 / 14.8 / 14.1 / 14.1        OOD/ID 15.9 / 106 / 200 / 231       divergen 311
+  MAML          ID_k10          rel 0.752 / 0.0771 / 0.0281 / 0.0224 OOD/ID -                            divergen 1
+  MAML          E2a_k10         rel 0.768 / 0.171 / 0.165 / 0.109    OOD/ID 1.1 / 2.61 / 6.59 / 5.78     divergen 294
+  MAML          E2b_k10         rel 2.16 / 0.64 / 0.325 / 0.244      OOD/ID 2.93 / 7.06 / 9.84 / 9.04    divergen 15
+  MAML          E2c_dentro_k10  rel 0.751 / 0.0769 / 0.0277 / 0.0221 OOD/ID 0.999 / 0.997 / 0.993 / 0.992 divergen 1
+  MAML          E2c_fuera_k10   rel 9.51 / 14.3 / 14 / 14.1          OOD/ID 15.9 / 185 / 567 / 705       divergen 248
+  FOMAML        ID_k5           rel 1.76 / 0.241 / 0.111 / 0.101     OOD/ID -                            divergen 0
+  FOMAML        E2a_k5          rel 0.795 / 0.257 / 0.219 / 0.195    OOD/ID 0.631 / 1.2 / 2.19 / 2.17    divergen 72
+  FOMAML        E2b_k5          rel 2.99 / 1.11 / 0.77 / 0.73        OOD/ID 1.89 / 4.12 / 5.69 / 5.98    divergen 4
+  FOMAML        E2c_dentro_k5   rel 1.75 / 0.241 / 0.11 / 0.1        OOD/ID 0.997 / 1 / 0.998 / 0.998    divergen 0
+  FOMAML        E2c_fuera_k5    rel 11.8 / 12 / 11.5 / 11.5          OOD/ID 8.69 / 49.5 / 116 / 126      divergen 108
+  FOMAML        ID_k10          rel 1.76 / 0.145 / 0.0396 / 0.0331   OOD/ID -                            divergen 0
+  FOMAML        E2a_k10         rel 0.795 / 0.196 / 0.103 / 0.0794   OOD/ID 0.631 / 1.64 / 3.11 / 2.75   divergen 17
+  FOMAML        E2b_k10         rel 2.99 / 0.932 / 0.483 / 0.375     OOD/ID 1.89 / 5.57 / 9.07 / 8.68    divergen 0
+  FOMAML        E2c_dentro_k10  rel 1.75 / 0.144 / 0.0395 / 0.0329   OOD/ID 0.997 / 1 / 0.997 / 0.997    divergen 0
+  FOMAML        E2c_fuera_k10   rel 11.8 / 11.7 / 11.8 / 11.9        OOD/ID 8.69 / 82.5 / 314 / 383      divergen 82
+  Preentrenado  ID_k5           rel 0.757 / 0.582 / 0.501 / 0.476    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k5          rel 0.761 / 0.718 / 0.698 / 0.691    OOD/ID 1.1 / 1.33 / 1.51 / 1.56     divergen 0
+  Preentrenado  E2b_k5          rel 2.21 / 1.86 / 1.61 / 1.52        OOD/ID 3 / 3.05 / 2.9 / 2.87        divergen 0
+  Preentrenado  E2c_dentro_k5   rel 0.755 / 0.582 / 0.5 / 0.474      OOD/ID 0.999 / 0.998 / 0.998 / 0.997 divergen 0
+  Preentrenado  E2c_fuera_k5    rel 1.01 / 1.03 / 1.04 / 1.05        OOD/ID 1.34 / 1.8 / 2.2 / 2.32      divergen 0
+  Preentrenado  ID_k10          rel 0.757 / 0.533 / 0.387 / 0.329    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k10         rel 0.761 / 0.766 / 0.671 / 0.59     OOD/ID 1.1 / 1.57 / 1.83 / 1.85     divergen 1
+  Preentrenado  E2b_k10         rel 2.21 / 1.61 / 1.15 / 0.967       OOD/ID 3 / 2.92 / 2.72 / 2.68       divergen 0
+  Preentrenado  E2c_dentro_k10  rel 0.755 / 0.532 / 0.385 / 0.328    OOD/ID 0.999 / 0.999 / 0.996 / 0.995 divergen 0
+  Preentrenado  E2c_fuera_k10   rel 1.01 / 1.09 / 1.12 / 1.13        OOD/ID 1.34 / 2.16 / 3.09 / 3.69    divergen 0
+  Oráculo       ID_k5           rel 0.000827                         OOD/ID -                            divergen -
+  Oráculo       E2a_k5          rel 0.271                            OOD/ID 333                          divergen -
+  Oráculo       E2b_k5          rel 0.429                            OOD/ID 315                          divergen -
+  Oráculo       E2c_dentro_k5   rel 0.000822                         OOD/ID 0.995                        divergen -
+  Oráculo       E2c_fuera_k5    rel 4.61                             OOD/ID 5.11e+03                     divergen -
+  Oráculo       ID_k10          rel 0.000827                         OOD/ID -                            divergen -
+  Oráculo       E2a_k10         rel 0.271                            OOD/ID 333                          divergen -
+  Oráculo       E2b_k10         rel 0.429                            OOD/ID 315                          divergen -
+  Oráculo       E2c_dentro_k10  rel 0.000822                         OOD/ID 0.995                        divergen -
+  Oráculo       E2c_fuera_k10   rel 4.61                             OOD/ID 5.11e+03                     divergen -
+
+[autores (TF1)] MSE relativo, mediana (todas las corridas juntas) en los pasos [0, 1, 5, 10]; cociente OOD/ID y tareas que divergen (pasos 1-10)
+  MAML          ID_k5           rel 0.743 / 0.146 / 0.088 / 0.0728   OOD/ID -                            divergen 7
+  MAML          E2a_k5          rel 0.763 / 0.233 / 0.31 / 0.275     OOD/ID 1.1 / 1.83 / 4.39 / 4.54     divergen 255
+  MAML          E2b_k5          rel 2.19 / 0.913 / 0.793 / 0.704     OOD/ID 2.99 / 5.03 / 7.6 / 8.05     divergen 69
+  MAML          E2c_dentro_k5   rel 0.741 / 0.146 / 0.0872 / 0.0725  OOD/ID 0.999 / 0.999 / 0.998 / 0.998 divergen 7
+  MAML          E2c_fuera_k5    rel 9.39 / 14.1 / 13.3 / 13.3        OOD/ID 16.7 / 101 / 175 / 205       divergen 267
+  MAML          ID_k10          rel 0.743 / 0.0828 / 0.0303 / 0.0236 OOD/ID -                            divergen 2
+  MAML          E2a_k10         rel 0.763 / 0.181 / 0.181 / 0.123    OOD/ID 1.1 / 2.55 / 7.1 / 6.19      divergen 123
+  MAML          E2b_k10         rel 2.19 / 0.663 / 0.384 / 0.282     OOD/ID 2.99 / 6.59 / 10.7 / 9.91    divergen 19
+  MAML          E2c_dentro_k10  rel 0.741 / 0.0822 / 0.0302 / 0.0232 OOD/ID 0.999 / 0.998 / 0.994 / 0.993 divergen 2
+  MAML          E2c_fuera_k10   rel 9.39 / 13.7 / 13.4 / 13.5        OOD/ID 16.7 / 173 / 510 / 648       divergen 221
+  FOMAML        ID_k5           rel 1.56 / 0.213 / 0.0931 / 0.0817   OOD/ID -                            divergen 0
+  FOMAML        E2a_k5          rel 0.797 / 0.234 / 0.19 / 0.172     OOD/ID 0.67 / 1.24 / 2.3 / 2.32     divergen 32
+  FOMAML        E2b_k5          rel 2.77 / 1.05 / 0.716 / 0.673      OOD/ID 1.98 / 4.3 / 6.32 / 6.59     divergen 12
+  FOMAML        E2c_dentro_k5   rel 1.56 / 0.212 / 0.0927 / 0.0817   OOD/ID 0.998 / 1 / 0.999 / 0.999    divergen 0
+  FOMAML        E2c_fuera_k5    rel 9.04 / 11.3 / 11.2 / 11.3        OOD/ID 7.17 / 54 / 130 / 144        divergen 127
+  FOMAML        ID_k10          rel 1.56 / 0.13 / 0.0343 / 0.0273    OOD/ID -                            divergen 0
+  FOMAML        E2a_k10         rel 0.797 / 0.183 / 0.0939 / 0.0704  OOD/ID 0.67 / 1.73 / 3.22 / 2.96    divergen 8
+  FOMAML        E2b_k10         rel 2.77 / 0.884 / 0.426 / 0.329     OOD/ID 1.98 / 5.93 / 9.94 / 9.59    divergen 6
+  FOMAML        E2c_dentro_k10  rel 1.56 / 0.13 / 0.034 / 0.0271     OOD/ID 0.998 / 0.999 / 0.997 / 0.995 divergen 0
+  FOMAML        E2c_fuera_k10   rel 9.04 / 11.3 / 11.5 / 11.6        OOD/ID 7.17 / 90.2 / 376 / 467      divergen 100
+  Preentrenado  ID_k5           rel 0.752 / 0.588 / 0.507 / 0.494    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k5          rel 0.761 / 0.72 / 0.706 / 0.704     OOD/ID 1.1 / 1.34 / 1.52 / 1.55     divergen 0
+  Preentrenado  E2b_k5          rel 2.21 / 1.82 / 1.59 / 1.51        OOD/ID 3.01 / 3.03 / 2.86 / 2.78    divergen 0
+  Preentrenado  E2c_dentro_k5   rel 0.751 / 0.586 / 0.505 / 0.493    OOD/ID 0.999 / 0.998 / 0.998 / 0.997 divergen 0
+  Preentrenado  E2c_fuera_k5    rel 1.01 / 1.03 / 1.05 / 1.06        OOD/ID 1.34 / 1.79 / 2.15 / 2.26    divergen 0
+  Preentrenado  ID_k10          rel 0.752 / 0.536 / 0.394 / 0.337    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k10         rel 0.761 / 0.773 / 0.678 / 0.598    OOD/ID 1.1 / 1.57 / 1.83 / 1.85     divergen 0
+  Preentrenado  E2b_k10         rel 2.21 / 1.6 / 1.1 / 0.909         OOD/ID 3.01 / 2.87 / 2.65 / 2.56    divergen 0
+  Preentrenado  E2c_dentro_k10  rel 0.751 / 0.536 / 0.391 / 0.335    OOD/ID 0.999 / 0.999 / 0.996 / 0.995 divergen 0
+  Preentrenado  E2c_fuera_k10   rel 1.01 / 1.11 / 1.13 / 1.13        OOD/ID 1.34 / 2.17 / 3.04 / 3.63    divergen 0
+
+====================================================================================================
+$ scripts/eval_e2_ood_sinusoides.py --solo-reporte
+# 2026-12-06T19:13:36.243977+00:00
+
+Control contra la spec 01: 12/12 OK
+
+[PyTorch] MSE relativo, mediana (todas las corridas juntas) en los pasos [0, 1, 5, 10]; cociente OOD/ID y tareas que divergen (pasos 1-10)
+  MAML          ID_k5           rel 0.752 / 0.142 / 0.0754 / 0.0651  OOD/ID -                            divergen 10
+  MAML          E2a_k5          rel 0.768 / 0.226 / 0.308 / 0.256    OOD/ID 1.1 / 1.91 / 4.87 / 4.81     divergen 481
+  MAML          E2b_k5          rel 2.16 / 0.859 / 0.715 / 0.633     OOD/ID 2.93 / 5.29 / 7.76 / 7.99    divergen 60
+  MAML          E2c_dentro_k5   rel 0.751 / 0.141 / 0.0753 / 0.0646  OOD/ID 0.999 / 0.999 / 0.998 / 0.998 divergen 10
+  MAML          E2c_fuera_k5    rel 9.51 / 14.8 / 14.1 / 14.1        OOD/ID 15.9 / 106 / 200 / 231       divergen 311
+  MAML          ID_k10          rel 0.752 / 0.0771 / 0.0281 / 0.0224 OOD/ID -                            divergen 1
+  MAML          E2a_k10         rel 0.768 / 0.171 / 0.165 / 0.109    OOD/ID 1.1 / 2.61 / 6.59 / 5.78     divergen 294
+  MAML          E2b_k10         rel 2.16 / 0.64 / 0.325 / 0.244      OOD/ID 2.93 / 7.06 / 9.84 / 9.04    divergen 15
+  MAML          E2c_dentro_k10  rel 0.751 / 0.0769 / 0.0277 / 0.0221 OOD/ID 0.999 / 0.997 / 0.993 / 0.992 divergen 1
+  MAML          E2c_fuera_k10   rel 9.51 / 14.3 / 14 / 14.1          OOD/ID 15.9 / 185 / 567 / 705       divergen 248
+  FOMAML        ID_k5           rel 1.76 / 0.241 / 0.111 / 0.101     OOD/ID -                            divergen 0
+  FOMAML        E2a_k5          rel 0.795 / 0.257 / 0.219 / 0.195    OOD/ID 0.631 / 1.2 / 2.19 / 2.17    divergen 72
+  FOMAML        E2b_k5          rel 2.99 / 1.11 / 0.77 / 0.73        OOD/ID 1.89 / 4.12 / 5.69 / 5.98    divergen 4
+  FOMAML        E2c_dentro_k5   rel 1.75 / 0.241 / 0.11 / 0.1        OOD/ID 0.997 / 1 / 0.998 / 0.998    divergen 0
+  FOMAML        E2c_fuera_k5    rel 11.8 / 12 / 11.5 / 11.5          OOD/ID 8.69 / 49.5 / 116 / 126      divergen 108
+  FOMAML        ID_k10          rel 1.76 / 0.145 / 0.0396 / 0.0331   OOD/ID -                            divergen 0
+  FOMAML        E2a_k10         rel 0.795 / 0.196 / 0.103 / 0.0794   OOD/ID 0.631 / 1.64 / 3.11 / 2.75   divergen 17
+  FOMAML        E2b_k10         rel 2.99 / 0.932 / 0.483 / 0.375     OOD/ID 1.89 / 5.57 / 9.07 / 8.68    divergen 0
+  FOMAML        E2c_dentro_k10  rel 1.75 / 0.144 / 0.0395 / 0.0329   OOD/ID 0.997 / 1 / 0.997 / 0.997    divergen 0
+  FOMAML        E2c_fuera_k10   rel 11.8 / 11.7 / 11.8 / 11.9        OOD/ID 8.69 / 82.5 / 314 / 383      divergen 82
+  Preentrenado  ID_k5           rel 0.757 / 0.582 / 0.501 / 0.476    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k5          rel 0.761 / 0.718 / 0.698 / 0.691    OOD/ID 1.1 / 1.33 / 1.51 / 1.56     divergen 0
+  Preentrenado  E2b_k5          rel 2.21 / 1.86 / 1.61 / 1.52        OOD/ID 3 / 3.05 / 2.9 / 2.87        divergen 0
+  Preentrenado  E2c_dentro_k5   rel 0.755 / 0.582 / 0.5 / 0.474      OOD/ID 0.999 / 0.998 / 0.998 / 0.997 divergen 0
+  Preentrenado  E2c_fuera_k5    rel 1.01 / 1.03 / 1.04 / 1.05        OOD/ID 1.34 / 1.8 / 2.2 / 2.32      divergen 0
+  Preentrenado  ID_k10          rel 0.757 / 0.533 / 0.387 / 0.329    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k10         rel 0.761 / 0.766 / 0.671 / 0.59     OOD/ID 1.1 / 1.57 / 1.83 / 1.85     divergen 1
+  Preentrenado  E2b_k10         rel 2.21 / 1.61 / 1.15 / 0.967       OOD/ID 3 / 2.92 / 2.72 / 2.68       divergen 0
+  Preentrenado  E2c_dentro_k10  rel 0.755 / 0.532 / 0.385 / 0.328    OOD/ID 0.999 / 0.999 / 0.996 / 0.995 divergen 0
+  Preentrenado  E2c_fuera_k10   rel 1.01 / 1.09 / 1.12 / 1.13        OOD/ID 1.34 / 2.16 / 3.09 / 3.69    divergen 0
+  Oráculo       ID_k5           rel 0.000827                         OOD/ID -                            divergen -
+  Oráculo       E2a_k5          rel 0.271                            OOD/ID 333                          divergen -
+  Oráculo       E2b_k5          rel 0.429                            OOD/ID 315                          divergen -
+  Oráculo       E2c_dentro_k5   rel 0.000822                         OOD/ID 0.995                        divergen -
+  Oráculo       E2c_fuera_k5    rel 4.61                             OOD/ID 5.11e+03                     divergen -
+  Oráculo       ID_k10          rel 0.000827                         OOD/ID -                            divergen -
+  Oráculo       E2a_k10         rel 0.271                            OOD/ID 333                          divergen -
+  Oráculo       E2b_k10         rel 0.429                            OOD/ID 315                          divergen -
+  Oráculo       E2c_dentro_k10  rel 0.000822                         OOD/ID 0.995                        divergen -
+  Oráculo       E2c_fuera_k10   rel 4.61                             OOD/ID 5.11e+03                     divergen -
+
+[autores (TF1)] MSE relativo, mediana (todas las corridas juntas) en los pasos [0, 1, 5, 10]; cociente OOD/ID y tareas que divergen (pasos 1-10)
+  MAML          ID_k5           rel 0.743 / 0.146 / 0.088 / 0.0728   OOD/ID -                            divergen 7
+  MAML          E2a_k5          rel 0.763 / 0.233 / 0.31 / 0.275     OOD/ID 1.1 / 1.83 / 4.39 / 4.54     divergen 255
+  MAML          E2b_k5          rel 2.19 / 0.913 / 0.793 / 0.704     OOD/ID 2.99 / 5.03 / 7.6 / 8.05     divergen 69
+  MAML          E2c_dentro_k5   rel 0.741 / 0.146 / 0.0872 / 0.0725  OOD/ID 0.999 / 0.999 / 0.998 / 0.998 divergen 7
+  MAML          E2c_fuera_k5    rel 9.39 / 14.1 / 13.3 / 13.3        OOD/ID 16.7 / 101 / 175 / 205       divergen 267
+  MAML          ID_k10          rel 0.743 / 0.0828 / 0.0303 / 0.0236 OOD/ID -                            divergen 2
+  MAML          E2a_k10         rel 0.763 / 0.181 / 0.181 / 0.123    OOD/ID 1.1 / 2.55 / 7.1 / 6.19      divergen 123
+  MAML          E2b_k10         rel 2.19 / 0.663 / 0.384 / 0.282     OOD/ID 2.99 / 6.59 / 10.7 / 9.91    divergen 19
+  MAML          E2c_dentro_k10  rel 0.741 / 0.0822 / 0.0302 / 0.0232 OOD/ID 0.999 / 0.998 / 0.994 / 0.993 divergen 2
+  MAML          E2c_fuera_k10   rel 9.39 / 13.7 / 13.4 / 13.5        OOD/ID 16.7 / 173 / 510 / 648       divergen 221
+  FOMAML        ID_k5           rel 1.56 / 0.213 / 0.0931 / 0.0817   OOD/ID -                            divergen 0
+  FOMAML        E2a_k5          rel 0.797 / 0.234 / 0.19 / 0.172     OOD/ID 0.67 / 1.24 / 2.3 / 2.32     divergen 32
+  FOMAML        E2b_k5          rel 2.77 / 1.05 / 0.716 / 0.673      OOD/ID 1.98 / 4.3 / 6.32 / 6.59     divergen 12
+  FOMAML        E2c_dentro_k5   rel 1.56 / 0.212 / 0.0927 / 0.0817   OOD/ID 0.998 / 1 / 0.999 / 0.999    divergen 0
+  FOMAML        E2c_fuera_k5    rel 9.04 / 11.3 / 11.2 / 11.3        OOD/ID 7.17 / 54 / 130 / 144        divergen 127
+  FOMAML        ID_k10          rel 1.56 / 0.13 / 0.0343 / 0.0273    OOD/ID -                            divergen 0
+  FOMAML        E2a_k10         rel 0.797 / 0.183 / 0.0939 / 0.0704  OOD/ID 0.67 / 1.73 / 3.22 / 2.96    divergen 8
+  FOMAML        E2b_k10         rel 2.77 / 0.884 / 0.426 / 0.329     OOD/ID 1.98 / 5.93 / 9.94 / 9.59    divergen 6
+  FOMAML        E2c_dentro_k10  rel 1.56 / 0.13 / 0.034 / 0.0271     OOD/ID 0.998 / 0.999 / 0.997 / 0.995 divergen 0
+  FOMAML        E2c_fuera_k10   rel 9.04 / 11.3 / 11.5 / 11.6        OOD/ID 7.17 / 90.2 / 376 / 467      divergen 100
+  Preentrenado  ID_k5           rel 0.752 / 0.588 / 0.507 / 0.494    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k5          rel 0.761 / 0.72 / 0.706 / 0.704     OOD/ID 1.1 / 1.34 / 1.52 / 1.55     divergen 0
+  Preentrenado  E2b_k5          rel 2.21 / 1.82 / 1.59 / 1.51        OOD/ID 3.01 / 3.03 / 2.86 / 2.78    divergen 0
+  Preentrenado  E2c_dentro_k5   rel 0.751 / 0.586 / 0.505 / 0.493    OOD/ID 0.999 / 0.998 / 0.998 / 0.997 divergen 0
+  Preentrenado  E2c_fuera_k5    rel 1.01 / 1.03 / 1.05 / 1.06        OOD/ID 1.34 / 1.79 / 2.15 / 2.26    divergen 0
+  Preentrenado  ID_k10          rel 0.752 / 0.536 / 0.394 / 0.337    OOD/ID -                            divergen 0
+  Preentrenado  E2a_k10         rel 0.761 / 0.773 / 0.678 / 0.598    OOD/ID 1.1 / 1.57 / 1.83 / 1.85     divergen 0
+  Preentrenado  E2b_k10         rel 2.21 / 1.6 / 1.1 / 0.909         OOD/ID 3.01 / 2.87 / 2.65 / 2.56    divergen 0
+  Preentrenado  E2c_dentro_k10  rel 0.751 / 0.536 / 0.391 / 0.335    OOD/ID 0.999 / 0.999 / 0.996 / 0.995 divergen 0
+  Preentrenado  E2c_fuera_k10   rel 1.01 / 1.11 / 1.13 / 1.13        OOD/ID 1.34 / 2.17 / 3.04 / 3.63    divergen 0

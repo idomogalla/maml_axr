@@ -1,0 +1,37 @@
+spec,semilla,recompensa,variante,paso,nuestro,ic95,paper,cociente,paper_en_ic
+N1-MAML,0,dist2,principal,0,-17.8865,3.0006,-40.4100,0.4426,False
+N1-MAML,0,dist2,principal,1,-1.8512,0.5667,-11.6800,0.1585,False
+N1-MAML,0,dist2,principal,2,-1.3323,0.2901,-3.3300,0.4001,False
+N1-MAML,0,dist2,principal,3,-1.2218,0.2954,-3.2300,0.3783,False
+N1-MAML,0,dist,mismas trayectorias con -dist,0,-40.1749,4.1204,-40.4100,0.9942,True
+N1-MAML,0,dist,mismas trayectorias con -dist,1,-11.3138,2.1252,-11.6800,0.9686,True
+N1-MAML,0,dist,mismas trayectorias con -dist,2,-9.9288,1.5281,-3.3300,2.9816,False
+N1-MAML,0,dist,mismas trayectorias con -dist,3,-9.7344,1.3305,-3.2300,3.0137,False
+N1-MAML,1,dist2,principal,0,-18.0486,3.0087,-40.4100,0.4466,False
+N1-MAML,1,dist2,principal,1,-1.8119,0.5660,-11.6800,0.1551,False
+N1-MAML,1,dist2,principal,2,-1.3210,0.2731,-3.3300,0.3967,False
+N1-MAML,1,dist2,principal,3,-1.0814,0.2781,-3.2300,0.3348,False
+N1-MAML,1,dist,mismas trayectorias con -dist,0,-40.4382,4.0582,-40.4100,1.0007,True
+N1-MAML,1,dist,mismas trayectorias con -dist,1,-10.9837,2.1999,-11.6800,0.9404,True
+N1-MAML,1,dist,mismas trayectorias con -dist,2,-9.8312,1.4892,-3.3300,2.9523,False
+N1-MAML,1,dist,mismas trayectorias con -dist,3,-8.8988,1.3380,-3.2300,2.7550,False
+N1-MAML,2,dist2,principal,0,-17.6065,2.9567,-40.4100,0.4357,False
+N1-MAML,2,dist2,principal,1,-1.8270,0.6518,-11.6800,0.1564,False
+N1-MAML,2,dist2,principal,2,-1.4871,0.3014,-3.3300,0.4466,False
+N1-MAML,2,dist2,principal,3,-1.6828,0.7599,-3.2300,0.5210,False
+N1-MAML,2,dist,mismas trayectorias con -dist,0,-39.8603,4.0863,-40.4100,0.9864,True
+N1-MAML,2,dist,mismas trayectorias con -dist,1,-10.9098,2.2685,-11.6800,0.9341,True
+N1-MAML,2,dist,mismas trayectorias con -dist,2,-10.7736,1.5084,-3.3300,3.2353,False
+N1-MAML,2,dist,mismas trayectorias con -dist,3,-10.7215,2.0430,-3.2300,3.3193,False
+N2-MAML,0,dist,principal,0,-39.9490,3.9950,-40.4100,0.9886,True
+N2-MAML,0,dist,principal,1,-10.8614,2.1338,-11.6800,0.9299,True
+N2-MAML,0,dist,principal,2,-9.1992,1.6569,-3.3300,2.7625,False
+N2-MAML,0,dist,principal,3,-8.6077,1.4456,-3.2300,2.6649,False
+N2-MAML,1,dist,principal,0,-40.0041,4.0302,-40.4100,0.9900,True
+N2-MAML,1,dist,principal,1,-10.1166,2.1932,-11.6800,0.8661,True
+N2-MAML,1,dist,principal,2,-8.3689,1.6285,-3.3300,2.5132,False
+N2-MAML,1,dist,principal,3,-8.6150,1.1269,-3.2300,2.6672,False
+N2-MAML,2,dist,principal,0,-40.3466,4.1456,-40.4100,0.9984,True
+N2-MAML,2,dist,principal,1,-12.0199,2.1405,-11.6800,1.0291,True
+N2-MAML,2,dist,principal,2,-4.1693,0.7059,-3.3300,1.2520,False
+N2-MAML,2,dist,principal,3,-3.1004,0.1998,-3.2300,0.9599,True

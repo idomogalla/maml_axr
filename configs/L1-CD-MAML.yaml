@@ -1,0 +1,62 @@
+spec: L1-CD-MAML
+family: L1
+task: CD
+method: maml
+seeds:
+- 0
+- 1
+- 2
+env:
+  horizon: 200
+  comvel: subtree
+policy:
+  hidden:
+  - 100
+  - 100
+  nonlinearity: relu
+  init_std: 1.0
+algorithm:
+  discount: 0.99
+  gae_lambda: 1.0
+  baseline_reg: 1.0e-05
+  center_advantages: true
+training:
+  iterations: 500
+  tasks: 40
+  sampling:
+    mode: exact
+    trajectories: 20
+  alpha: 0.1
+  inner_steps: 1
+  first_order: false
+  max_kl: 0.01
+  cg_iters: 10
+  cg_reg: 1.0e-05
+  backtrack_ratio: 0.8
+  max_backtracks: 15
+  hvp_base_eps: 1.0
+  evaluated_model: best
+  checkpoint_every: 25
+evaluation:
+  goals: 40
+  goals_seed: 1
+  steps: 3
+  sampling:
+    mode: exact
+    trajectories: 20
+  alpha_first: 0.1
+  alpha_rest_factor: 0.5
+  sampling_seed: goal
+evaluation_other:
+  family_protocol: L2
+  sampling:
+    mode: budget
+    trajectories: 20
+  alpha_rest_factor: 0.5
+published: icml_cheetahdirec_results_maml
+paper:
+  table5_maml:
+  - -50.69
+  - 293.19
+  - 313.48
+  - 315.65

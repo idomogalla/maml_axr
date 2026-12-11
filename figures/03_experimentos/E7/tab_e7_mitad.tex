@@ -1,0 +1,30 @@
+\begin{tabular}{llllrrrrrrr}
+\toprule
+Código & Condición & $K$ & Método & MSE med. paso 0 & MSE med. paso 10 & rel. paso 10 & mejoran 0--10 & sin puntos / todo paso 10 & MAML $-$ PRE paso 10 & divergen (1--10) \\
+\midrule
+PyTorch & Derecha & 5 & MAML & $1.82$ & $0.525$ & $0.202$ & 92.7\% & $3.45$ & $-1.35$ & 39/3000 \\
+PyTorch & Derecha & 5 & FOMAML & $3.8$ & $0.738$ & $0.32$ & 96.3\% & $3.1$ & -- & 3/3000 \\
+PyTorch & Derecha & 5 & Preentrenado & $1.82$ & $2.19$ & $1.01$ & 25.2\% & $1.67$ & -- & 0/3000 \\
+PyTorch & Derecha & 10 & MAML & $1.82$ & $0.418$ & $0.155$ & 96.8\% & $8$ & $-1.6$ & 17/3000 \\
+PyTorch & Derecha & 10 & FOMAML & $3.8$ & $0.616$ & $0.282$ & 97.8\% & $7.25$ & -- & 1/3000 \\
+PyTorch & Derecha & 10 & Preentrenado & $1.82$ & $2.21$ & $1.03$ & 28.2\% & $2.71$ & -- & 0/3000 \\
+PyTorch & Izquierda & 5 & MAML & $1.84$ & $0.548$ & $0.201$ & 91.7\% & $3.93$ & $-1.34$ & 43/3000 \\
+PyTorch & Izquierda & 5 & FOMAML & $3.8$ & $0.705$ & $0.312$ & 96.9\% & $3.19$ & -- & 3/3000 \\
+PyTorch & Izquierda & 5 & Preentrenado & $1.84$ & $2.15$ & $1.01$ & 25.7\% & $1.81$ & -- & 0/3000 \\
+PyTorch & Izquierda & 10 & MAML & $1.84$ & $0.436$ & $0.159$ & 96.0\% & $8.84$ & $-1.55$ & 21/3000 \\
+PyTorch & Izquierda & 10 & FOMAML & $3.8$ & $0.585$ & $0.249$ & 98.0\% & $7.95$ & -- & 0/3000 \\
+PyTorch & Izquierda & 10 & Preentrenado & $1.84$ & $2.18$ & $1.08$ & 24.7\% & $2.93$ & -- & 0/3000 \\
+autores (TF1) & Derecha & 5 & MAML & $1.83$ & $0.499$ & $0.19$ & 90.7\% & $2.92$ & $-1.41$ & 29/3000 \\
+autores (TF1) & Derecha & 5 & FOMAML & $3.58$ & $0.667$ & $0.252$ & 97.2\% & $3.29$ & -- & 1/3000 \\
+autores (TF1) & Derecha & 5 & Preentrenado & $1.83$ & $2.22$ & $1.02$ & 24.1\% & $1.71$ & -- & 0/3000 \\
+autores (TF1) & Derecha & 10 & MAML & $1.83$ & $0.365$ & $0.144$ & 95.4\% & $6.6$ & $-1.64$ & 15/3000 \\
+autores (TF1) & Derecha & 10 & FOMAML & $3.58$ & $0.536$ & $0.21$ & 98.7\% & $8.32$ & -- & 0/3000 \\
+autores (TF1) & Derecha & 10 & Preentrenado & $1.83$ & $2.23$ & $1.06$ & 24.5\% & $2.95$ & -- & 0/3000 \\
+autores (TF1) & Izquierda & 5 & MAML & $1.82$ & $0.54$ & $0.211$ & 90.9\% & $3.38$ & $-1.39$ & 22/3000 \\
+autores (TF1) & Izquierda & 5 & FOMAML & $3.41$ & $0.705$ & $0.328$ & 97.0\% & $3.89$ & -- & 2/3000 \\
+autores (TF1) & Izquierda & 5 & Preentrenado & $1.82$ & $2.18$ & $1.03$ & 23.4\% & $1.82$ & -- & 0/3000 \\
+autores (TF1) & Izquierda & 10 & MAML & $1.82$ & $0.4$ & $0.163$ & 95.8\% & $7.37$ & $-1.62$ & 13/3000 \\
+autores (TF1) & Izquierda & 10 & FOMAML & $3.41$ & $0.585$ & $0.272$ & 98.6\% & $9.86$ & -- & 1/3000 \\
+autores (TF1) & Izquierda & 10 & Preentrenado & $1.82$ & $2.24$ & $1.1$ & 22.3\% & $3$ & -- & 0/3000 \\
+\bottomrule
+\end{tabular}

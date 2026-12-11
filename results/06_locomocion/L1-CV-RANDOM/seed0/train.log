@@ -1,0 +1,7 @@
+$ scripts/cola_locomocion.py --out /content/drive/MyDrive/maml_locomocion/results --semillas 0
+# 2026-12-05T18:25:12.212457+00:00
+L1-CV-RANDOM seed 0 | device cuda (NVIDIA L4) | 12 núcleos, 11 procesos de física | mujoco 4.1.0 | git e02f794988564d91ae1d539df221325afc585349 dirty False
+Evaluando 'random' (exact, 20, c = 0.5, alpha1 = 0.1)...
+  L1: -202.58 / -187.81 / -178.26 / -179.13 | otra recompensa: -241.97 / -226.89 / -217.27 / -218.28 | 6 s
+Evaluando 'random_protocolo_L2' (budget, 20, c = 0.5, alpha1 = 0.1)...
+  L1: -202.58 / -187.81 / -178.26 / -179.13 | otra recompensa: -241.97 / -226.89 / -217.27 / -218.28 | 8 s

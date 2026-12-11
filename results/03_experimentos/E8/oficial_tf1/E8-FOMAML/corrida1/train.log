@@ -1,0 +1,113 @@
+$ docker run --rm -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONUNBUFFERED=1 -v F:\Github\AprendizajePorRefuerzo\Repositorio Paper\maml-master:/maml:ro -v F:\Github\AprendizajePorRefuerzo\results\03_experimentos\E8\oficial_tf1\E8-FOMAML\corrida1:/out -w /maml tensorflow/tensorflow:1.15.5-py3 python main.py --datasource=sinusoid --logdir=/out/logs --norm=None --metatrain_iterations=70000 --stop_grad=True --update_batch_size=10 --update_lr=0.001
+WARN: Cannot define MaxPoolGrad, likely already defined for this version of tensorflow: "Registering two gradient with name 'MaxPoolGrad'! (Previous registration was in register /usr/local/lib/python3.6/dist-packages/tensorflow_core/python/framework/registry.py:66)"
+WARNING:tensorflow:From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+WARNING:tensorflow:From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+WARNING:tensorflow:From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+WARNING:tensorflow:From main.py:292: The name tf.summary.merge_all is deprecated. Please use tf.compat.v1.summary.merge_all instead.
+
+WARNING:tensorflow:From main.py:294: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+WARNING:tensorflow:From main.py:294: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+WARNING:tensorflow:From main.py:294: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From main.py:296: The name tf.InteractiveSession is deprecated. Please use tf.compat.v1.InteractiveSession instead.
+
+2026-12-06 07:01:24.496752: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2026-12-06 07:01:24.502699: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3593295000 Hz
+2026-12-06 07:01:24.506004: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x52d0e20 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-12-06 07:01:24.506080: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): Host, Default Version
+WARNING:tensorflow:From main.py:329: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From main.py:330: start_queue_runners (from tensorflow.python.training.queue_runner_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+To construct input pipelines, use the `tf.data` module.
+WARNING:tensorflow:`tf.train.start_queue_runners()` was called when no queue runners were defined. You can safely remove the call to this deprecated function.
+WARNING:tensorflow:From main.py:83: The name tf.summary.FileWriter is deprecated. Please use tf.compat.v1.summary.FileWriter instead.
+
+Done initializing, starting training.
+Iteration 1000: 3.7299216, 3.6151876
+Iteration 2000: 3.297959, 3.2297497
+Iteration 3000: 3.0299551, 2.9228075
+Iteration 4000: 2.8456016, 2.4755673
+Iteration 5000: 2.9090507, 1.9601142
+Iteration 6000: 3.1675498, 1.5187953
+Iteration 7000: 3.1203463, 1.3251449
+Iteration 8000: 3.1671925, 1.1981099
+Iteration 9000: 3.5173316, 1.2008051
+Iteration 10000: 2.9821234, 1.0206506
+Iteration 11000: 3.1596873, 0.96210515
+WARNING:tensorflow:From /usr/local/lib/python3.6/dist-packages/tensorflow_core/python/training/saver.py:963: remove_checkpoint (from tensorflow.python.training.checkpoint_management) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use standard file APIs to delete files with this prefix.
+Iteration 12000: 3.2439785, 1.0812676
+Iteration 13000: 3.2963035, 0.9571763
+Iteration 14000: 3.0980682, 0.89822453
+Iteration 15000: 3.4571774, 0.84130037
+Iteration 16000: 3.4879937, 1.0097497
+Iteration 17000: 3.655294, 0.87687415
+Iteration 18000: 4.8349004, 0.9693842
+Iteration 19000: 5.0418653, 0.77651465
+Iteration 20000: 5.1981697, 0.8191868
+Iteration 21000: 5.1018667, 0.9638901
+Iteration 22000: 4.181102, 0.8005686
+Iteration 23000: 4.388152, 0.7271829
+Iteration 24000: 4.230303, 0.72790986
+Iteration 25000: 4.205289, 0.6604621
+Iteration 26000: 4.0706024, 0.66552913
+Iteration 27000: 3.7736645, 0.6645996
+Iteration 28000: 3.9650338, 0.647415
+Iteration 29000: 4.1131697, 0.6067772
+Iteration 30000: 4.115757, 0.5871655
+Iteration 31000: 3.9378567, 0.6169432
+Iteration 32000: 3.9675202, 0.5639423
+Iteration 33000: 3.8627305, 0.6630448
+Iteration 34000: 4.24297, 0.7185427
+Iteration 35000: 4.10167, 0.5712502
+Iteration 36000: 4.3871274, 0.664122
+Iteration 37000: 3.4512336, 0.6514827
+Iteration 38000: 3.0877213, 0.56641775
+Iteration 39000: 3.8370292, 0.54708177
+Iteration 40000: 3.8896072, 0.57835495
+Iteration 41000: 3.6335845, 0.5956467
+Iteration 42000: 4.0261497, 0.6520323
+Iteration 43000: 3.2907307, 0.54035777
+Iteration 44000: 3.369165, 0.50117093
+Iteration 45000: 4.4319396, 0.61730254
+Iteration 46000: 3.9451327, 0.60182583
+Iteration 47000: 3.890628, 0.5638101
+Iteration 48000: 3.6931736, 0.56248635
+Iteration 49000: 3.5851467, 0.49193898
+Iteration 50000: 4.073742, 0.6192622
+Iteration 51000: 3.2972095, 0.57981336
+Iteration 52000: 4.2403135, 0.5647854
+Iteration 53000: 4.337308, 0.5574158
+Iteration 54000: 3.4668136, 0.5031551
+Iteration 55000: 4.0292907, 0.6087362
+Iteration 56000: 3.565197, 0.62564003
+Iteration 57000: 2.966072, 0.5002582
+Iteration 58000: 4.1907253, 0.6334201
+Iteration 59000: 4.886233, 0.63052297
+Iteration 60000: 3.5584342, 0.5745921
+Iteration 61000: 3.692145, 0.5729426
+Iteration 62000: 3.3829722, 0.5476712
+Iteration 63000: 3.7815404, 0.51220095
+Iteration 64000: 3.8836925, 0.55751973
+Iteration 65000: 4.501001, 0.5636155
+Iteration 66000: 4.2073545, 0.5444345
+Iteration 67000: 3.527253, 0.52268314
+Iteration 68000: 3.5849876, 0.5558575
+Iteration 69000: 3.7587006, 0.58924687
+# exit code 0

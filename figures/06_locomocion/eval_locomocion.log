@@ -1,0 +1,43 @@
+$ scripts/eval_locomocion.py
+# 2026-12-06T14:33:06.223193+00:00
+Tabla 5 (MAML): -50.69 / 293.19 / 313.48 / 315.65
+  Paper, Tabla 5 (MAML): -50.69 / 293.19 / 313.48 / 315.65
+  Paper, Tabla 5 (context vector, no replicada): -40.49 / -44.08 / -38.27 / -42.50
+  Datos publicados (icml_cheetahdirec_results_maml.pkl): -50.69 / 293.19 / 313.48 / 315.65
+  L1-CD-MAML s0 (mejor modelo, it. 326; recompensa L1): 5.34 / 241.81 / 275.99 / 299.33
+  L1-CD-MAML s0 (mejor modelo, it. 326; mismas tray., recompensa L2): -42.40 / 191.89 / 225.75 / 248.67
+  L2-CD-MAML s0 (checkpoint autores itr_100; recompensa L2): -38.14 / 187.27 / 229.18 / 244.68
+  L2-CD-MAML s0 (checkpoint autores itr_100; mismas tray., recompensa L1): 5.98 / 233.91 / 276.63 / 292.68
+L1-AD-MAML       semilla 0 (best): -3.11 / 448.47 / 452.60 / 443.21
+L1-AD-ORACLE     semilla 0 (best): 346.80
+L1-AD-PRE        semilla 0 (best): -2.00 / 1.23 / 6.72 / 6.30
+L1-AD-RANDOM     semilla 0 (random): -3.66 / 6.28 / 10.70 / 16.11
+L1-AV-MAML       semilla 0 (best): 35.47 / 111.82 / 120.12 / 130.11
+L1-AV-ORACLE     semilla 0 (best): 114.31
+L1-AV-PRE        semilla 0 (best): 18.45 / 34.12 / 36.61 / 34.15
+L1-AV-RANDOM     semilla 0 (random): -77.45 / -49.38 / -43.03 / -40.77
+L1-CD-MAML       semilla 0 (best): 5.34 / 241.81 / 275.99 / 299.33
+L1-CD-ORACLE     semilla 0 (best): 611.80
+L1-CD-PRE        semilla 0 (best): -5.83 / 15.69 / 28.99 / 49.82
+L1-CD-RANDOM     semilla 0 (random): -8.16 / 29.88 / 59.56 / 77.01
+L1-CV-MAML       semilla 0 (best): -112.95 / -65.21 / -55.44 / -50.74
+L1-CV-ORACLE     semilla 0 (best): -34.24
+L1-CV-PRE        semilla 0 (best): -121.38 / -114.73 / -108.01 / -105.24
+L1-CV-RANDOM     semilla 0 (random): -202.58 / -187.81 / -178.26 / -179.13
+L2-AD-MAML       semilla 0 (itr_575): -7.08 / 541.95 / 541.43 / 546.78
+L2-AD-ORACLE     semilla 0 (itr_1975): 295.11
+L2-AD-PRE        semilla 0 (last): 56.49 / 46.24 / 48.56 / 49.12
+L2-AD-RANDOM     semilla 0 (random): 0.21 / 9.63 / 8.61 / 9.33
+L2-AV-MAML       semilla 0 (itr_375): 40.28 / 114.43 / 127.16 / 133.34
+L2-AV-ORACLE     semilla 0 (itr_550): 87.43
+L2-AV-PRE        semilla 0 (itr_575): 14.17 / 8.90 / 21.36 / 29.83
+L2-AV-RANDOM     semilla 0 (random): -72.83 / -45.53 / -40.63 / -23.04
+L2-CD-MAML       semilla 0 (itr_100): -38.14 / 187.27 / 229.18 / 244.68
+L2-CD-ORACLE     semilla 0 (last): 460.70
+L2-CD-PRE        semilla 0 (last): -94.34 / -69.10 / -38.45 / -15.20
+L2-CD-RANDOM     semilla 0 (random): -47.44 / -13.76 / 3.38 / 24.24
+L2-CV-MAML       semilla 0 (itr_475): -147.49 / -103.23 / -91.73 / -87.88
+L2-CV-ORACLE     semilla 0 (itr_975): -52.01
+L2-CV-PRE        semilla 0 (itr_475): -232.86 / -214.73 / -213.69 / -205.58
+L2-CV-RANDOM     semilla 0 (random): -241.97 / -227.94 / -218.69 / -219.89
+Salida: figures\06_locomocion

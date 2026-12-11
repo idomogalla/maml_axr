@@ -1,0 +1,48 @@
+spec: N1-MAML
+seeds:
+- 0
+- 1
+- 2
+method: maml
+env:
+  reward: dist2
+  termination: paper
+  radius: 0.01
+  action_bound: 0.1
+  goal_range: 0.5
+  horizon: 100
+policy:
+  hidden:
+  - 100
+  - 100
+  nonlinearity: relu
+  init_std: 1.0
+algorithm:
+  discount: 0.99
+  gae_lambda: 1.0
+  baseline_reg: 1.0e-05
+  center_advantages: true
+training:
+  iterations: 500
+  tasks: 20
+  trajectories: 20
+  alpha: 0.1
+  inner_steps: 1
+  first_order: false
+  meta_optimizer: trpo
+  max_kl: 0.01
+  cg_iters: 10
+  cg_reg: 1.0e-05
+  backtrack_ratio: 0.8
+  max_backtracks: 15
+  hvp_base_eps: 1.0
+  evaluated_model: best
+evaluation:
+  goals: 40
+  goals_seed: 1
+  trajectories: 40
+  steps: 4
+  alpha_first: 0.1
+  alpha_rest: 0.05
+  seed: 4
+  figure_goal: 6

@@ -1,0 +1,182 @@
+$ scripts/eval_e8_alpha_entrenamiento.py --device cuda
+# 2026-12-06T01:14:30.132252+00:00
+S1-MAML semilla 0: modelo results\01_sinusoides\S1-MAML\seed0\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.01, "10": 0.01, "20": 0.01}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/01_sinusoides/S1-MAML/seed0/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"archivo": "figures/01_sinusoides/s1_resumen.json", "tolerancia": "atol 1e-6", "medias": {"oficial_k5": true, "oficial_k10": true, "oficial_k20": true, "grilla_k5": true, "grilla_k10": true, "grilla_k20": true}, "coincide": true, "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.9 / 0.656 / 0.436 / 0.401
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.9 / 2.23 / 1.23 / 0.848
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.95 / 0.634 / 0.406 / diverge (1/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.95 / 2.29 / 1.24 / 0.844
+S1-MAML semilla 1: modelo results\01_sinusoides\S1-MAML\seed1\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.01, "10": 0.01, "20": 0.01}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/01_sinusoides/S1-MAML/seed1/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"archivo": "figures/01_sinusoides/s1_resumen.json", "tolerancia": "atol 1e-6", "medias": {"oficial_k5": true, "oficial_k10": true, "oficial_k20": true, "grilla_k5": true, "grilla_k10": true, "grilla_k20": true}, "coincide": true, "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.87 / 0.671 / diverge (9/600) / diverge (13/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.87 / 2.2 / 1.22 / 0.868
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.94 / 0.643 / diverge (5/1000) / diverge (7/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.94 / 2.27 / 1.24 / 0.87
+S1-MAML semilla 2: modelo results\01_sinusoides\S1-MAML\seed2\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.01, "10": 0.01, "20": 0.01}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/01_sinusoides/S1-MAML/seed2/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"archivo": "figures/01_sinusoides/s1_resumen.json", "tolerancia": "atol 1e-6", "medias": {"oficial_k5": true, "oficial_k10": true, "oficial_k20": true, "grilla_k5": true, "grilla_k10": true, "grilla_k20": true}, "coincide": true, "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.89 / 0.628 / diverge (1/600) / diverge (3/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.89 / 2.24 / 1.22 / 0.835
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.97 / 0.617 / 0.389 / 0.324
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.97 / 2.32 / 1.24 / 0.831
+E8-MAML semilla 0: modelo results\03_experimentos\E8\E8-MAML\seed0\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.001, "10": 0.001, "20": 0.001}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/03_experimentos/E8/E8-MAML/seed0/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"estado": "omitido", "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.93 / diverge (108/600) / diverge (380/600) / diverge (349/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.93 / 0.682 / 0.347 / 0.321
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.99 / diverge (232/1000) / diverge (669/1000) / diverge (619/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.99 / 0.682 / 0.368 / 0.336
+E8-MAML semilla 1: modelo results\03_experimentos\E8\E8-MAML\seed1\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.001, "10": 0.001, "20": 0.001}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/03_experimentos/E8/E8-MAML/seed1/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"estado": "omitido", "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.87 / diverge (91/600) / diverge (556/600) / diverge (556/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.87 / 0.671 / 0.309 / 0.279
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.95 / diverge (184/1000) / diverge (929/1000) / diverge (925/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.95 / 0.642 / 0.332 / 0.296
+E8-MAML semilla 2: modelo results\03_experimentos\E8\E8-MAML\seed2\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.001, "10": 0.001, "20": 0.001}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/03_experimentos/E8/E8-MAML/seed2/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"estado": "omitido", "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.92 / diverge (16/600) / diverge (436/600) / diverge (436/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.92 / 0.722 / 0.363 / 0.33
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 3.01 / diverge (14/1000) / diverge (746/1000) / diverge (748/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 3.01 / 0.704 / 0.366 / 0.326
+S1-FOMAML semilla 0: modelo results\01_sinusoides\S1-FOMAML\seed0\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.01, "10": 0.01, "20": 0.01}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/01_sinusoides/S1-FOMAML/seed0/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"archivo": "figures/01_sinusoides/s1_resumen.json", "tolerancia": "atol 1e-6", "medias": {"oficial_k5": true, "oficial_k10": true, "oficial_k20": true, "grilla_k5": true, "grilla_k10": true, "grilla_k20": true}, "coincide": true, "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 5.56 / 0.982 / 0.564 / 0.502
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 5.56 / 4.33 / 2.21 / 1.44
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 5.54 / 1.02 / 0.572 / 0.516
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 5.54 / 4.31 / 2.27 / 1.49
+S1-FOMAML semilla 1: modelo results\01_sinusoides\S1-FOMAML\seed1\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.01, "10": 0.01, "20": 0.01}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/01_sinusoides/S1-FOMAML/seed1/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"archivo": "figures/01_sinusoides/s1_resumen.json", "tolerancia": "atol 1e-6", "medias": {"oficial_k5": true, "oficial_k10": true, "oficial_k20": true, "grilla_k5": true, "grilla_k10": true, "grilla_k20": true}, "coincide": true, "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 4.69 / 0.968 / diverge (1/600) / diverge (1/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 4.69 / 3.64 / 1.91 / 1.28
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 4.66 / 1.01 / 0.548 / 0.498
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 4.66 / 3.69 / 2 / 1.34
+S1-FOMAML semilla 2: modelo results\01_sinusoides\S1-FOMAML\seed2\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.01, "10": 0.01, "20": 0.01}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/01_sinusoides/S1-FOMAML/seed2/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"archivo": "figures/01_sinusoides/s1_resumen.json", "tolerancia": "atol 1e-6", "medias": {"oficial_k5": true, "oficial_k10": true, "oficial_k20": true, "grilla_k5": true, "grilla_k10": true, "grilla_k20": true}, "coincide": true, "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 7.08 / 1.19 / 0.618 / 0.582
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 7.08 / 5.74 / 2.8 / 1.84
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 7.48 / 1.08 / 0.543 / 0.51
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 7.48 / 5.85 / 2.75 / 1.75
+E8-FOMAML semilla 0: modelo results\03_experimentos\E8\E8-FOMAML\seed0\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.001, "10": 0.001, "20": 0.001}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/03_experimentos/E8/E8-FOMAML/seed0/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"estado": "omitido", "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 2.97 / diverge (57/600) / diverge (432/600) / diverge (398/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 2.97 / 0.705 / 0.348 / 0.316
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 3.02 / diverge (111/1000) / diverge (765/1000) / diverge (716/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 3.02 / 0.67 / 0.346 / 0.314
+E8-FOMAML semilla 1: modelo results\03_experimentos\E8\E8-FOMAML\seed1\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.001, "10": 0.001, "20": 0.001}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/03_experimentos/E8/E8-FOMAML/seed1/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"estado": "omitido", "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 3.64 / diverge (18/600) / diverge (303/600) / diverge (248/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 3.64 / 0.841 / 0.413 / 0.361
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 3.81 / diverge (37/1000) / diverge (513/1000) / diverge (449/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 3.81 / 0.816 / 0.407 / 0.36
+E8-FOMAML semilla 2: modelo results\03_experimentos\E8\E8-FOMAML\seed2\model.pt (cuda, grilla 1000 tareas, oficial 600)
+  control recalculo: OK {"alpha_test": {"5": 0.001, "10": 0.001, "20": 0.001}, "tareas_iguales": true, "matrices": {"grilla_k5": true, "oficial_k5": true, "grilla_k10": true, "oficial_k10": true, "grilla_k20": true, "oficial_k20": true}, "ok": true}
+  control paso0: OK {"matrices": {"grilla_k5": true, "grilla_k10": true, "grilla_k20": true, "oficial_k5": true, "oficial_k10": true, "oficial_k20": true}, "ok": true}
+  control errors_npz: OK {"archivo": "results/03_experimentos/E8/E8-FOMAML/seed2/errors.npz", "dispositivo_corrida": "cuda", "dispositivo_eval": "cuda", "modo": "bit a bit", "matrices": {"oficial_k5": {"bit_a_bit": true}, "oficial_k10": {"bit_a_bit": true}, "oficial_k20": {"bit_a_bit": true}, "grilla_k5": {"bit_a_bit": true}, "grilla_k10": {"bit_a_bit": true}, "grilla_k20": {"bit_a_bit": true}}, "ok": true}
+  control s1_resumen: OK {"estado": "omitido", "ok": true}
+  [oficial] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 4.6 / diverge (175/600) / diverge (461/600) / diverge (446/600)
+  [oficial] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 4.6 / 1.03 / 0.521 / 0.472
+  [grilla] K = 5 alpha_test 0.01   pasos [0, 1, 5, 10]: 4.84 / diverge (342/1000) / diverge (803/1000) / diverge (770/1000)
+  [grilla] K = 5 alpha_test 0.001  pasos [0, 1, 5, 10]: 4.84 / 0.948 / 0.47 / 0.425
+
+Controles: 66/66 OK
+Faltan (autores (TF1)): 54: ['S1-MAML/corrida0/alpha_test=0.001/K=5', 'S1-MAML/corrida0/alpha_test=0.001/K=10', 'S1-MAML/corrida0/alpha_test=0.001/K=20', 'S1-MAML/corrida1/alpha_test=0.001/K=5', 'S1-MAML/corrida1/alpha_test=0.001/K=10', 'S1-MAML/corrida1/alpha_test=0.001/K=20', 'S1-MAML/corrida2/alpha_test=0.001/K=5', 'S1-MAML/corrida2/alpha_test=0.001/K=10'] ...
+
+[PyTorch] protocolo oficial, K = 5, todas las corridas juntas: pasos [0, 1, 5, 10] media o diverge (mediana) | tareas que divergen 1-10
+  MAML    train/test 0.01/0.01    2.89 (1.59) / 0.652 (0.334) / diverge (10/1800) (0.154) / diverge (16/1800) (0.136) | divergen 18/1800
+  MAML    train/test 0.01/0.001   2.89 (1.59) / 2.22 (1.27) / 1.22 (0.686) / 0.851 (0.413) | divergen 0/1800
+  MAML    train/test 0.001/0.01   2.91 (1.68) / diverge (215/1800) (15.6) / diverge (1372/1800) (1.49e+07) / diverge (1341/1800) (inf) | divergen 1599/1800
+  MAML    train/test 0.001/0.001  2.91 (1.68) / 0.692 (0.377) / 0.34 (0.156) / 0.31 (0.136) | divergen 0/1800
+  FOMAML  train/test 0.01/0.01    5.78 (3.4) / 1.05 (0.604) / diverge (1/1800) (0.217) / diverge (1/1800) (0.196) | divergen 1/1800
+  FOMAML  train/test 0.01/0.001   5.78 (3.4) / 4.57 (2.73) / 2.31 (1.28) / 1.52 (0.738) | divergen 0/1800
+  FOMAML  train/test 0.001/0.01   3.74 (2.21) / diverge (250/1800) (18.8) / diverge (1196/1800) (3.82e+03) / diverge (1092/1800) (5.44e+09) | divergen 1506/1800
+  FOMAML  train/test 0.001/0.001  3.74 (2.21) / 0.858 (0.435) / 0.427 (0.186) / 0.383 (0.163) | divergen 0/1800
+
+[autores (TF1)] protocolo oficial, K = 5, todas las corridas juntas: pasos [0, 1, 5, 10] media o diverge (mediana) | tareas que divergen 1-10
+  MAML    train/test 0.01/0.01    2.88 (1.59) / 0.694 (0.362) / diverge (5/1800) (0.173) / diverge (7/1800) (0.147) | divergen 16/1800
+  FOMAML  train/test 0.01/0.01    5.52 (3.22) / 0.938 (0.506) / 0.574 (0.178) / 0.493 (0.155) | divergen 1/1800
+  (Tabla 2 del paper, MAML K = 5, pasos 1/5/10, solo referencia: 0.67 / 0.38 / 0.35)
+
+====================================================================================================
+$ scripts/eval_e8_alpha_entrenamiento.py --solo-reporte
+# 2026-12-06T14:01:36.694736+00:00
+
+Controles: 90/90 OK
+
+[PyTorch] protocolo oficial, K = 5, todas las corridas juntas: pasos [0, 1, 5, 10] media o diverge (mediana) | tareas que divergen 1-10
+  MAML    train/test 0.01/0.01    2.89 (1.59) / 0.652 (0.334) / diverge (10/1800) (0.154) / diverge (16/1800) (0.136) | divergen 18/1800
+  MAML    train/test 0.01/0.001   2.89 (1.59) / 2.22 (1.27) / 1.22 (0.686) / 0.851 (0.413) | divergen 0/1800
+  MAML    train/test 0.001/0.01   2.91 (1.68) / diverge (215/1800) (15.6) / diverge (1372/1800) (1.49e+07) / diverge (1341/1800) (inf) | divergen 1599/1800
+  MAML    train/test 0.001/0.001  2.91 (1.68) / 0.692 (0.377) / 0.34 (0.156) / 0.31 (0.136) | divergen 0/1800
+  FOMAML  train/test 0.01/0.01    5.78 (3.4) / 1.05 (0.604) / diverge (1/1800) (0.217) / diverge (1/1800) (0.196) | divergen 1/1800
+  FOMAML  train/test 0.01/0.001   5.78 (3.4) / 4.57 (2.73) / 2.31 (1.28) / 1.52 (0.738) | divergen 0/1800
+  FOMAML  train/test 0.001/0.01   3.74 (2.21) / diverge (250/1800) (18.8) / diverge (1196/1800) (3.82e+03) / diverge (1092/1800) (5.44e+09) | divergen 1506/1800
+  FOMAML  train/test 0.001/0.001  3.74 (2.21) / 0.858 (0.435) / 0.427 (0.186) / 0.383 (0.163) | divergen 0/1800
+
+[autores (TF1)] protocolo oficial, K = 5, todas las corridas juntas: pasos [0, 1, 5, 10] media o diverge (mediana) | tareas que divergen 1-10
+  MAML    train/test 0.01/0.01    2.88 (1.59) / 0.694 (0.362) / diverge (5/1800) (0.173) / diverge (7/1800) (0.147) | divergen 16/1800
+  MAML    train/test 0.01/0.001   2.88 (1.59) / 2.2 (1.29) / 1.23 (0.665) / 0.855 (0.425) | divergen 0/1800
+  MAML    train/test 0.001/0.01   2.89 (1.61) / diverge (138/1800) (12.5) / diverge (1330/1800) (4.85e+04) / diverge (1292/1800) (inf) | divergen 1573/1800
+  MAML    train/test 0.001/0.001  2.89 (1.61) / 0.658 (0.349) / 0.353 (0.146) / 0.316 (0.129) | divergen 0/1800
+  FOMAML  train/test 0.01/0.01    5.52 (3.22) / 0.938 (0.506) / 0.574 (0.178) / 0.493 (0.155) | divergen 1/1800
+  FOMAML  train/test 0.01/0.001   5.52 (3.22) / 4.26 (2.52) / 2.15 (1.13) / 1.43 (0.655) | divergen 0/1800
+  FOMAML  train/test 0.001/0.01   3.89 (2.23) / diverge (142/1800) (17.4) / diverge (1353/1800) (3.86e+04) / diverge (1332/1800) (inf) | divergen 1620/1800
+  FOMAML  train/test 0.001/0.001  3.89 (2.23) / 0.892 (0.453) / 0.436 (0.175) / 0.397 (0.162) | divergen 0/1800
+  (Tabla 2 del paper, MAML K = 5, pasos 1/5/10, solo referencia: 0.67 / 0.38 / 0.35)
+
+====================================================================================================
+$ scripts/eval_e8_alpha_entrenamiento.py --solo-reporte
+# 2026-12-06T19:13:24.048003+00:00
+
+Controles: 90/90 OK
+
+[PyTorch] protocolo oficial, K = 5, todas las corridas juntas: pasos [0, 1, 5, 10] media o diverge (mediana) | tareas que divergen 1-10
+  MAML    train/test 0.01/0.01    2.89 (1.59) / 0.652 (0.334) / diverge (10/1800) (0.154) / diverge (16/1800) (0.136) | divergen 18/1800
+  MAML    train/test 0.01/0.001   2.89 (1.59) / 2.22 (1.27) / 1.22 (0.686) / 0.851 (0.413) | divergen 0/1800
+  MAML    train/test 0.001/0.01   2.91 (1.68) / diverge (215/1800) (15.6) / diverge (1372/1800) (1.49e+07) / diverge (1341/1800) (inf) | divergen 1599/1800
+  MAML    train/test 0.001/0.001  2.91 (1.68) / 0.692 (0.377) / 0.34 (0.156) / 0.31 (0.136) | divergen 0/1800
+  FOMAML  train/test 0.01/0.01    5.78 (3.4) / 1.05 (0.604) / diverge (1/1800) (0.217) / diverge (1/1800) (0.196) | divergen 1/1800
+  FOMAML  train/test 0.01/0.001   5.78 (3.4) / 4.57 (2.73) / 2.31 (1.28) / 1.52 (0.738) | divergen 0/1800
+  FOMAML  train/test 0.001/0.01   3.74 (2.21) / diverge (250/1800) (18.8) / diverge (1196/1800) (3.82e+03) / diverge (1092/1800) (5.44e+09) | divergen 1506/1800
+  FOMAML  train/test 0.001/0.001  3.74 (2.21) / 0.858 (0.435) / 0.427 (0.186) / 0.383 (0.163) | divergen 0/1800
+
+[autores (TF1)] protocolo oficial, K = 5, todas las corridas juntas: pasos [0, 1, 5, 10] media o diverge (mediana) | tareas que divergen 1-10
+  MAML    train/test 0.01/0.01    2.88 (1.59) / 0.694 (0.362) / diverge (5/1800) (0.173) / diverge (7/1800) (0.147) | divergen 16/1800
+  MAML    train/test 0.01/0.001   2.88 (1.59) / 2.2 (1.29) / 1.23 (0.665) / 0.855 (0.425) | divergen 0/1800
+  MAML    train/test 0.001/0.01   2.89 (1.61) / diverge (138/1800) (12.5) / diverge (1330/1800) (4.85e+04) / diverge (1292/1800) (inf) | divergen 1573/1800
+  MAML    train/test 0.001/0.001  2.89 (1.61) / 0.658 (0.349) / 0.353 (0.146) / 0.316 (0.129) | divergen 0/1800
+  FOMAML  train/test 0.01/0.01    5.52 (3.22) / 0.938 (0.506) / 0.574 (0.178) / 0.493 (0.155) | divergen 1/1800
+  FOMAML  train/test 0.01/0.001   5.52 (3.22) / 4.26 (2.52) / 2.15 (1.13) / 1.43 (0.655) | divergen 0/1800
+  FOMAML  train/test 0.001/0.01   3.89 (2.23) / diverge (142/1800) (17.4) / diverge (1353/1800) (3.86e+04) / diverge (1332/1800) (inf) | divergen 1620/1800
+  FOMAML  train/test 0.001/0.001  3.89 (2.23) / 0.892 (0.453) / 0.436 (0.175) / 0.397 (0.162) | divergen 0/1800
+  (Tabla 2 del paper, MAML K = 5, pasos 1/5/10, solo referencia: 0.67 / 0.38 / 0.35)

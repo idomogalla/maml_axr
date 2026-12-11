@@ -1,0 +1,40 @@
+spec: L1-CV-RANDOM
+family: L1
+task: CV
+method: random
+seeds:
+- 0
+env:
+  horizon: 200
+  comvel: subtree
+policy:
+  hidden:
+  - 100
+  - 100
+  nonlinearity: relu
+  init_std: 1.0
+algorithm:
+  discount: 0.99
+  gae_lambda: 1.0
+  baseline_reg: 1.0e-05
+  center_advantages: true
+training: null
+evaluation:
+  goals: 40
+  goals_seed: 1
+  steps: 3
+  sampling:
+    mode: exact
+    trajectories: 20
+  alpha_first: 0.1
+  alpha_rest_factor: 0.5
+  sampling_seed: 2
+evaluation_other:
+  family_protocol: L2
+  sampling:
+    mode: budget
+    trajectories: 20
+  alpha_rest_factor: 0.5
+published: icml_cheetah_results_random
+seed: 0
+smoke: false

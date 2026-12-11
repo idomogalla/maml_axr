@@ -1,0 +1,34 @@
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Protocolo & Método & $K$ & med. paso 0 & media paso 1 & med. paso 1 & media paso 5 & med. paso 5 & media paso 10 & med. paso 10 \\
+\midrule
+Grilla & MAML & 1 & $1.83$ & $2.48$ & $1.81$ & diverge (235/3000) & $1.88$ & diverge (255/3000) & $1.83$ \\
+Grilla & MAML & 2 & $1.83$ & $1.34$ & $0.888$ & diverge (68/3000) & $0.742$ & diverge (82/3000) & $0.688$ \\
+Grilla & MAML & 5 & $1.83$ & $0.631$ & $0.414$ & diverge (5/3000) & $0.196$ & diverge (8/3000) & $0.17$ \\
+Grilla & MAML & 10 & $1.83$ & $0.355$ & $0.225$ & diverge (1/3000) & $0.0689$ & diverge (1/3000) & $0.056$ \\
+Grilla & MAML & 20 & $1.83$ & $0.227$ & $0.143$ & $0.101$ & $0.0334$ & $0.0598$ & $0.0269$ \\
+Grilla & MAML & 40 & $1.83$ & $0.154$ & $0.0963$ & $0.0652$ & $0.0235$ & $0.0377$ & $0.0191$ \\
+Grilla & FOMAML & 1 & $3.82$ & $3.76$ & $2.68$ & diverge (68/3000) & $2.03$ & diverge (73/3000) & $1.98$ \\
+Grilla & FOMAML & 2 & $3.82$ & $2.13$ & $1.44$ & diverge (11/3000) & $0.912$ & diverge (12/3000) & $0.873$ \\
+Grilla & FOMAML & 5 & $3.82$ & $1.04$ & $0.645$ & $0.554$ & $0.275$ & $0.508$ & $0.251$ \\
+Grilla & FOMAML & 10 & $3.82$ & $0.612$ & $0.39$ & $0.21$ & $0.0996$ & $0.169$ & $0.0828$ \\
+Grilla & FOMAML & 20 & $3.82$ & $0.4$ & $0.241$ & $0.0959$ & $0.0487$ & $0.0638$ & $0.0377$ \\
+Grilla & FOMAML & 40 & $3.82$ & $0.281$ & $0.172$ & $0.0575$ & $0.0321$ & $0.0353$ & $0.0235$ \\
+Grilla & Preentrenado & 1 & $1.82$ & $3.01$ & $1.85$ & $3.41$ & $2.04$ & $3.5$ & $2.07$ \\
+Grilla & Preentrenado & 2 & $1.82$ & $2.71$ & $1.66$ & $2.88$ & $1.7$ & $2.98$ & $1.71$ \\
+Grilla & Preentrenado & 5 & $1.82$ & $2.44$ & $1.46$ & $2.22$ & $1.27$ & $2.17$ & $1.19$ \\
+Grilla & Preentrenado & 10 & $1.82$ & $2.32$ & $1.31$ & $1.86$ & $0.915$ & $1.67$ & $0.785$ \\
+Grilla & Preentrenado & 20 & $1.82$ & $2.12$ & $1.19$ & $1.54$ & $0.718$ & $1.31$ & $0.555$ \\
+Grilla & Preentrenado & 40 & $1.82$ & $2.03$ & $1.12$ & $1.4$ & $0.626$ & $1.13$ & $0.468$ \\
+Grilla & Oráculo & todos & $0.0025$ & --- & --- & --- & --- & --- & --- \\
+\midrule
+Oficial & MAML & 5 & $1.59$ & $0.652$ & $0.334$ & diverge (10/1800) & $0.154$ & diverge (16/1800) & $0.136$ \\
+Oficial & FOMAML & 5 & $3.4$ & $1.05$ & $0.604$ & diverge (1/1800) & $0.217$ & diverge (1/1800) & $0.196$ \\
+Oficial & Preentrenado & 5 & $1.58$ & $2.42$ & $1.32$ & $2.24$ & $1.13$ & $2.2$ & $1.04$ \\
+Oficial & Oráculo & 5 & $0.00217$ & --- & --- & --- & --- & --- & --- \\
+Tabla 2 (paper) & MAML & 5 & --- & $0.67$ & --- & $0.38$ & --- & $0.35$ & --- \\
+Tabla 2 (paper) & Preentrenado & 5 & --- & $2.41$ & --- & $2.23$ & --- & $2.19$ & --- \\
+\bottomrule
+\end{tabular}
+% PyTorch, 3 semilla(s) juntas por celda. diverge (d/N): d tareas de N con MSE no finito o mayor que 100 en ese paso (nunca en el paso 0). Oráculo: solo paso 0.
+% La Tabla 2 es solo referencia (protocolo oficial, K = 5); los K nuevos no tienen número del paper.

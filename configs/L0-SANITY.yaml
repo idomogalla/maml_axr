@@ -1,0 +1,37 @@
+spec: L0-SANITY
+family: L2
+task: CD
+method: sanity
+seeds:
+- 0
+env:
+  horizon: 200
+  comvel: subtree
+policy:
+  hidden:
+  - 100
+  - 100
+  nonlinearity: relu
+  init_std: 1.0
+algorithm:
+  discount: 0.99
+  gae_lambda: 1.0
+  baseline_reg: 1.0e-05
+  center_advantages: true
+training:
+  goal: 1.5
+  iterations: 50
+  sampling:
+    mode: exact
+    trajectories: 20
+  max_kl: 0.01
+  cg_iters: 10
+  cg_reg: 1.0e-05
+  backtrack_ratio: 0.8
+  max_backtracks: 15
+  hvp_base_eps: 1.0
+  evaluated_model: last
+  checkpoint_every: 25
+  gate_window: 5
+  gate_improvement: 50.0
+evaluation: null

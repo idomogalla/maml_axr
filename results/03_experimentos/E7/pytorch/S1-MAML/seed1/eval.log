@@ -1,0 +1,15 @@
+$ scripts/eval_e7_mitad.py --device cuda
+# 2026-12-06T00:29:28.041463+00:00
+S1-MAML semilla 1: modelo results\01_sinusoides\S1-MAML\seed1\model.pt (cuda, 1000 tareas)
+  control_spec01: OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  control_paso0: OK {'regiones': {'izq': True, 'der': True, 'todo': True}, 'ok': True}
+  S1-MAML derecha_k5_sin_puntos    MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.585 / 0.578 / 0.542 | mejoran 0-10 0.908 | /todo 1.36 / 2.63 / 2.94 | divergen 15
+  S1-MAML derecha_k5_con_puntos    MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.522 / 0.17 / 0.104 | mejoran 0-10 0.953 | /todo 1.36 / 1.08 / 0.783 | divergen 9
+  S1-MAML derecha_k10_sin_puntos   MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.502 / 0.46 / 0.434 | mejoran 0-10 0.951 | /todo 2.05 / 5.84 / 7.4 | divergen 8
+  S1-MAML derecha_k10_con_puntos   MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.341 / 0.0758 / 0.0436 | mejoran 0-10 0.981 | /todo 1.58 / 1.48 / 1.04 | divergen 4
+  S1-MAML izquierda_k5_sin_puntos  MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.628 / 0.671 / 0.62 | mejoran 0-10 0.836 | /todo 1.53 / 3.86 / 4.35 | divergen 42
+  S1-MAML izquierda_k5_con_puntos  MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.468 / 0.196 / 0.111 | mejoran 0-10 0.921 | /todo 1.11 / 1.07 / 0.699 | divergen 33
+  S1-MAML izquierda_k10_sin_puntos MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.536 / 0.506 / 0.472 | mejoran 0-10 0.920 | /todo 2.35 / 8.56 / 10.4 | divergen 20
+  S1-MAML izquierda_k10_con_puntos MSE mediana (pasos [0, 1, 5, 10]) 1.81 / 0.335 / 0.0935 / 0.0471 | mejoran 0-10 0.969 | /todo 1.43 / 1.43 / 0.974 | divergen 17
+  S1-MAML todo_k5_todo             MSE mediana (pasos [0, 1, 5, 10]) 1.79 / 0.425 / 0.23 / 0.21 | mejoran 0-10 0.955 | divergen 8
+  S1-MAML todo_k10_todo            MSE mediana (pasos [0, 1, 5, 10]) 1.79 / 0.233 / 0.0764 / 0.0589 | mejoran 0-10 0.994 | divergen 1

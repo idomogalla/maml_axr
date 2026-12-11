@@ -1,0 +1,4 @@
+$ scripts/fisica_locomocion.py
+# 2026-12-06T13:55:59.594447+00:00
+cheetah {"traduccion_vs_lote_max_dif_obs": 0.0, "traduccion_vs_lote_max_dif_velocidad": 0.0, "workers": 3, "episodios": 20, "separacion_qpos_paso": {"0": 1.0000019327166351e-12, "9": 1.000077324280056e-12, "49": 2.0681895444972435e-11, "99": 2.989449454045211e-10, "199": 2.2185407673980712e-08}, "cambio_retorno_L2": {"mediana": 2.994957633006834e-07, "max": 0.001901777995442444}}
+ant {"traduccion_vs_lote_max_dif_obs": 0.0, "traduccion_vs_lote_max_dif_velocidad": 0.0, "workers": 3, "episodios": 20, "separacion_qpos_paso": {"0": 9.357163959058824e-13, "9": 4.864918332676558e-13, "49": 3.1498102229026137e-12, "99": 1.9211838932598286e-11, "199": 2.989226729746451e-10}, "cambio_retorno_L2": {"mediana": 3.0861073696542007e-09, "max": 5.0387725991640764e-08}}

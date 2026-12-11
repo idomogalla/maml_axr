@@ -1,0 +1,27 @@
+% Experimento E8: K = 5, protocolo oficial (main.py test()), todas las
+% corridas juntas. La Tabla 2 del paper va solo como referencia (no dice con qué alpha se hizo).
+\begin{tabular}{llllrrrrrr}
+\toprule
+Código & Método & $\alpha$ entren. & $\alpha$ test & media paso 1 & mediana paso 1 & media paso 5 & mediana paso 5 & media paso 10 & mediana paso 10 \\
+\midrule
+PyTorch & MAML & $0.01$ & $0.01$ & $0.652$ & $0.334$ & diverge (10/1800) & $0.154$ & diverge (16/1800) & $0.136$ \\
+PyTorch & MAML & $0.01$ & $0.001$ & $2.22$ & $1.27$ & $1.22$ & $0.686$ & $0.851$ & $0.413$ \\
+PyTorch & MAML & $0.001$ & $0.01$ & diverge (215/1800) & $15.6$ & diverge (1372/1800) & $1.49e+07$ & diverge (1341/1800) & $\infty$ \\
+PyTorch & MAML & $0.001$ & $0.001$ & $0.692$ & $0.377$ & $0.34$ & $0.156$ & $0.31$ & $0.136$ \\
+PyTorch & FOMAML & $0.01$ & $0.01$ & $1.05$ & $0.604$ & diverge (1/1800) & $0.217$ & diverge (1/1800) & $0.196$ \\
+PyTorch & FOMAML & $0.01$ & $0.001$ & $4.57$ & $2.73$ & $2.31$ & $1.28$ & $1.52$ & $0.738$ \\
+PyTorch & FOMAML & $0.001$ & $0.01$ & diverge (250/1800) & $18.8$ & diverge (1196/1800) & $3.82e+03$ & diverge (1092/1800) & $5.44e+09$ \\
+PyTorch & FOMAML & $0.001$ & $0.001$ & $0.858$ & $0.435$ & $0.427$ & $0.186$ & $0.383$ & $0.163$ \\
+\midrule
+autores (TF1) & MAML & $0.01$ & $0.01$ & $0.694$ & $0.362$ & diverge (5/1800) & $0.173$ & diverge (7/1800) & $0.147$ \\
+autores (TF1) & MAML & $0.01$ & $0.001$ & $2.2$ & $1.29$ & $1.23$ & $0.665$ & $0.855$ & $0.425$ \\
+autores (TF1) & MAML & $0.001$ & $0.01$ & diverge (138/1800) & $12.5$ & diverge (1330/1800) & $4.85e+04$ & diverge (1292/1800) & $\infty$ \\
+autores (TF1) & MAML & $0.001$ & $0.001$ & $0.658$ & $0.349$ & $0.353$ & $0.146$ & $0.316$ & $0.129$ \\
+autores (TF1) & FOMAML & $0.01$ & $0.01$ & $0.938$ & $0.506$ & $0.574$ & $0.178$ & $0.493$ & $0.155$ \\
+autores (TF1) & FOMAML & $0.01$ & $0.001$ & $4.26$ & $2.52$ & $2.15$ & $1.13$ & $1.43$ & $0.655$ \\
+autores (TF1) & FOMAML & $0.001$ & $0.01$ & diverge (142/1800) & $17.4$ & diverge (1353/1800) & $3.86e+04$ & diverge (1332/1800) & $\infty$ \\
+autores (TF1) & FOMAML & $0.001$ & $0.001$ & $0.892$ & $0.453$ & $0.436$ & $0.175$ & $0.397$ & $0.162$ \\
+\midrule
+Paper (Tabla 2) & MAML & -- & -- & $0.67$ & -- & $0.38$ & -- & $0.35$ & -- \\
+\bottomrule
+\end{tabular}

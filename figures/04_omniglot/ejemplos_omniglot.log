@@ -1,0 +1,10 @@
+$ scripts/fig_omniglot_ejemplos.py
+# 2026-12-04T22:33:23.519981+00:00
+O1-5w1s tarea 0: precisión en la consulta, pasos 1-10: 100 100 100 100 100 100 100 100 100 100 | errors.npz: 100 100 100 100 100 100 100 100 100 100 | diferencia máxima 0.000 (~0 predicción(es))
+O1-5w1s tarea 1: precisión en la consulta, pasos 1-10: 100 100 100 100 100 100 100 100 100 100 | errors.npz: 100 100 100 100 100 100 100 100 100 100 | diferencia máxima 0.000 (~0 predicción(es))
+O1-5w1s tarea 2: precisión en la consulta, pasos 1-10: 100 100 100 100 100 100 100 100 100 100 | errors.npz: 100 100 100 100 100 100 100 100 100 100 | diferencia máxima 0.000 (~0 predicción(es))
+O1-5w1s, las 600 tareas de test: tareas con alguna predicción distinta 0, diferencia neta de aciertos sumada 0 de 30000 predicciones; precisión media por paso (acá / errors.npz): 99.03/99.03 99.03/99.03 99.03/99.03 99.03/99.03 99.03/99.03 99.03/99.03 99.03/99.03 99.03/99.03 99.03/99.03 99.03/99.03
+  figures\04_omniglot\fig_o1_ejemplos_pytorch.pdf
+O1-20w1s tarea 0: precisión en la consulta, pasos 1-10: 55 100 100 100 100 100 100 100 100 100 | errors.npz: 55 100 100 100 100 100 100 100 100 100 | diferencia máxima 0.000 (~0 predicción(es))
+O1-20w1s, las 600 tareas de test: tareas con alguna predicción distinta 20, diferencia neta de aciertos sumada 34 de 120000 predicciones; precisión media por paso (acá / errors.npz): 63.83/63.82 93.28/93.28 93.23/93.25 93.27/93.26 93.29/93.27 93.30/93.28 93.31/93.29 93.31/93.32 93.32/93.33 93.35/93.33
+  figures\04_omniglot\fig_o1_ejemplos_20w1s_pytorch.pdf

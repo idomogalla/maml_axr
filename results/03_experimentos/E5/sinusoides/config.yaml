@@ -1,0 +1,143 @@
+spec: E5-ALPHA
+sinusoides:
+  specs:
+  - S1-MAML
+  - S1-FOMAML
+  - S1-PRE
+  - S1-ORACLE
+  seeds:
+  - 0
+  - 1
+  - 2
+  ks:
+  - 5
+  - 10
+  - 20
+  fixed_alphas:
+  - 0.0001
+  - 0.001
+  - 0.005
+  - 0.01
+  - 0.02
+  - 0.05
+  include_half: true
+  oracle_unadapted: true
+  steps: 10
+  summary_steps:
+  - 0
+  - 1
+  - 5
+  - 10
+  half_pair_steps:
+  - 5
+  - 10
+  pair_steps:
+  - 1
+  - 10
+  pairs:
+  - - S1-MAML
+    - S1-PRE
+  - - S1-MAML
+    - S1-FOMAML
+  grid_tasks: 1000
+  grid_points: 100
+  grid_seed: 1234
+  official_tasks: 600
+  diverge_mse: 100.0
+  figure_k: 5
+  oracle_figure_alphas:
+  - 0
+  - 0.0001
+  - 0.001
+  - 0.005
+  - 0.01
+  tf1_specs:
+  - S1-MAML
+  - S1-FOMAML
+  - S1-PRE
+  - S1-ORACLE
+nav2d:
+  seeds:
+  - 0
+  - 1
+  - 2
+  alpha_firsts:
+  - 0.025
+  - 0.05
+  - 0.1
+  - 0.2
+  - 0.5
+  - 1.0
+  modes:
+  - mitad
+  - fijo
+  principal:
+  - E9-N2-100IT
+  - E9-N2-COD
+  - N2-MAML
+  - E1-N2-FOMAML-100IT
+  - E1-N2-FOMAML
+  - N2-PRE
+  - N2-RANDOM
+  secundario:
+  - N1-MAML
+  - N1-FOMAML
+  - N1-MAML-ADAM
+  - N1-PRE
+  - N1-RANDOM
+  pairs:
+    steps:
+    - 1
+    - 3
+    principal:
+    - - E9-N2-100IT
+      - N2-PRE
+    - - E9-N2-COD
+      - N2-PRE
+    - - N2-MAML
+      - N2-PRE
+    - - E1-N2-FOMAML-100IT
+      - N2-PRE
+    - - E1-N2-FOMAML
+      - N2-PRE
+    secundario:
+    - - N1-MAML
+      - N1-PRE
+    - - N1-FOMAML
+      - N1-PRE
+    - - N1-MAML-ADAM
+      - N1-PRE
+  half_steps:
+  - 2
+  - 3
+  - 4
+  arrive_radius: 0.01
+  figure_specs:
+  - E9-N2-100IT
+  - E9-N2-COD
+  - N2-MAML
+  - E1-N2-FOMAML-100IT
+  - N2-PRE
+  - N2-RANDOM
+  h6:
+  - N1-MAML
+  - N1-MAML-ADAM
+  table_steps:
+  - 1
+  - 3
+smoke:
+  sinusoides_tasks: 20
+  sinusoides_alphas:
+  - 0.001
+  - 0.01
+  - 0.02
+  sinusoides_ks:
+  - 5
+  - 10
+  nav2d_goals: 8
+  nav2d_trajectories: 4
+  nav2d_alpha_firsts:
+  - 0.1
+  - 0.5
+  seeds:
+  - 0

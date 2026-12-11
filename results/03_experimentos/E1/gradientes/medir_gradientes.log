@@ -1,0 +1,38 @@
+$ scripts/medir_gradientes_e1.py --device cuda
+# 2026-12-05T15:06:59.438229+00:00
+E1 gradientes (H4) | device cuda | E1_GRAD_SEED = 2020 | lotes: sinusoides 20, nav2d 10
+[sinusoides] inicializacion s- | 1 paso(s) | cos 1.0000 | |dg|/|g| 0.0204 (mediana 0.0204) | |g_FO|/|g_MAML| 1.0204
+[sinusoides] inicializacion s- | 5 paso(s) | cos 1.0000 | |dg|/|g| 0.1064 (mediana 0.1064) | |g_FO|/|g_MAML| 1.1063
+[sinusoides] S1-MAML        s0 | 1 paso(s) | cos 0.6440 | |dg|/|g| 0.8680 (mediana 0.7645) | |g_FO|/|g_MAML| 1.0166
+[sinusoides] S1-MAML        s0 | 5 paso(s) | cos 0.5128 | |dg|/|g| 1.0055 (mediana 0.9730) | |g_FO|/|g_MAML| 0.8952
+[sinusoides] S1-MAML        s1 | 1 paso(s) | cos 0.7149 | |dg|/|g| 0.7723 (mediana 0.7576) | |g_FO|/|g_MAML| 0.9817
+[sinusoides] S1-MAML        s1 | 5 paso(s) | cos 0.3075 | |dg|/|g| 0.9998 (mediana 0.9821) | |g_FO|/|g_MAML| 0.3570
+[sinusoides] S1-MAML        s2 | 1 paso(s) | cos 0.7260 | |dg|/|g| 0.7478 (mediana 0.7215) | |g_FO|/|g_MAML| 0.9731
+[sinusoides] S1-MAML        s2 | 5 paso(s) | cos 0.5799 | |dg|/|g| 0.8486 (mediana 0.8382) | |g_FO|/|g_MAML| 0.8357
+[sinusoides] S1-FOMAML      s0 | 1 paso(s) | cos 0.3606 | |dg|/|g| 0.9911 (mediana 0.9040) | |g_FO|/|g_MAML| 0.7705
+[sinusoides] S1-FOMAML      s0 | 5 paso(s) | cos 0.4958 | |dg|/|g| 0.9841 (mediana 0.9732) | |g_FO|/|g_MAML| 0.9253
+[sinusoides] S1-FOMAML      s1 | 1 paso(s) | cos 0.2562 | |dg|/|g| 1.0495 (mediana 1.0108) | |g_FO|/|g_MAML| 0.7597
+[sinusoides] S1-FOMAML      s1 | 5 paso(s) | cos 0.6196 | |dg|/|g| 1.0931 (mediana 1.0479) | |g_FO|/|g_MAML| 1.3622
+[sinusoides] S1-FOMAML      s2 | 1 paso(s) | cos 0.5720 | |dg|/|g| 0.7932 (mediana 0.7008) | |g_FO|/|g_MAML| 0.8073
+[sinusoides] S1-FOMAML      s2 | 5 paso(s) | cos 0.7487 | |dg|/|g| 1.1205 (mediana 1.0394) | |g_FO|/|g_MAML| 1.6540
+[nav2d] inicializacion (-dist2)  s- | surr: cos 0.9994, |dg|/|g| 0.0350 | HVP KL: cos 1.0000, |dHv|/|Hv| 0.0101, asim MAML 0.0008 / FO 0.0008, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 2.5e-08
+[nav2d] inicializacion (-dist)   s- | surr: cos 0.9993, |dg|/|g| 0.0394 | HVP KL: cos 1.0000, |dHv|/|Hv| 0.0098, asim MAML 0.0009 / FO 0.0009, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 1.8e-08
+[nav2d] N1-MAML                  s0 | surr: cos 0.6657, |dg|/|g| 0.7184 | HVP KL: cos 0.7360, |dHv|/|Hv| 0.6299, asim MAML 0.0008 / FO 0.0026, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 4.2e-07
+[nav2d] N1-MAML                  s1 | surr: cos 0.6828, |dg|/|g| 0.7141 | HVP KL: cos 0.7518, |dHv|/|Hv| 0.6266, asim MAML 0.0014 / FO 0.0016, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 40% (NaN 0%) | |grad KL| max 4.0e-07
+[nav2d] N1-MAML                  s2 | surr: cos 0.6046, |dg|/|g| 0.7763 | HVP KL: cos 0.6347, |dHv|/|Hv| 0.7510, asim MAML 0.0006 / FO 0.0038, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 4.2e-07
+[nav2d] N1-FOMAML                s0 | surr: cos 0.5014, |dg|/|g| 0.8321 | HVP KL: cos 0.4792, |dHv|/|Hv| 0.8503, asim MAML 0.0035 / FO 0.0054, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 3.9e-07
+[nav2d] N1-FOMAML                s1 | surr: cos 0.5318, |dg|/|g| 0.8223 | HVP KL: cos 0.4843, |dHv|/|Hv| 0.8626, asim MAML 0.0010 / FO 0.0055, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 4.1e-07
+[nav2d] N1-FOMAML                s2 | surr: cos 0.4187, |dg|/|g| 0.8958 | HVP KL: cos 0.4235, |dHv|/|Hv| 0.8986, asim MAML 0.0014 / FO 0.0044, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 4.1e-07
+[nav2d] N2-MAML                  s0 | surr: cos 0.7402, |dg|/|g| 0.6366 | HVP KL: cos 0.8642, |dHv|/|Hv| 0.4480, asim MAML 0.0018 / FO 0.0024, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 2.5e-07
+[nav2d] N2-MAML                  s1 | surr: cos 0.7641, |dg|/|g| 0.6200 | HVP KL: cos 0.8812, |dHv|/|Hv| 0.4244, asim MAML 0.0006 / FO 0.0017, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 1.4e-07
+[nav2d] N2-MAML                  s2 | surr: cos 0.7800, |dg|/|g| 0.5771 | HVP KL: cos 0.9523, |dHv|/|Hv| 0.2516, asim MAML 0.0003 / FO 0.0013, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 2.2e-08
+[nav2d] E9-N2-100IT              s0 | surr: cos 0.7690, |dg|/|g| 0.5986 | HVP KL: cos 0.9298, |dHv|/|Hv| 0.3146, asim MAML 0.0003 / FO 0.0018, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 2.8e-08
+[nav2d] E9-N2-100IT              s1 | surr: cos 0.7143, |dg|/|g| 0.6257 | HVP KL: cos 0.8928, |dHv|/|Hv| 0.3766, asim MAML 0.0008 / FO 0.0016, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 3.0e-08
+[nav2d] E9-N2-100IT              s2 | surr: cos 0.7800, |dg|/|g| 0.5771 | HVP KL: cos 0.9523, |dHv|/|Hv| 0.2516, asim MAML 0.0003 / FO 0.0013, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 2.2e-08
+[nav2d] E1-N2-FOMAML             s0 | surr: cos 0.5499, |dg|/|g| 0.8122 | HVP KL: cos 0.6170, |dHv|/|Hv| 0.7668, asim MAML 0.0009 / FO 0.0031, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 1.3e-07
+[nav2d] E1-N2-FOMAML             s1 | surr: cos 0.5358, |dg|/|g| 0.8297 | HVP KL: cos 0.5412, |dHv|/|Hv| 0.8036, asim MAML 0.0007 / FO 0.0059, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 3.5e-07
+[nav2d] E1-N2-FOMAML             s2 | surr: cos 0.7358, |dg|/|g| 0.6265 | HVP KL: cos 0.9112, |dHv|/|Hv| 0.3493, asim MAML 0.0002 / FO 0.0020, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 3.8e-08
+[nav2d] E1-N2-FOMAML-100IT       s0 | surr: cos 0.7591, |dg|/|g| 0.6107 | HVP KL: cos 0.9001, |dHv|/|Hv| 0.3795, asim MAML 0.0003 / FO 0.0018, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 30% (NaN 0%) | |grad KL| max 8.0e-08
+[nav2d] E1-N2-FOMAML-100IT       s1 | surr: cos 0.7290, |dg|/|g| 0.6428 | HVP KL: cos 0.8560, |dHv|/|Hv| 0.4281, asim MAML 0.0004 / FO 0.0025, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 0% (NaN 0%) | |grad KL| max 2.3e-08
+[nav2d] E1-N2-FOMAML-100IT       s2 | surr: cos 0.7358, |dg|/|g| 0.6265 | HVP KL: cos 0.9112, |dHv|/|Hv| 0.3493, asim MAML 0.0002 / FO 0.0020, vHv<0 0%/0% | cg_min_pHp<0: MAML 0% (NaN 0%), FO 10% (NaN 0%) | |grad KL| max 3.8e-08
+Control: ||g_MAML - g_FOMAML|| > 0 en todos los lotes: sí

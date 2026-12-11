@@ -1,0 +1,141 @@
+{
+  "spec": "E8-FOMAML",
+  "corrida": 2,
+  "modelo": "results/03_experimentos/E8/oficial_tf1/E8-FOMAML/corrida2/logs",
+  "checkpoint": "cls_5.mbs_25.ubs_10.numstep1.updatelr0.001stopgradnonorm/model69999",
+  "alpha_train": 0.001,
+  "mse": {
+    "5": {
+      "alpha_test": 0.01,
+      "alpha_train": 0.001,
+      "n_tasks": 600,
+      "mean": [
+        3.1261820793151855,
+        34.8554573059082,
+        111550.796875,
+        1.250286417423798e+25,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "std": [
+        3.5638298988342285,
+        65.46680450439453,
+        2306471.75,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ci95": [
+        0.2851657969018956,
+        5.2384355470072315,
+        184556.17188514833,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "10": {
+      "alpha_test": 0.01,
+      "alpha_train": 0.001,
+      "n_tasks": 600,
+      "mean": [
+        3.3146259784698486,
+        34.56558609008789,
+        12368.740234375,
+        2.5855570836927283e+17,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "std": [
+        3.299098491668701,
+        58.295448303222656,
+        90488.9765625,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ci95": [
+        0.26398286714733865,
+        4.66460736633532,
+        7240.625977207828,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "20": {
+      "alpha_test": 0.01,
+      "alpha_train": 0.001,
+      "n_tasks": 600,
+      "mean": [
+        3.4460880756378174,
+        32.723392486572266,
+        11795.669921875,
+        1.056382871859626e+18,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "std": [
+        3.314281940460205,
+        45.67958450317383,
+        142480.28125,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ci95": [
+        0.2651977898524096,
+        3.655128188025838,
+        11400.79661785787,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+}

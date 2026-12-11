@@ -1,0 +1,408 @@
+% 07_discusion.tex — Resultados y Discusiones: réplicas, experimentos E1-E9, controles L1/L2,
+% discusión transversal (incl. FOMAML) y limitaciones. Todos los resultados viven únicamente aquí.
+% Fuentes de números: figures/01_sinusoides/, figures/02_nav2d/,
+% figures/03_experimentos/E*/, figures/04_omniglot/ y figures/06_locomocion/.
+\section{Resultados y discusión}\label{sec:discusion}
+
+\subsection{Regresión de sinusoides}\label{sec:res-sinusoides}
+
+La Tabla~\ref{tab:sin-r1} compara la Tabla~2 del \paper ($K = 5$) con las tres corridas del código oficial y las tres semillas de la traducción en PyTorch bajo el protocolo oficial, incorporando también como referencia las tres variantes \emph{multi-task} publicadas en el Apéndice~C.1 del \paper.
+
+% Fuente de los valores: figures/01_sinusoides/tab_s1_5shot.csv y Finn et al. (2017, Tabla 2).
+\begin{table}[htbp]
+  \centering
+  \caption{MSE medio con $K = 5$ en 600 tareas (protocolo oficial), después de 1, 5 y 10 pasos de gradiente. \emph{div.\ (n)} indica que $n$ de las 600 tareas divergen en ese paso. Las tres filas \emph{multi-task} corresponden a las cifras de la Tabla~2 del \paper (no replicadas; Sección~\ref{sec:sinusoides}).}
+  \label{tab:sin-r1}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{llccc}
+    \toprule
+    Método & Paso & \emph{Paper} (Tabla~2) & Código oficial (corridas 0 / 1 / 2) & Traducción (semillas 0 / 1 / 2) \\
+    \midrule
+    MAML & 1  & $0.67$ & $0.651$ / $0.769$ / $0.664$ & $0.656$ / $0.671$ / $0.628$ \\
+    MAML & 5  & $0.38$ & div.\ (3) / div.\ (1) / div.\ (1) & $0.436$ / div.\ (9) / div.\ (1) \\
+    MAML & 10 & $0.35$ & div.\ (3) / div.\ (3) / div.\ (1) & $0.401$ / div.\ (13) / div.\ (3) \\
+    \midrule
+    Preentrenado & 1  & $2.41$ & media $2.416$ & media $2.419$ \\
+    Preentrenado & 5  & $2.23$ & media $2.274$ & media $2.241$ \\
+    Preentrenado & 10 & $2.19$ & media $2.243$ & media $2.201$ \\
+    \midrule
+    \emph{Multi-task}, sin reg. & 1 / 5 / 10 & $4.19$ / $3.85$ / $3.69$ & -- & -- \\
+    \emph{Multi-task}, reg.\ $\ell_2$ (decaimiento de pesos) & 1 / 5 / 10 & $7.18$ / $5.69$ / $5.60$ & -- & -- \\
+    \emph{Multi-task}, reg.\ a $\bar{\theta}$ & 1 / 5 / 10 & $2.91$ / $2.72$ / $2.71$ & -- & -- \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+En el primer paso de adaptación el resultado se replica en ambos códigos: MAML promedia un MSE de $0.694$ en TF1 y de $0.652$ en PyTorch, frente al $0.67$ del \paper (valor que cae dentro del intervalo de confianza de cada semilla). El preentrenado coincide en los tres pasos sin divergir y supera a las tres variantes \emph{multi-task} de la Tabla~2 del \paper, lo que respalda la observación de los autores de que promediar en espacio de parámetros rinde peor que preentrenar en el espacio de salidas.
+
+Al promediar las tres corridas de cada implementación sobre las mismas 600 tareas, la correlación entre los errores por tarea fue de $0.998$ antes de adaptar y de $0.95$ a $0.96$ tras el primer paso (según el valor de $K$). Para cada $K$, la prueba de Welch comparó el MSE medio del paso 1 de tres corridas por implementación y no detectó diferencias significativas ($p = 0.37$, $0.45$ y $0.44$ para $K = 5$, 10 y 20, respectivamente). Además, la amplitud entre las tres corridas oficiales ($0.118$) supera la distancia entre la media oficial y la de la traducción ($0.042$).
+
+En los pasos 5 y 10, en cambio, aparece una discrepancia clara respecto del \paper: entre una y trece tareas divergen en cinco de las seis corridas, incluidas las tres ejecuciones del código oficial sin modificar. Solo la semilla 0 de la traducción queda libre de divergencias ($0.436$ y $0.401$, valores cercanos a $0.38$ y $0.35$).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{01_sinusoides/fig_s1_cualitativo_comparativa.pdf}
+  \caption{Diseño de la Figura~2 del \paper con tareas sorteadas (semilla fija). Arriba, código oficial (corrida 0); abajo, traducción en PyTorch (semilla 0). A diferencia de la Figura~2 del \paper, se incluyen los paneles de FOMAML y el sombreado gris que destaca la mitad sin puntos en $K = 5$.}
+  \label{fig:sin-cualitativo}
+\end{figure}
+
+La Figura~\ref{fig:sin-cualitativo} reproduce el diseño de la Figura~2 del \paper con tareas sorteadas (el \paper no indica cuáles utilizó) y exhibe el mismo comportamiento cualitativo. En $K = 5$, todos los puntos caen en la mitad derecha y la zona sombreada en gris señala la mitad izquierda sin datos: tras un solo paso, MAML ya se alinea en fase con la onda verdadera en todo el dominio, y tras diez pasos la sigue con precisión en ambos códigos; con $K = 10$ (puntos en todo el dominio) se observa el mismo ajuste progresivo. El preentrenado cambia muy poco al adaptarse, permanece desfasado en la mitad sin puntos y se aplana hacia el borde derecho, igual que en el \paper.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{01_sinusoides/fig_s1_curvas_comparativa.pdf}
+  \caption{MSE medio en las 600 tareas del protocolo oficial según los pasos de gradiente, con el diseño de las Figuras~3 y 6 del \paper. Una línea por corrida (arriba, código oficial) o por semilla (abajo, traducción). Los triángulos en la franja gris señalan medias fuera de escala o infinitas; los rombos son los valores de la Tabla~2 del \paper.}
+  \label{fig:sin-curvas}
+\end{figure}
+
+La Figura~\ref{fig:sin-curvas} replica las curvas de las Figuras~3 y 6 del \paper ($K = 5$, 10 y 20), donde todas las curvas del \paper son suaves y monótonas. En los tres valores de $K$ y en ambos códigos, el preentrenado coincide de cerca con el \paper y MAML reproduce el paso 0 y la caída abrupta del paso 1. En los pasos posteriores, la mayoría de las corridas de $K = 10$ y 20 permanecen próximas a cero (salvo una corrida oficial en $K = 10$ y un rebote en $K = 20$), mientras que en $K = 5$ aparecen saltos y medias fuera de escala desde el paso 3.
+
+Si se analiza la mediana sobre las 600 tareas (promediando previamente las semillas en cada tarea), la mejora continua con más pasos \parencite[Sección~5.1]{finn2017maml} sí se cumple para la tarea típica: con $K = 5$, la mediana desciende de $0.354$ en el paso 1 a $0.186$ en el paso 5 y a $0.154$ en el paso 10. Sin embargo, tarea por tarea entre 354 y 422 de las 600 muestran algún rebote superior al 10\,\%. Respecto del oráculo, antes de adaptar presenta un MSE de $0.002$ a $0.006$, pero al adaptarlo con $\alpha_{\text{test}} = 0.01$ como hace el código oficial divergen entre 213 y 517 tareas desde el paso 2.
+
+Para verificar si las divergencias eran un efecto aislado de pocas corridas, se amplió la traducción a diez semillas y se sumaron las tres corridas oficiales. Nueve de las diez semillas y las tres corridas oficiales divergen en los pasos 5 y 10, y las tareas problemáticas se repiten entre entrenamientos independientes: en los 78 pares de corridas se observaron 84 tareas compartidas con MSE mayor que 100 frente a $1.6$ esperadas al azar, y la tarea 118 ($A = 4.79$) superó ese umbral en 11 de las 13 corridas. Las ondas de mayor amplitud generan gradientes grandes que explotan al repetir un tamaño de paso fijo sobre los mismos $K$ puntos.
+
+El barrido del tamaño de paso de prueba $\alpha_{\text{test}} \in [0.0001;\, 0.05]$ sin reentrenar confirma que $\alpha_{\text{test}} = 0.01$ se ubica justo en el borde de la estabilidad. Con $\alpha_{\text{test}} \leq 0.005$ ninguna tarea diverge (aunque cada paso avanza menos), mientras que al subirlo a $0.02$ diverge cerca del 19\,\% en la grilla (16 a 18\,\% en el protocolo oficial) y con $0.05$ supera el 82\,\%. Al reducir el tamaño de paso a la mitad tras el primer gradiente ($0.01$ y luego $0.005$, como en aprendizaje por refuerzo), el paso 1 queda idéntico, las divergencias en $K = 5$ caen de 10 a 2 en la grilla y de 18 a 1 en el protocolo oficial, y la mediana del paso 10 casi no cambia ($0.167$ contra $0.170$).
+
+Este mismo barrido aclara dos aspectos de la réplica. Por un lado, comparados al mismo tamaño de paso $\alpha_{\text{test}} \leq 0.01$, MAML vence al preentrenado en el 92 al 99\,\% de las tareas ($K = 5$, paso 10). Por otro lado, el oráculo solo reproduce la línea plana del \paper si no se adapta ($\alpha_{\text{test}} = 0$) o con $\alpha_{\text{test}} = 0.0001$, ya que incluso con $0.001$ diverge entre el 1 y el 3\,\% de sus tareas.
+
+Para aislar el efecto de la diferencia entre el $\alpha_{\text{train}} = 0.01$ del \paper y el valor por defecto $0.001$ del comando en el código oficial, se evaluó la matriz $2 \times 2$ de $(\alpha_{\text{train}}, \alpha_{\text{test}}) \in \{0.01;\, 0.001\}^2$ en ambos códigos (Tabla~\ref{tab:e8-2x2} y Figura~\ref{fig:e8-divergencias}).
+
+% Fuente de los valores: figures/03_experimentos/E8/tab_e8_2x2.csv y e8_resumen.json.
+\begin{table}[htbp]
+  \centering
+  \caption{Matriz $2 \times 2$ de $\alpha_{\text{train}}$ y $\alpha_{\text{test}}$ para MAML con $K = 5$ (protocolo oficial, tres corridas juntas, $n = 1\,800$ por celda) en la traducción y en el código oficial. \emph{div.\ (d)} indica $d$ tareas divergentes sobre $1\,800$.}
+  \label{tab:e8-2x2}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lccrrrrrr}
+    \toprule
+    Código & $\alpha_{\text{train}}$ & $\alpha_{\text{test}}$ & \multicolumn{2}{c}{Paso 1} & \multicolumn{2}{c}{Paso 5} & \multicolumn{2}{c}{Paso 10} \\
+    \cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+     &  &  & Media & Mediana & Media & Mediana & Media & Mediana \\
+    \midrule
+    Traducción & $0.01$ & $0.01$ & $0.652$ & $0.334$ & div.\ (10) & $0.154$ & div.\ (16) & $0.136$ \\
+    Traducción & $0.01$ & $0.001$ & $2.22$ & $1.27$ & $1.22$ & $0.686$ & $0.851$ & $0.413$ \\
+    Traducción & $0.001$ & $0.01$ & div.\ (215) & $15.6$ & div.\ (1\,372) & $1.49 \times 10^{7}$ & div.\ (1\,341) & $+\infty$ \\
+    Traducción & $0.001$ & $0.001$ & $0.692$ & $0.377$ & $0.340$ & $0.156$ & $0.310$ & $0.136$ \\
+    \midrule
+    Código oficial (TF1) & $0.01$ & $0.01$ & $0.694$ & $0.362$ & div.\ (5) & $0.173$ & div.\ (7) & $0.147$ \\
+    Código oficial (TF1) & $0.01$ & $0.001$ & $2.20$ & $1.29$ & $1.23$ & $0.665$ & $0.855$ & $0.425$ \\
+    Código oficial (TF1) & $0.001$ & $0.01$ & div.\ (138) & $12.5$ & div.\ (1\,330) & $4.85 \times 10^{4}$ & div.\ (1\,292) & $+\infty$ \\
+    Código oficial (TF1) & $0.001$ & $0.001$ & $0.658$ & $0.349$ & $0.353$ & $0.146$ & $0.316$ & $0.129$ \\
+    \midrule
+    \emph{Paper} (Tabla~2) & -- & -- & $0.67$ & -- & $0.38$ & -- & $0.35$ & -- \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{03_experimentos/E8/fig_e8_divergencias_comparativa.pdf}
+  \caption{Porcentaje de tareas divergentes ($K = 5$, protocolo oficial, pasos 1 a 10) en las cuatro combinaciones de $\alpha_{\text{train}}$ y $\alpha_{\text{test}}$, para MAML y FOMAML en la traducción y en el código oficial. El rayado indica tareas no finitas.}
+  \label{fig:e8-divergencias}
+\end{figure}
+
+Entre las cuatro combinaciones ensayadas en la Tabla~\ref{tab:e8-2x2}, entrenar y evaluar con $0.001$ permitió evitar las divergencias observadas con $0.01$ y obtener errores medios cercanos a los publicados en los pasos 1, 5 y 10. Aunque al inicio del entrenamiento avanza más despacio, a lo largo de las 70\,000 iteraciones MAML compensa el tamaño de paso menor y logra cero divergencias sobre los $1\,800$ casos oficiales y los $3\,000$ de grilla en ambos códigos, con menos de la mitad de rebotes superiores al doble del paso previo que en $(0.01;\, 0.01)$. Esto no prueba que los autores hayan generado la Tabla~2 del \paper con $0.001$, pero muestra que la discrepancia entre el \paper y el código oficial basta para explicar las divergencias observadas.
+
+Los dos cruces fuera de la diagonal confirman además el mecanismo de sensibilidad propuesto por \textcite[Sección~2.2]{finn2017maml}. Bajar únicamente el tamaño de paso de prueba en $(0.01;\, 0.001)$ vuelve la adaptación más de tres veces más lenta en el paso 1, mientras que aumentarlo en $(0.001;\, 0.01)$ hace diverger en algún paso al $87.4$--$88.8$\,\% de las tareas en MAML y al $83.7$--$90.0$\,\% en FOMAML (con mediana infinita en el paso 10 incluso para $K = 10$ o 20). En otras palabras, MAML calibra los parámetros iniciales $\theta$ a la escala exacta de $\alpha_{\text{train}}$.
+
+Al variar la cantidad de muestras de prueba en la grilla ($K \in [1;\, 40]$), el MSE mediano de MAML en el paso 10 desciende de forma sostenida incluso por encima del $K = 10$ usado en entrenamiento: pasa de $1.83$ ($K = 1$) y $0.688$ ($K = 2$) a $0.170$ ($K = 5$), $0.0560$ ($K = 10$), $0.0269$ ($K = 20$) y $0.0191$ ($K = 40$). Además, la ventaja relativa sobre el preentrenado crece con los datos (cociente de errores de $1.13$ en $K = 1$, $14.0$ en $K = 10$ y $24.5$ en $K = 40$), porque el preentrenado casi no aprovecha muestras adicionales.
+
+No obstante, el límite inferior $K = 1$ muestra que un único punto no alcanza para fijar amplitud y fase: MAML prácticamente empata con el preentrenado ($1.83$ contra $2.07$), el 51\,\% de las tareas empeora entre los pasos 1 y 10 y el $9.6$\,\% diverge (las divergencias desaparecen recién en $K = 20$ y 40).
+
+Con el fin de comprobar si el ejemplo cualitativo de la Figura~2 del \paper se sostiene a escala poblacional, se evaluaron 1\,000 tareas restringiendo todos los puntos a una mitad del dominio. Con $K = 5$, la mediana del MSE en la mitad vacía queda en $0.50$--$0.55$ tras diez pasos en ambos códigos, mejorando en más del 91\,\% de las tareas y venciendo al preentrenado en el 92--93\,\% (cuyo error sube a $2.15$--$2.22$). Sin embargo, casi toda la ganancia en la mitad sin puntos se logra en el primer paso (entre el 34 y el 48\,\% de las tareas empeora luego entre los pasos 1 y 10) y concentrar los datos multiplica por 3 o 4 las divergencias.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{03_experimentos/E2/fig_e2_curvas_pytorch.pdf}
+  \caption{MSE relativo mediano en función de los pasos ($K = 5$ y 10, traducción) en distribución y en las tres pruebas fuera de distribución en sinusoides: amplitudes mayores, fases invertidas y entradas fuera de $[-5;\, 5]$. Predecir cero corresponde a 1.}
+  \label{fig:e2-ood}
+\end{figure}
+
+Por último, las pruebas fuera de distribución (Figura~\ref{fig:e2-ood}) delimitan el alcance de la representación aprendida. Al evaluar en $|x| > 5$ (dentro de $[-10;\, 10]$), la periodicidad desaparece en todos los métodos: el MSE relativo de MAML en el paso 10 sube a $14.1$ en PyTorch ($13.3$--$13.5$ en TF1 según $K$) e incluso el oráculo salta de $0.0008$ a $4.61$, porque una red ReLU es lineal por tramos y extrapola con rectas fuera del intervalo entrenado. Con amplitudes mayores ($A \in [5;\, 10]$), la adaptación reescala bien pero eleva las divergencias (16\,\% en PyTorch y $8.5$\,\% en TF1 con $K = 5$, donde FOMAML supera a MAML desde el paso 2); con fases invertidas ($\varphi \in [\pi;\, 2\pi]$), diez pasos invierten el signo y alcanzan un MSE relativo de $0.24$--$0.28$ ($K = 10$), por debajo del oráculo sin adaptar ($0.43$).
+
+\FloatBarrier
+\subsection{Clasificación con pocos ejemplos}\label{sec:res-clasificacion}
+
+La Tabla~\ref{tab:omniglot} reúne las seis configuraciones replicadas en Omniglot junto con todas las cifras de las Tablas~1 y 3 del \paper (incluidos los métodos específicos del área y el método con vector de contexto).
+
+% Fuente de los valores: figures/04_omniglot/tab_o1.csv y Finn et al. (2017, Tablas 1 y 3).
+\begin{table}[htbp]
+  \centering
+  \caption{Precisión en Omniglot (600 tareas de prueba, media $\pm$ intervalo de confianza del 95\,\% entre tareas) frente a las Tablas~1 y 3 del \paper. Las filas de traducción corresponden a una semilla evaluada en el paso indicado por \textcite[Apéndice~A.1]{finn2017maml} (paso 3 deducido para la red sin convoluciones).}
+  \label{tab:omniglot}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lcccc}
+    \toprule
+    Método & 5 clases, 1 ej. & 5 clases, 5 ej. & 20 clases, 1 ej. & 20 clases, 5 ej. \\
+    \midrule
+    MANN, sin conv.\ \parencite{santoro2016} & $82.8$\,\% & $94.9$\,\% & -- & -- \\
+    MAML, sin conv.\ (\emph{paper}, Tabla~1) & $89.7 \pm 1.1$\,\% & $97.5 \pm 0.6$\,\% & -- & -- \\
+    MAML, sin conv.\ (traducción, paso 3) & $90.4 \pm 1.2$\,\% & $96.2 \pm 0.6$\,\% & -- & -- \\
+    \midrule
+    Redes siamesas (\emph{paper}, Tabla~1) & $97.3$\,\% & $98.4$\,\% & $88.2$\,\% & $97.0$\,\% \\
+    \emph{Matching networks} \parencite{vinyals2016} & $98.1$\,\% & $98.9$\,\% & $93.8$\,\% & $98.5$\,\% \\
+    \emph{Neural statistician} (\emph{paper}, Tabla~1) & $98.1$\,\% & $99.5$\,\% & $93.2$\,\% & $98.1$\,\% \\
+    \emph{Memory modules} (\emph{paper}, Tabla~1) & $98.4$\,\% & $99.6$\,\% & $95.0$\,\% & $98.6$\,\% \\
+    Vector de contexto (\emph{paper}, Tabla~3) & $94.9 \pm 0.9$\,\% & $97.7 \pm 0.3$\,\% & -- & -- \\
+    MAML (\emph{paper}, Tabla~1) & $98.7 \pm 0.4$\,\% & $99.9 \pm 0.1$\,\% & $95.8 \pm 0.3$\,\% & $98.9 \pm 0.2$\,\% \\
+    MAML (traducción, paso 3 / 5) & $99.0 \pm 0.4$\,\% & $99.6 \pm 0.1$\,\% & $93.3 \pm 0.5$\,\% & $98.1 \pm 0.1$\,\% \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+En las cuatro configuraciones de 5 clases, la traducción queda a menos de $1.3$ puntos porcentuales del \paper y en ambos casos de un ejemplo el valor del \paper cae dentro del intervalo de confianza obtenido. Frente a las referencias de la Tabla~\ref{tab:omniglot}, la red sin convoluciones superó las precisiones publicadas para MANN con uno y cinco ejemplos por clase, y en ambas configuraciones la red convolucional también superó los valores publicados para el método con vector de contexto de la Tabla~3 del \paper. En 20 clases la diferencia es de $0.8$ puntos con cinco ejemplos y de $2.5$ puntos con un ejemplo ($93.3$ contra $95.8$\,\%), la mayor brecha de las seis corridas.
+
+Analizando la evolución paso a paso, antes de adaptar la red clasifica al azar (cerca del 20\,\% con 5 clases y del 5\,\% con 20). Con 5 clases casi toda la mejora ocurre en el primer paso; en la red sin convoluciones con cinco ejemplos la precisión cae de $97.5$\,\% en el paso 1 a $96.2$\,\% en el paso 3, explicando parte de la diferencia frente a la Tabla~1 del \paper. Con 20 clases y un ejemplo se requiere un segundo paso para dar el salto principal (de $63.8$\,\% a $93.3$\,\%), y la curva de entrenamiento seguía ascendiendo al cumplirse las 60\,000 iteraciones.
+
+En MiniImagenet, aunque no fue posible replicar el experimento por ausencia de las imágenes originales (Sección~\ref{sec:miniimagenet}), la Tabla~\ref{tab:miniimagenet} recoge los valores completos publicados por \textcite[Tabla~1]{finn2017maml} para contextualizar el desempeño de MAML frente a los métodos de referencia del área, incluido el meta-aprendiz basado en una red recurrente LSTM (\emph{Long Short-Term Memory}, memoria a corto y largo plazo) de \textcite{ravi2017}.
+
+% Fuente de los valores: Finn et al. (2017, Tabla 1).
+\begin{table}[htbp]
+  \centering
+  \caption{Precisión informada en la Tabla~1 del \paper para MiniImagenet (5 clases, no replicado en este trabajo; media $\pm$ intervalo de confianza del 95\,\%).}
+  \label{tab:miniimagenet}
+  \small
+  \begin{tabular}{lcc}
+    \toprule
+    Método & 5 clases, 1 ej. & 5 clases, 5 ej. \\
+    \midrule
+    Ajuste fino (\emph{fine-tuning}) & $28.86 \pm 0.54$\,\% & $49.79 \pm 0.79$\,\% \\
+    Vecino más cercano & $41.08 \pm 0.70$\,\% & $51.04 \pm 0.65$\,\% \\
+    \emph{Matching networks} \parencite{vinyals2016} & $43.56 \pm 0.84$\,\% & $55.31 \pm 0.73$\,\% \\
+    Meta-aprendiz LSTM \parencite{ravi2017} & $43.44 \pm 0.77$\,\% & $60.60 \pm 0.71$\,\% \\
+    MAML, primer orden (FOMAML) & $48.07 \pm 1.75$\,\% & $63.15 \pm 0.91$\,\% \\
+    MAML & $48.70 \pm 1.84$\,\% & $63.11 \pm 0.92$\,\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Como muestra la Tabla~\ref{tab:miniimagenet}, MAML supera en ambos regímenes a \emph{Matching networks} y al meta-aprendiz LSTM. El hallazgo adicional que los autores destacan sobre este conjunto es que FOMAML alcanza prácticamente la misma precisión que MAML con una aceleración cercana al 33\,\% \parencite[Sección~5.2]{finn2017maml}.
+
+\FloatBarrier
+\subsection{Navegación 2D}\label{sec:res-nav2d}
+
+La Tabla~\ref{tab:nav-r1} concentra los retornos medios de la réplica (\corrida{N1} y \corrida{N2}) y de las variantes de 100 iteraciones frente a la Tabla~4 del \paper (MAML y método con vector de contexto) y a los datos publicados por los autores.
+
+% Fuentes de los valores: figures/02_nav2d/tab_n1.csv, figures/03_experimentos/E9/ y Finn et al. (2017, Tabla 4).
+\begin{table}[htbp]
+  \centering
+  \caption{Retorno medio en las 40 metas de prueba de navegación 2D (pasos 0 a 3). Las filas de \corrida{N2} y las dos variantes de 100 iteraciones emplean la recompensa del código oficial (menos la distancia), en la misma escala que la Tabla~4 del \paper.}
+  \label{tab:nav-r1}
+  \small
+  \begin{tabular}{lcccc}
+    \toprule
+    Configuración & Paso 0 & Paso 1 & Paso 2 & Paso 3 \\
+    \midrule
+    \emph{Paper} (Tabla~4, vector de contexto) & $-42.42$ & $-13.90$ & $-5.17$ & $-3.18$ \\
+    \emph{Paper} (Tabla~4, MAML) & $-40.41$ & $-11.68$ & $-3.33$ & $-3.23$ \\
+    Datos publicados (MAML) & $-40.41$ & $-11.68$ & $-3.33$ & $-3.23$ \\
+    \midrule
+    \corrida{N1-MAML}, distancia al cuadrado (media de 3) & $-17.85$ & $-1.83$ & $-1.38$ & $-1.33$ \\
+    \corrida{N1-MAML}, mismas trayectorias, distancia & $-40.16$ & $-11.07$ & $-10.18$ & $-9.78$ \\
+    \corrida{N2-MAML} semilla 0 (mejor \emph{checkpoint}, it.\ 491) & $-39.95$ & $-10.86$ & $-9.20$ & $-8.61$ \\
+    \corrida{N2-MAML} semilla 1 (mejor \emph{checkpoint}, it.\ 268) & $-40.00$ & $-10.12$ & $-8.37$ & $-8.61$ \\
+    \corrida{N2-MAML} semilla 2 (mejor \emph{checkpoint}, it.\ 47) & $-40.35$ & $-12.02$ & $-4.17$ & $-3.10$ \\
+    \midrule
+    MAML, 100 iteraciones (media de 3) & $-40.30$ & $-11.88$ & $-3.98$ & $-3.16$ \\
+    MAML, valores del código oficial (media de 3) & $-40.30$ & $-9.80$ & $-3.80$ & $-3.74$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Con la recompensa del \paper (\corrida{N1}), los retornos quedan en otra escala; al recalcularlos con menos la distancia sobre las mismas trayectorias, coinciden con la Tabla~4 del \paper en los pasos 0 y 1 pero se estancan en $-9.78$ en el paso 3. Con la recompensa del código oficial (\corrida{N2}), las tres semillas replican los pasos 0 y 1 ($-11.00$ en promedio frente a $-11.68$), pero en los pasos 2 y 3 solo la semilla 2 reproduce el valor del \paper ($-3.10$ contra $-3.23$), mientras que las semillas 0 y 1 se detienen en $-8.61$. Como referencia adicional del \paper, en este entorno simple el método con vector de contexto también llega a empatar a MAML en el paso 3 ($-3.18$).
+
+En cuanto a los métodos de referencia sobre \corrida{N2}, la política al azar sigue de cerca los datos publicados ($-86.69$ a $-45.04$ entre los pasos 0 y 3, frente a $-82.66$ a $-46.81$). El oráculo promedia $-3.15$ entre semillas ($-1.72$, $-3.29$ y $-4.44$, contra $-2.29$ en los datos publicados). El preentrenado alcanza $-40.21$, $-13.96$, $-6.46$ y $-4.92$ en los pasos 0 a 3; el archivo publicado con sufijo \texttt{sens0.pkl} registra $-8.47$ en el paso 3, aunque su correspondencia con el preentrenado quedó sin confirmar.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.58\textwidth]{02_nav2d/fig_n2_retorno_pasos_pytorch.pdf}
+  \caption{Diseño de la parte superior de la Figura~4 del \paper con la recompensa del código oficial (\corrida{N2}, 500 iteraciones): retorno medio en función de los pasos de gradiente (media de tres semillas por meta, banda de \emph{bootstrap} del 68\,\% sobre las metas).}
+  \label{fig:nav-retorno}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\textwidth]{02_nav2d/fig_n2_trayectorias_pytorch.pdf}
+  \caption{Diseño de la parte inferior de la Figura~4 del \paper (\corrida{N2}, semilla 0): primera trayectoria antes de adaptar (punteada) y después de tres pasos (continua), para MAML y el preentrenado, sobre la meta del código oficial (estrella).}
+  \label{fig:nav-trayectorias}
+\end{figure}
+
+Las Figuras~\ref{fig:nav-retorno} y \ref{fig:nav-trayectorias} reproducen las dos partes de la Figura~4 del \paper. En las curvas de retorno coinciden el punto de partida, la ventaja de MAML tras el paso 1, la política al azar muy por debajo y el oráculo arriba; la diferencia surge en los pasos 2 y 3, donde en el \paper MAML asciende casi hasta el oráculo mientras que en el promedio de \corrida{N2} su curva se aplana y el preentrenado la cruza. En las trayectorias de la semilla 0, la política inicial de MAML forma una nube más estrecha que en el \paper y, tras tres pasos, el agente avanza pero se detiene antes de la estrella; el preentrenado, con una nube inicial abierta, oscila ampliamente alrededor de la meta.
+
+El estancamiento en 500 iteraciones se explica por la evolución de la desviación estándar $\sigma$ de la política bajo TRPO. MAML alcanza su meseta del paso 1 en las primeras 30 a 50 iteraciones; en las 450 restantes el objetivo de un paso no mejora, pero TRPO sigue reduciendo $\sigma$. Por ello, elegir el máximo sobre esa meseta ruidosa selecciona iteraciones tardías con $\sigma = 0.18$--$0.21$ (semillas 0 y 1), frente a $\sigma = 0.48$ en la semilla 2 (iteración 47; su propio último \emph{checkpoint} en la iteración 499 tiene $\sigma = 0.17$ y cae a $-7.74$).
+
+Un $\sigma$ pequeño reduce la exploración y, sobre todo, amplifica el gradiente de REINFORCE de una gaussiana, proporcional a $(a - \mu)/\sigma^2$, lo que lleva al agente a sobrepasar la meta. Para comprobar este mecanismo se redujo el tamaño de paso de prueba de $0.1$/$0.05$ a $0.05$/$0.025$: las semillas estancadas de \corrida{N2-MAML} se recuperaron en el paso 4 de $-11.22$ y $-8.25$ a $-3.20$ y $-3.22$, dejando solo una brecha menor por exploración (73--76\,\% de metas alcanzadas frente a 85\,\% en el paso 3 y 82\,\% en el paso 4 con 100 iteraciones).
+
+Al cortar el entrenamiento en las 100 iteraciones del código oficial sin cambiar los demás parámetros del \paper, $\sigma$ permanece en $[0.41;\, 0.50]$ y las tres semillas reproducen la Tabla~4 del \paper ($-3.16$ en el paso 3; Tabla~\ref{tab:nav-r1}); con todos los valores del código oficial se obtiene un resultado similar ($-3.74$). Ampliando a las mismas diez semillas por versión (Figura~\ref{fig:e6-nav}), con 500 iteraciones ocho de las diez se estancan entre $-7.08$ y $-9.22$ (con una desviación estándar entre semillas $3.5$ veces mayor que el error estándar entre metas de la Figura~4 del \paper) y solo una coincide con la Tabla~4 del \paper; con 100 iteraciones, ocho de las diez incluyen el $-3.23$ en su intervalo de confianza, con media $-3.35$. En siete de las diez semillas, el intervalo incluyó el valor publicado únicamente con 100 iteraciones. Ninguna mostró el patrón inverso.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{03_experimentos/E6/fig_e6_nav2d_std_vs_paso3_pytorch.pdf}
+  \caption{Retorno en el paso 3 en navegación 2D (menos la distancia) para MAML, FOMAML y las variantes de 100 iteraciones en función de la desviación estándar de la política (izquierda) y de la iteración evaluada (derecha). La línea horizontal marca la Tabla~4 del \paper y la franja gris, el intervalo de confianza del 95\,\% de los datos publicados.}
+  \label{fig:e6-nav}
+\end{figure}
+
+El experimento con Adam como meta-optimizador (\corrida{N1-MAML-ADAM}, tamaño de paso $0.001$) confirma que la caída de $\sigma$ es propia de TRPO. Adam empata con TRPO en el paso 1 y lo supera con holgura en los pasos 2 a 4 ($-0.60$ contra $-1.33$ en el paso 3) usando menos de la mitad de tiempo por iteración ($0.188$ contra $0.402$\,s), precisamente porque conserva $\sigma \approx 0.76$ tras 500 iteraciones frente a $0.14$ con TRPO.
+
+Los barridos de hiperparámetros sobre los modelos de 100 iteraciones precisan la configuración de prueba. Al variar las trayectorias $K$ entre 5 y 80, el paso 3 mejora de $-4.29$ ($K = 20$) a $-3.16$ ($K = 40$, con metas alcanzadas subiendo del 75 al 85\,\%) y se satura en $K = 80$ ($-3.04$). En el extremo bajo ($K = 5$), el retorno cae a $-7.08$ por el ruido de REINFORCE y la \emph{baseline} (error estándar Monte Carlo de $0.93$ en el paso 3 frente a una caída de casi 4 puntos), de modo que las 40 trayectorias del \paper coinciden con el codo de saturación.
+
+Respecto del tamaño de paso de prueba, la regla del Apéndice~A.2 del \paper de reducir $\alpha$ a la mitad tras el paso 1 mejora el paso 3 de $-10.58$ (tamaño de paso fijo) a $-3.16$ y vence en las 40 metas, siempre que el tamaño del primer paso sea al menos igual a $\alpha_{\text{train}}$; con tamaños de paso menores frena el avance y con uno diez veces mayor ninguna variante se recupera. Además, al mismo $\alpha = 0.1$ MAML vence al preentrenado en las 40 metas, y comparando el mejor tamaño de paso de cada uno mantiene la ventaja ($-3.16$ contra $-4.92$).
+
+Finalmente, al evaluar 40 metas fuera del cuadrado de entrenamiento (en el anillo entre $[-0.5;\, 0.5]^2$ y $[-1;\, 1]^2$), los modelos logran salir de la región conocida y acercarse a metas inéditas, aunque más despacio. En el modelo de 100 iteraciones, el retorno relativo a quedarse quieto en el paso 3 pasa de $0.078$ dentro del cuadrado a $0.185$ fuera de él (y las metas alcanzadas a menos de $0.01$ bajan del 85 al 31\,\%), manteniendo MAML su ventaja sobre el preentrenado en 40 de 40 metas en el paso 1 y en 36 de 40 en el paso 3, mientras el oráculo apenas varía ($0.077$ a $0.094$). En esa región también pesa la exploración: las semillas de baja $\sigma$ de \corrida{N2-MAML} alcanzan la meta en el 13--16\,\% de los casos en el paso 4 frente al 46--49\,\% de los modelos con $\sigma$ alta.
+
+\FloatBarrier
+\subsection{Locomoción simulada}\label{sec:res-locomocion}
+
+Las 24 corridas de entrenamiento y 8 evaluaciones al azar de las familias \corrida{L1} (especificación del \paper) y \corrida{L2} (especificación del código oficial) se completaron en Google Colab (GPU NVIDIA L4, pico de $1.39$\,GiB de memoria), con cero pasos rechazados por TRPO y cero valores no finitos. La Tabla~\ref{tab:loco-tabla5} contrasta la dirección del guepardo (\corrida{CD}) con la Tabla~5 del \paper (incluyendo el método con vector de contexto) y la Tabla~\ref{tab:loco-r2} resume los cuatro entornos frente a los datos publicados por los autores.
+
+% Fuente de los valores: figures/06_locomocion/tab_l.csv, l_vs_tabla5.csv, l_resumen.json y Finn et al. (2017, Tabla 5).
+\begin{table}[htbp]
+  \centering
+  \caption{Retorno medio ($\pm$ intervalo de confianza del 95\,\% en 40 metas, semilla 0) en la dirección del guepardo (\corrida{CD}), frente a la Tabla~5 del \paper y los datos publicados.}
+  \label{tab:loco-tabla5}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lcccc}
+    \toprule
+    Configuración & Paso 0 & Paso 1 & Paso 2 & Paso 3 \\
+    \midrule
+    \emph{Paper} (Tabla~5, vector de contexto) & $-40.49$ & $-44.08$ & $-38.27$ & $-42.50$ \\
+    \emph{Paper} (Tabla~5, MAML) & $-50.69$ & $293.19$ & $313.48$ & $315.65$ \\
+    Datos publicados (MAML) & $-50.69$ & $293.19$ & $313.48$ & $315.65$ \\
+    \midrule
+    \corrida{L1-CD-MAML} (mejor \emph{checkpoint}, it.\ 326; escala \corrida{L1}) & $5.34 \pm 8.25$ & $241.81 \pm 24.82$ & $275.99 \pm 22.44$ & $299.33 \pm 24.13$ \\
+    \corrida{L1-CD-MAML} (mismas tray., escala \corrida{L2}) & $-42.40 \pm 8.25$ & $191.89 \pm 24.48$ & $225.75 \pm 22.07$ & $248.67 \pm 23.81$ \\
+    \corrida{L2-CD-MAML} (\emph{checkpoint} it.\ 100; escala \corrida{L2}) & $-38.14 \pm 9.02$ & $187.27 \pm 19.07$ & $229.18 \pm 14.54$ & $244.68 \pm 15.41$ \\
+    \corrida{L2-CD-MAML} (mejor \emph{checkpoint}, it.\ 384; escala \corrida{L2}) & $-44.88 \pm 7.75$ & $272.97 \pm 17.25$ & $284.53 \pm 14.59$ & $286.62 \pm 14.56$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+El paso 0 negativo de la Tabla~5 del \paper ($-50.69$) confirma que el \paper publicó la escala con costo de control (\corrida{L2}), que resta entre 40 y 50 puntos respecto de la velocidad pura (\corrida{L1}, $+5.34$). Mientras el método con vector de contexto de la Tabla~5 del \paper no logra adaptarse en este entorno complejo (permanece en torno a $-42.50$), \corrida{L2-CD-MAML} alcanza en su mejor \emph{checkpoint} (iteración 384) entre el 91 y el 93\,\% de la Tabla~5 del \paper ($286.62$ en el paso 3); en el \emph{checkpoint} fijo de la iteración 100 aún se encontraba ascendiendo ($244.68$, entre el 64 y el 78\,\%). Por su parte, los oráculos del guepardo en \corrida{L2} coinciden de cerca con los datos publicados ($-52.01$ contra $-54.47$ en \corrida{CV}; $460.70$ contra $442.69$ en \corrida{CD}), validando la traducción del guepardo en MuJoCo~4.1.0.
+
+% Fuente de los valores: figures/06_locomocion/l_vs_datos_publicados.csv.
+\begin{table}[htbp]
+  \centering
+  \caption{Retorno medio en las 40 metas de prueba (pasos 0 / 1 / 2 / 3, semilla 0) para los cuatro entornos y métodos, comparado con los datos publicados por los autores. Entre paréntesis en la columna \corrida{L1} figura el retorno del paso 3 (o único en el oráculo) recalculado sobre las mismas trayectorias en la escala \corrida{L2}.}
+  \label{tab:loco-r2}
+  \footnotesize
+  \setlength{\tabcolsep}{3.5pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{llccc}
+    \toprule
+    Entorno & Método & Datos publicados (\texttt{.pkl}) & \corrida{L1} (paso 3 en escala \corrida{L2}) & \corrida{L2} \\
+    \midrule
+    \corrida{CV} & MAML & $-129.5$\,/\,$-78.6$\,/\,$-66.6$\,/\,$-60.8$ & $-113.0$\,/\,$-65.2$\,/\,$-55.4$\,/\,$-50.7$ ($-95.3$) & $-147.5$\,/\,$-103.2$\,/\,$-91.7$\,/\,$-87.9$ \\
+     & Preentrenado & $-158.0$\,/\,$-135.4$\,/\,$-128.5$\,/\,$-133.6$ & $-121.4$\,/\,$-114.7$\,/\,$-108.0$\,/\,$-105.2$ ($-153.7$) & $-232.9$\,/\,$-214.7$\,/\,$-213.7$\,/\,$-205.6$ \\
+     & Política al azar & $-254.8$\,/\,$-254.3$\,/\,$-246.8$\,/\,$-230.8$ & $-202.6$\,/\,$-187.8$\,/\,$-178.3$\,/\,$-179.1$ ($-218.3$) & $-242.0$\,/\,$-227.9$\,/\,$-218.7$\,/\,$-219.9$ \\
+     & Oráculo & $-54.5$ & $-34.2$ ($-77.0$) & $-52.0$ \\
+    \midrule
+    \corrida{CD} & MAML & $-50.7$\,/\,$293.2$\,/\,$313.5$\,/\,$315.7$ & $5.3$\,/\,$241.8$\,/\,$276.0$\,/\,$299.3$ ($248.7$) & $-38.1$\,/\,$187.3$\,/\,$229.2$\,/\,$244.7$ \\
+     & Preentrenado & $-43.0$\,/\,$-24.7$\,/\,$-12.8$\,/\,$19.6$ & $-5.8$\,/\,$15.7$\,/\,$29.0$\,/\,$49.8$ ($2.8$) & $-94.3$\,/\,$-69.1$\,/\,$-38.4$\,/\,$-15.2$ \\
+     & Política al azar & $-35.7$\,/\,$21.8$\,/\,$62.3$\,/\,$86.2$ & $-8.2$\,/\,$29.9$\,/\,$59.6$\,/\,$77.0$ ($29.8$) & $-47.4$\,/\,$-13.8$\,/\,$3.4$\,/\,$24.2$ \\
+     & Oráculo & $442.7$ & $611.8$ ($559.5$) & $460.7$ \\
+    \midrule
+    \corrida{AV} & MAML & $30.6$\,/\,$96.7$\,/\,$100.1$\,/\,$101.4$ & $35.5$\,/\,$111.8$\,/\,$120.1$\,/\,$130.1$ ($134.4$) & $40.3$\,/\,$114.4$\,/\,$127.2$\,/\,$133.3$ \\
+     & Preentrenado & $-1.8$\,/\,$6.1$\,/\,$8.5$\,/\,$9.5$ & $18.5$\,/\,$34.1$\,/\,$36.6$\,/\,$34.1$ ($37.0$) & $14.2$\,/\,$8.9$\,/\,$21.4$\,/\,$29.8$ \\
+     & Política al azar & $-78.6$\,/\,$-62.8$\,/\,$-48.5$\,/\,$-35.6$ & $-77.4$\,/\,$-49.4$\,/\,$-43.0$\,/\,$-40.8$ ($-37.4$) & $-72.8$\,/\,$-45.5$\,/\,$-40.6$\,/\,$-23.0$ \\
+     & Oráculo & $107.9$ & $114.3$ ($117.8$) & $87.4$ \\
+    \midrule
+    \corrida{AD} & MAML & $8.7$\,/\,$499.1$\,/\,$500.7$\,/\,$499.1$ & $-3.1$\,/\,$448.5$\,/\,$452.6$\,/\,$443.2$ ($447.0$) & $-7.1$\,/\,$541.9$\,/\,$541.4$\,/\,$546.8$ \\
+     & Preentrenado & $3.2$\,/\,$1.3$\,/\,$6.5$\,/\,$6.9$ & $-2.0$\,/\,$1.2$\,/\,$6.7$\,/\,$6.3$ ($9.3$) & $56.5$\,/\,$46.2$\,/\,$48.6$\,/\,$49.1$ \\
+     & Política al azar & $3.1$\,/\,$9.2$\,/\,$16.0$\,/\,$26.1$ & $-3.7$\,/\,$6.3$\,/\,$10.7$\,/\,$16.1$ ($19.4$) & $0.2$\,/\,$9.6$\,/\,$8.6$\,/\,$9.3$ \\
+     & Oráculo & $524.8$ & $346.8$ ($350.3$) & $295.1$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+En el cuadrúpedo (\corrida{AV} y \corrida{AD}), MAML iguala o supera los datos publicados ($130.1$ y $133.3$ frente a $101.4$ en \corrida{AV}; $546.8$ en \corrida{L2-AD} frente a $499.1$, y $443.2$ en \corrida{L1-AD}). Además supera a los oráculos entrenados en este trabajo ($87.4$ en \corrida{L2-AV} y $295.1$ en \corrida{L2-AD}), cuyas curvas continuaban ascendiendo al cumplirse las 2\,000 iteraciones sobre 126 dimensiones de entrada (las 125 observaciones más la meta), a lo que se suman las diferencias de contactos tridimensionales entre MuJoCo~1.31 y 4.1.0.
+
+En ambas familias se cumplen las cuatro afirmaciones cualitativas de \textcite[Sección~5.3]{finn2017maml}: salto marcado en el paso 1 ($+44$ a $+549$ puntos), mejora adicional en \corrida{CV}, \corrida{CD} y \corrida{AV} (con meseta alta en \corrida{AD}), márgenes de 50 a 537 puntos sobre el preentrenado y la política al azar, y rendimiento del preentrenado por debajo de la política al azar en dirección (\corrida{L1-CD}, \corrida{L1-AD} y \corrida{L2-CD}). A su vez, las cotas del epígrafe de la Figura~5 del \paper para la política al azar en velocidad se verifican en los cuatro pasos en \corrida{CV} ($<-200$) solo en escala \corrida{L2} ($-242.0$ a $-219.9$), y en \corrida{AV} ($<-25$) en todo \corrida{L1} y en los pasos 0 a 2 de \corrida{L2} ($-23.0$ en el paso 3).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{06_locomocion/fig_l1_retorno_pasos_pytorch.pdf}
+  \caption{Diseño de la Figura~5 del \paper para la familia \corrida{L1} (especificación del \paper, semilla 0): retorno medio en 40 metas (banda de \emph{bootstrap} del 68\,\%) con recompensa pura de velocidad, preentrenado sobre todas las tareas y mejor \emph{checkpoint}.}
+  \label{fig:loco-l1}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{06_locomocion/fig_l2_retorno_pasos_pytorch.pdf}
+  \caption{Diseño de la Figura~5 del \paper para la familia \corrida{L2} (especificación del código oficial, semilla 0): recompensa con costos de control y contacto, preentrenado con metas fijas (1 en el guepardo, 8 en el cuadrúpedo) y \emph{checkpoints} elegidos por los autores.}
+  \label{fig:loco-l2}
+\end{figure}
+
+Las Figuras~\ref{fig:loco-l1} y \ref{fig:loco-l2} reproducen la Figura~5 del \paper para \corrida{L1} y \corrida{L2}. La forma de las curvas de MAML coincide en los cuatro paneles; las principales diferencias visuales son la escala más alta del guepardo en \corrida{L1}, el cruce de MAML por encima del oráculo en el cuadrúpedo y el desplazamiento del preentrenado en \corrida{L2} (hacia abajo en el guepardo y por encima de la política al azar en \corrida{AD}).
+
+El contraste entre \corrida{L1} y \corrida{L2} aporta cuatro constataciones adicionales sobre el comportamiento de MAML en locomoción:
+
+Primero, a diferencia de lo sucedido en navegación 2D, no se produjo el colapso de exploración: los ocho modelos de MAML finalizaron el entrenamiento con $\sigma \in [0.58;\, 0.86]$ ($[0.70;\, 0.86]$ en \corrida{L1} y $[0.58;\, 0.84]$ en \corrida{L2}).
+
+Segundo, se confirmó de forma directa el sesgo inducido por entrenar el preentrenado de \corrida{L2} sobre metas fijas: \corrida{L2-CD-PRE} rinde $+437.5$ hacia adelante frente a $-529.5$ hacia atrás, y \corrida{L2-AD-PRE} rinde $+217.5$ hacia atrás frente a $-211.9$ hacia adelante (asimetría compatible con los datos publicados por los autores). Sin embargo, al corregir ese defecto en \corrida{L1}, el preentrenado continúa rindiendo menos que la política al azar en los pasos 1 a 3 ($49.8$ contra $77.0$ en \corrida{CD}; $6.3$ contra $16.1$ en \corrida{AD}), lo que demuestra que el preentrenamiento negativo es un fenómeno genuino.
+
+Tercero, los protocolos cruzados explican el cambio no documentado del tamaño de paso de prueba en \corrida{AD}: al aislar ese factor sobre \corrida{L2-AD-MAML}, aplicar el $0.5\,\alpha_1$ del Apéndice~A.2 del \paper hace caer el retorno de $541.95$ en el paso 1 a $527.24$ en el paso 3 ($-14.7$ puntos), mientras que el $0.01\,\alpha_1$ del código oficial lo sostiene en $546.78$. A su vez, bajar a 10 trayectorias en \corrida{CV} tuvo un efecto menor ($-54.8$ contra $-50.7$ en escala \corrida{L1}) y en \corrida{CD} evaluar la política al azar con $\alpha = 0.5$ ($32.7$) se acerca más a los datos publicados ($86.2$) que con $\alpha = 1.0$ ($24.2$).
+
+Cuarto, perturbar la altura inicial del torso en $10^{-12}$ modificó el retorno en \corrida{L2} en a lo sumo $1.9 \times 10^{-3}$ (guepardo) y $5.0 \times 10^{-8}$ (cuadrúpedo). Este control descarta el redondeo aritmético como causa de las brechas observadas frente al \paper.
+
+\FloatBarrier
+\subsection{Discusión transversal y aproximación de primer orden}\label{sec:disc-fomaml}
+
+El análisis conjunto de los cuatro dominios pone en evidencia tres mecanismos que trascienden cada experimento particular: el funcionamiento real de la aproximación de primer orden, la fragilidad de la adaptación multipaso junto con la variabilidad entre semillas, y las condiciones para generalizar fuera de distribución.
+
+El primer mecanismo corresponde a FOMAML, evaluado en el \paper solo en MiniImagenet y justificado parcialmente con la hipótesis de que las redes ReLU tendrían derivadas segundas casi nulas \parencite[Sección~5.2]{finn2017maml}. La Tabla~\ref{tab:fomaml} sintetiza su desempeño, estabilidad y costo frente a MAML en sinusoides y navegación 2D.
+
+% Fuentes de los valores: figures/01_sinusoides/, figures/02_nav2d/ y figures/03_experimentos/ (E1, E8 y E9).
+\begin{table}[htbp]
+  \centering
+  \caption{Comparación resumida entre FOMAML y MAML en regresión de sinusoides ($K = 5$, protocolo oficial) y navegación 2D (recompensa del código oficial).}
+  \label{tab:fomaml}
+  \footnotesize\linespread{1.05}\selectfont
+  \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{3.3cm}}
+    \toprule
+    Dominio & Desempeño de FOMAML frente a MAML & Estabilidad / rechazos & Costo relativo \\
+    \midrule
+    Sinusoides ($\alpha_{\text{train}} = 0.01$) & $+61$--$80$\,\% error en paso 1 (PyTorch); $+37$--$38$\,\% (TF1); brecha menor en paso 10 ($1.02\times$ TF1; $1.38$--$1.49\times$ PyTorch) & Solo 2 tareas $> 100$ en 6 corridas (0 no finitas) & Tiempo $0.746\times$ ($1.34\times$ más rápido; $0.573\times$ con 5 pasos) \\
+    Sinusoides ($\alpha_{\text{train}} = 0.001$) & Sin divergencias: media $0.858 / 0.427 / 0.383$ (PyTorch) y $0.892 / 0.436 / 0.397$ (TF1); brecha en paso 1 baja a $1.24\times$ & 0 divergencias; menor error inicial ($3.74$--$3.89$ contra $5.52$--$5.78$) & Mismo ahorro por iteración \\
+    Navegación 2D (100 it.) & Iguala a MAML: $-39.87 / -10.94 / -3.91 / -2.95$ & Rechazos TRPO suben de $<2$\,\% a $8$--$11$\,\% & Tiempo $0.790\times$, memoria GPU $0.58\times$ \\
+    Navegación 2D (500 it.) & Supera a MAML en pasos 2 a 4 (conserva mayor $\sigma$) & Rechazos TRPO suben de $<2$\,\% a $13$--$24$\,\% & Tiempo $0.790\times$, memoria GPU $0.58\times$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+En sinusoides con $\alpha_{\text{train}} = 0.01$, FOMAML parte de una inicialización más lejana (error mediano inicial cercano al doble que MAML) y pierde en el 62 al 74\,\% de las tareas en el paso 1, aunque reduce la brecha hacia el paso 10 y prácticamente elimina las divergencias. Al entrenar con $\alpha_{\text{train}} = 0.001$, esa oscilación inicial cae con claridad y la brecha en el paso 1 se acorta a $1.24$ veces, manteniendo un ahorro de tiempo cercano al 25\,\% ($4.52$ contra $6.06$\,ms por iteración, similar a la aceleración del 33\,\% reportada en MiniImagenet).
+
+En navegación 2D el equilibrio cambia: FOMAML iguala a MAML en 100 iteraciones y llega a superarlo en 500 iteraciones porque pierde menos desviación estándar $\sigma$, al tiempo que reduce el tiempo y la memoria de GPU. Sin embargo, omitir las derivadas segundas deteriora la curvatura local del objetivo y multiplica los pasos rechazados por TRPO (Tabla~\ref{tab:fomaml}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{03_experimentos/E1/fig_e1_gradientes_pytorch.pdf}
+  \caption{Comparación directa entre el meta-gradiente de MAML y el de FOMAML sobre los mismos lotes: coseno entre ambos (arriba) y tamaño relativo del término descartado (abajo), en sinusoides (izquierda) y navegación 2D (derecha), para la red inicial y los modelos entrenados.}
+  \label{fig:e1-gradientes}
+\end{figure}
+
+Una red ReLU es lineal por tramos respecto de la entrada para parámetros fijos. Esa propiedad, por sí sola, no implica que la Hessiana de la pérdida respecto de los parámetros sea pequeña. La medición directa de $\|g_{\text{MAML}} - g_{\text{FOMAML}}\| / \|g_{\text{MAML}}\|$ sobre los mismos lotes lo muestra en los dos dominios evaluados (Figura~\ref{fig:e1-gradientes}): ya en la red inicial de sinusoides esa razón vale $0.02$ (por el término de Gauss-Newton de la pérdida cuadrática, que no se anula aunque la red sea localmente lineal), y tras el entrenamiento alcanza valores de $0.80$ a $1.07$ en sinusoides (con coseno medio de $0.40$ a $0.70$) y de $0.60$ a $0.85$ en navegación 2D (con coseno medio de $0.48$ a $0.76$). En los modelos entrenados de ambos dominios, la corrección de segundo orden tuvo una norma comparable a la del meta-gradiente completo. Aun así, el gradiente de FOMAML mantuvo una alineación media positiva con el de MAML, lo que ayuda a explicar su desempeño, en línea con el análisis de \textcite{nichol2018reptile} y con los hallazgos de \textcite{raghu2020anil} sobre reutilización de representaciones en clasificación.
+
+El segundo eje transversal concierne a la adaptación multipaso. En sinusoides, navegación 2D y locomoción (\corrida{AD}), la mejora más allá del primer paso depende de detalles que el \paper no fija por completo: la coherencia entre $\alpha_{\text{train}}$ y $\alpha_{\text{test}}$, el corte de iteraciones para preservar $\sigma$ y el factor de reducción del tamaño de paso de prueba. \textcite{antoniou2019maml} documentaron una sensibilidad análoga durante el entrenamiento y propusieron tamaños de paso aprendibles por paso interno, aunque sin cubrir la extrapolación a más pasos en prueba.
+
+A esta sensibilidad se suma el peso de la dispersión entre entrenamientos. Tanto en sinusoides como en navegación 2D se comprobó que la variación entre semillas puede igualar o superar las diferencias entre implementaciones y el error estándar entre metas. Por ello, evaluar una única corrida resulta insuficiente para juzgar con rigor diferencias cuantitativas pequeñas en Omniglot o locomoción, en concordancia con lo señalado por \textcite{henderson2018matters} para aprendizaje por refuerzo profundo.
+
+El tercer eje es el contraste en generalización fuera de distribución entre sinusoides y navegación 2D. En regresión la periodicidad colapsa fuera de $[-5;\, 5]$ porque las redes ReLU extrapolan de forma lineal. En navegación 2D, en cambio, el oráculo extrapola sin adaptarse hacia metas externas (su política óptima es lineal hasta el recorte de velocidad), mientras que MAML logra acercarse a esas metas gracias a las trayectorias nuevas con recompensas informativas de cada paso, aunque la proporción de éxitos al tercer paso desciende del 85 al 31\,\%. La capacidad de operar fuera de distribución no depende solo de la meta-inicialización, sino de su interacción con la arquitectura y el flujo de datos del dominio.
+
+\FloatBarrier
+\subsection{Limitaciones}\label{sec:disc-limitaciones}
+
+Cuatro limitaciones acotan el alcance de los resultados de este trabajo:
+\begin{enumerate}
+  \item \emph{Ejecución del código oficial y simulador físico.} El código oficial solo se ejecutó en sinusoides; en Omniglot, navegación 2D y locomoción la paridad se contrastó contra las cifras del \paper (y los datos publicados en aprendizaje por refuerzo), pero no corrida contra corrida. En aprendizaje por refuerzo los entornos se reescribieron en Gymnasium y en locomoción se utilizó MuJoCo~4.1.0 en lugar de 1.31, lo que introduce diferencias en contactos tridimensionales del cuadrúpedo difíciles de aislar por completo.
+  \item \emph{Hiperparámetros no especificados.} Varios hiperparámetros omitidos en el \paper y en el código oficial (como el tamaño de paso de prueba de MAML en sinusoides, el criterio de mejor \emph{checkpoint} en aprendizaje por refuerzo o la asignación exacta de caracteres en Omniglot) se completaron mediante criterios deducidos; aunque se probaron alternativas en los casos sensibles, el valor exacto utilizado por los autores permanece sin confirmar.
+  \item \emph{Cantidad de semillas y dominio omitido.} Por costo computacional, Omniglot y locomoción se entrenaron con una sola semilla por configuración, y MiniImagenet no se replicó por no estar publicadas sus imágenes originales. Las conclusiones sobre dispersión entre corridas y sobre FOMAML provienen, por lo tanto, de regresión y navegación 2D.
+  \item \emph{Costo muestral \emph{on-policy}.} La necesidad de recolectar trayectorias nuevas en cada paso de adaptación pesa tanto en la prueba (barrido de trayectorias en navegación 2D) como en el entrenamiento (más de 21 horas en GPU NVIDIA L4 para una semilla de locomoción). Métodos posteriores como PEARL (\emph{Probabilistic Embeddings for Actor-Critic Reinforcement Learning}) \parencite{rakelly2019pearl} reemplazan la adaptación \emph{on-policy} para reutilizar experiencia previa y constituyen una línea posterior para aliviar esta restricción.
+\end{enumerate}

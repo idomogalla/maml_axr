@@ -1,0 +1,56 @@
+[project]
+name = "maml-monografia"
+version = "0.1.0"
+description = "Replicación de MAML (Finn et al., 2017): sinusoides, Omniglot, navegación 2D y locomoción MuJoCo"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "numpy>=2.1",
+    "matplotlib>=3.9",
+    "gymnasium>=1.0",
+    "pyyaml>=6.0",
+    "scipy>=1.14",
+    "pillow>=11",
+    "mujoco>=4.1.0",
+]
+
+# Elegir UNA: `uv sync --extra cpu` (sin GPU NVIDIA), `uv sync --extra cu130` (GPU NVIDIA, driver >= 580) o `--extra cu126` (Colab, si su driver es < 580).
+# Misma versión de torch en ambas para que los resultados sean comparables.
+# cu130 requiere driver NVIDIA >= 580. Si el driver es más viejo, cambiar a cu128/cu126 y repinear.
+[project.optional-dependencies]
+cpu = ["torch==2.14.1"]
+cu130 = ["torch==2.14.1"]
+# Colab: su driver puede ser anterior a 580 (cu130). cu126 corre con drivers >= 525 (compatibilidad 12.x).
+cu126 = ["torch==2.14.1"]
+
+[tool.uv]
+conflicts = [[{ extra = "cpu" }, { extra = "cu130" }, { extra = "cu126" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", extra = "cpu" },
+    { index = "pytorch-cu130", extra = "cu130" },
+    { index = "pytorch-cu126", extra = "cu126" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[build-system]
+requires = ["uv_build>=0.9,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "maml"

@@ -1,0 +1,15 @@
+$ scripts/eval_omniglot.py
+# 2026-12-04T22:16:06.753180+00:00
+Omniglot contra la Tabla 1 (precisión media en las 600 tareas de test, IC 95% = 1.96*desvío/raíz(600)):
+  5 clases, 1 ej.              paso 3: nuestro 99.03 ± 0.36% | paper 98.7 ± 0.4% | diferencia +0.33 | paper dentro de nuestro IC: sí | 35.2 ms/it, 1 sesión(es)
+      por paso 0-10: [20.53, 99.03, 99.03, 99.03, 99.03, 99.03, 99.03, 99.03, 99.03, 99.03, 99.03]
+  5 clases, 5 ej.              paso 3: nuestro 99.62 ± 0.11% | paper 99.9 ± 0.1% | diferencia -0.28 | paper dentro de nuestro IC: no | 66.1 ms/it, 1 sesión(es)
+      por paso 0-10: [20.27, 99.61, 99.62, 99.62, 99.62, 99.62, 99.62, 99.62, 99.62, 99.62, 99.62]
+  20 clases, 1 ej.             paso 5: nuestro 93.27 ± 0.47% | paper 95.8 ± 0.3% | diferencia -2.53 | paper dentro de nuestro IC: no | 115.0 ms/it, 1 sesión(es)
+      por paso 0-10: [4.99, 63.82, 93.28, 93.25, 93.26, 93.27, 93.28, 93.29, 93.32, 93.33, 93.33]
+  20 clases, 5 ej.             paso 5: nuestro 98.10 ± 0.12% | paper 98.9 ± 0.2% | diferencia -0.80 | paper dentro de nuestro IC: no | 595.3 ms/it, 1 sesión(es)
+      por paso 0-10: [4.69, 82.86, 97.14, 97.98, 98.06, 98.1, 98.1, 98.09, 98.09, 98.09, 98.1]
+  5 clases, 1 ej. (sin conv)   paso 3: nuestro 90.43 ± 1.16% | paper 89.7 ± 1.1% | diferencia +0.73 | paper dentro de nuestro IC: sí | 22.1 ms/it, 1 sesión(es)
+      por paso 0-10: [19.7, 90.17, 90.37, 90.43, 90.43, 90.43, 90.43, 90.47, 90.47, 90.47, 90.5]
+  5 clases, 5 ej. (sin conv)   paso 3: nuestro 96.22 ± 0.62% | paper 97.5 ± 0.6% | diferencia -1.28 | paper dentro de nuestro IC: no | 22.7 ms/it, 1 sesión(es)
+      por paso 0-10: [20.95, 97.45, 96.75, 96.22, 96.25, 96.29, 96.41, 96.43, 96.67, 96.86, 96.9]

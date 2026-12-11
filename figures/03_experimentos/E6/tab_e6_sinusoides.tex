@@ -1,0 +1,150 @@
+\begin{tabular}{lllllllllllll}
+\toprule
+código & protocolo & método & K & paso & n corridas & media & $\sigma$ entre corridas & rango & SE tareas & IC95 tareas & $\sigma$/SE & $\sigma$/IC95 \\
+\midrule
+PyTorch & oficial & S1-MAML & 5 & 0 & 10 & 2.886 & 0.012 & 2.866 -- 2.902 & 0.132 & 0.259 & 0.09 & 0.05 \\
+PyTorch & oficial & S1-MAML & 5 & 1 & 10 & 0.639 & 0.026 & 0.585 -- 0.671 & 0.036 & 0.070 & 0.72 & 0.37 \\
+PyTorch & oficial & S1-MAML & 5 & 5 & 10 & diverge (9/10 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-MAML & 5 & 10 & 10 & diverge (9/10 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-MAML & 10 & 0 & 10 & 3.089 & 0.008 & 3.074 -- 3.102 & 0.126 & 0.248 & 0.06 & 0.03 \\
+PyTorch & oficial & S1-MAML & 10 & 1 & 10 & 0.371 & 0.015 & 0.341 -- 0.389 & 0.018 & 0.034 & 0.85 & 0.44 \\
+PyTorch & oficial & S1-MAML & 10 & 5 & 10 & 0.179 & 0.061 & 0.132 -- 0.297 & 0.019 & 0.038 & 3.17 & 1.62 \\
+PyTorch & oficial & S1-MAML & 10 & 10 & 10 & 0.128 & 0.023 & 0.111 -- 0.178 & 0.012 & 0.023 & 1.96 & 1.00 \\
+PyTorch & oficial & S1-MAML & 20 & 0 & 10 & 3.143 & 0.013 & 3.128 -- 3.170 & 0.125 & 0.246 & 0.10 & 0.05 \\
+PyTorch & oficial & S1-MAML & 20 & 1 & 10 & 0.237 & 0.010 & 0.223 -- 0.252 & 0.010 & 0.020 & 1.02 & 0.52 \\
+PyTorch & oficial & S1-MAML & 20 & 5 & 10 & 0.115 & 0.110 & 0.058 -- 0.378 & 0.029 & 0.058 & 3.72 & 1.90 \\
+PyTorch & oficial & S1-MAML & 20 & 10 & 10 & diverge (2/10 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-FOMAML & 5 & 0 & 3 & 5.776 & 1.215 & 4.686 -- 7.085 & 0.262 & 0.513 & 4.64 & 2.37 \\
+PyTorch & oficial & S1-FOMAML & 5 & 1 & 3 & 1.047 & 0.124 & 0.968 -- 1.189 & 0.055 & 0.107 & 2.27 & 1.16 \\
+PyTorch & oficial & S1-FOMAML & 5 & 5 & 3 & diverge (1/3 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-FOMAML & 5 & 10 & 3 & diverge (1/3 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-FOMAML & 10 & 0 & 3 & 5.980 & 1.421 & 4.768 -- 7.544 & 0.252 & 0.494 & 5.64 & 2.88 \\
+PyTorch & oficial & S1-FOMAML & 10 & 1 & 3 & 0.638 & 0.061 & 0.600 -- 0.708 & 0.031 & 0.061 & 1.94 & 0.99 \\
+PyTorch & oficial & S1-FOMAML & 10 & 5 & 3 & 0.209 & 0.017 & 0.194 -- 0.228 & 0.014 & 0.027 & 1.26 & 0.64 \\
+PyTorch & oficial & S1-FOMAML & 10 & 10 & 3 & 0.170 & 0.017 & 0.160 -- 0.189 & 0.011 & 0.022 & 1.47 & 0.75 \\
+PyTorch & oficial & S1-FOMAML & 20 & 0 & 3 & 6.098 & 1.073 & 5.080 -- 7.218 & 0.247 & 0.485 & 4.34 & 2.21 \\
+PyTorch & oficial & S1-FOMAML & 20 & 1 & 3 & 0.413 & 0.031 & 0.393 -- 0.449 & 0.019 & 0.037 & 1.64 & 0.83 \\
+PyTorch & oficial & S1-FOMAML & 20 & 5 & 3 & 0.091 & 0.009 & 0.083 -- 0.101 & 0.007 & 0.013 & 1.40 & 0.71 \\
+PyTorch & oficial & S1-FOMAML & 20 & 10 & 3 & 0.061 & 0.003 & 0.059 -- 0.065 & 0.003 & 0.006 & 1.01 & 0.51 \\
+PyTorch & oficial & S1-PRE & 5 & 0 & 3 & 2.876 & 0.005 & 2.870 -- 2.880 & 0.132 & 0.259 & 0.04 & 0.02 \\
+PyTorch & oficial & S1-PRE & 5 & 1 & 3 & 2.419 & 0.106 & 2.355 -- 2.542 & 0.109 & 0.214 & 0.98 & 0.50 \\
+PyTorch & oficial & S1-PRE & 5 & 5 & 3 & 2.241 & 0.164 & 2.131 -- 2.429 & 0.112 & 0.219 & 1.47 & 0.75 \\
+PyTorch & oficial & S1-PRE & 5 & 10 & 3 & 2.201 & 0.169 & 2.088 -- 2.396 & 0.117 & 0.229 & 1.45 & 0.74 \\
+PyTorch & oficial & S1-PRE & 10 & 0 & 3 & 3.083 & 0.013 & 3.075 -- 3.099 & 0.126 & 0.247 & 0.10 & 0.05 \\
+PyTorch & oficial & S1-PRE & 10 & 1 & 3 & 2.387 & 0.100 & 2.317 -- 2.501 & 0.102 & 0.200 & 0.98 & 0.50 \\
+PyTorch & oficial & S1-PRE & 10 & 5 & 3 & 1.914 & 0.110 & 1.839 -- 2.040 & 0.093 & 0.182 & 1.18 & 0.60 \\
+PyTorch & oficial & S1-PRE & 10 & 10 & 3 & 1.709 & 0.103 & 1.634 -- 1.827 & 0.088 & 0.173 & 1.17 & 0.60 \\
+PyTorch & oficial & S1-PRE & 20 & 0 & 3 & 3.136 & 0.004 & 3.134 -- 3.140 & 0.125 & 0.245 & 0.03 & 0.01 \\
+PyTorch & oficial & S1-PRE & 20 & 1 & 3 & 2.295 & 0.097 & 2.230 -- 2.407 & 0.099 & 0.194 & 0.98 & 0.50 \\
+PyTorch & oficial & S1-PRE & 20 & 5 & 3 & 1.644 & 0.083 & 1.587 -- 1.738 & 0.082 & 0.160 & 1.01 & 0.52 \\
+PyTorch & oficial & S1-PRE & 20 & 10 & 3 & 1.355 & 0.071 & 1.311 -- 1.437 & 0.071 & 0.139 & 0.99 & 0.51 \\
+PyTorch & oficial & S1-ORACLE & 5 & 0 & 3 & 0.003 & 0.000 & 0.002 -- 0.003 & 0.000 & 0.000 & 4.26 & 2.18 \\
+PyTorch & oficial & S1-ORACLE & 5 & 1 & 3 & 0.617 & 0.328 & 0.324 -- 0.972 & 0.089 & 0.174 & 3.70 & 1.89 \\
+PyTorch & oficial & S1-ORACLE & 5 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-ORACLE & 5 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-ORACLE & 10 & 0 & 3 & 0.003 & 0.000 & 0.002 -- 0.003 & 0.000 & 0.000 & 5.88 & 3.00 \\
+PyTorch & oficial & S1-ORACLE & 10 & 1 & 3 & 0.325 & 0.167 & 0.175 -- 0.505 & 0.034 & 0.066 & 4.95 & 2.53 \\
+PyTorch & oficial & S1-ORACLE & 10 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-ORACLE & 10 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-ORACLE & 20 & 0 & 3 & 0.003 & 0.000 & 0.002 -- 0.003 & 0.000 & 0.000 & 6.59 & 3.36 \\
+PyTorch & oficial & S1-ORACLE & 20 & 1 & 3 & 0.252 & 0.113 & 0.150 -- 0.373 & 0.026 & 0.052 & 4.27 & 2.18 \\
+PyTorch & oficial & S1-ORACLE & 20 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & oficial & S1-ORACLE & 20 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-MAML & 5 & 0 & 10 & 2.950 & 0.008 & 2.938 -- 2.968 & 0.091 & 0.178 & 0.09 & 0.05 \\
+PyTorch & grilla & S1-MAML & 5 & 1 & 10 & 0.616 & 0.022 & 0.578 -- 0.643 & 0.021 & 0.042 & 1.05 & 0.53 \\
+PyTorch & grilla & S1-MAML & 5 & 5 & 10 & diverge (3/10 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-MAML & 5 & 10 & 10 & diverge (4/10 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-MAML & 10 & 0 & 10 & 2.950 & 0.008 & 2.938 -- 2.968 & 0.091 & 0.178 & 0.09 & 0.05 \\
+PyTorch & grilla & S1-MAML & 10 & 1 & 10 & 0.349 & 0.013 & 0.326 -- 0.363 & 0.013 & 0.025 & 1.00 & 0.51 \\
+PyTorch & grilla & S1-MAML & 10 & 5 & 10 & diverge (1/10 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-MAML & 10 & 10 & 10 & diverge (1/10 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-MAML & 20 & 0 & 10 & 2.950 & 0.008 & 2.938 -- 2.968 & 0.091 & 0.178 & 0.09 & 0.05 \\
+PyTorch & grilla & S1-MAML & 20 & 1 & 10 & 0.226 & 0.007 & 0.214 -- 0.239 & 0.008 & 0.015 & 0.97 & 0.49 \\
+PyTorch & grilla & S1-MAML & 20 & 5 & 10 & 0.089 & 0.048 & 0.058 -- 0.185 & 0.008 & 0.015 & 6.16 & 3.14 \\
+PyTorch & grilla & S1-MAML & 20 & 10 & 10 & 0.052 & 0.014 & 0.044 -- 0.089 & 0.003 & 0.006 & 4.67 & 2.38 \\
+PyTorch & grilla & S1-FOMAML & 5 & 0 & 3 & 5.892 & 1.439 & 4.664 -- 7.476 & 0.183 & 0.358 & 7.88 & 4.02 \\
+PyTorch & grilla & S1-FOMAML & 5 & 1 & 3 & 1.036 & 0.036 & 1.015 -- 1.077 & 0.038 & 0.074 & 0.95 & 0.49 \\
+PyTorch & grilla & S1-FOMAML & 5 & 5 & 3 & 0.554 & 0.015 & 0.543 -- 0.572 & 0.027 & 0.053 & 0.57 & 0.29 \\
+PyTorch & grilla & S1-FOMAML & 5 & 10 & 3 & 0.508 & 0.009 & 0.498 -- 0.516 & 0.025 & 0.049 & 0.37 & 0.19 \\
+PyTorch & grilla & S1-FOMAML & 10 & 0 & 3 & 5.892 & 1.439 & 4.664 -- 7.476 & 0.183 & 0.358 & 7.88 & 4.02 \\
+PyTorch & grilla & S1-FOMAML & 10 & 1 & 3 & 0.612 & 0.040 & 0.588 -- 0.658 & 0.023 & 0.045 & 1.72 & 0.88 \\
+PyTorch & grilla & S1-FOMAML & 10 & 5 & 3 & 0.210 & 0.018 & 0.191 -- 0.228 & 0.011 & 0.022 & 1.66 & 0.85 \\
+PyTorch & grilla & S1-FOMAML & 10 & 10 & 3 & 0.169 & 0.011 & 0.156 -- 0.176 & 0.008 & 0.016 & 1.36 & 0.70 \\
+PyTorch & grilla & S1-FOMAML & 20 & 0 & 3 & 5.892 & 1.439 & 4.664 -- 7.476 & 0.183 & 0.358 & 7.88 & 4.02 \\
+PyTorch & grilla & S1-FOMAML & 20 & 1 & 3 & 0.400 & 0.030 & 0.379 -- 0.435 & 0.015 & 0.029 & 2.09 & 1.07 \\
+PyTorch & grilla & S1-FOMAML & 20 & 5 & 3 & 0.096 & 0.016 & 0.084 -- 0.114 & 0.006 & 0.011 & 2.79 & 1.42 \\
+PyTorch & grilla & S1-FOMAML & 20 & 10 & 3 & 0.064 & 0.004 & 0.060 -- 0.067 & 0.003 & 0.005 & 1.39 & 0.71 \\
+PyTorch & grilla & S1-PRE & 5 & 0 & 3 & 2.941 & 0.011 & 2.935 -- 2.954 & 0.091 & 0.178 & 0.12 & 0.06 \\
+PyTorch & grilla & S1-PRE & 5 & 1 & 3 & 2.436 & 0.088 & 2.380 -- 2.538 & 0.076 & 0.149 & 1.16 & 0.59 \\
+PyTorch & grilla & S1-PRE & 5 & 5 & 3 & 2.216 & 0.123 & 2.142 -- 2.358 & 0.072 & 0.142 & 1.70 & 0.87 \\
+PyTorch & grilla & S1-PRE & 5 & 10 & 3 & 2.171 & 0.134 & 2.093 -- 2.326 & 0.073 & 0.144 & 1.82 & 0.93 \\
+PyTorch & grilla & S1-PRE & 10 & 0 & 3 & 2.941 & 0.011 & 2.935 -- 2.954 & 0.091 & 0.178 & 0.12 & 0.06 \\
+PyTorch & grilla & S1-PRE & 10 & 1 & 3 & 2.317 & 0.103 & 2.240 -- 2.434 & 0.077 & 0.151 & 1.35 & 0.69 \\
+PyTorch & grilla & S1-PRE & 10 & 5 & 3 & 1.865 & 0.094 & 1.795 -- 1.972 & 0.068 & 0.134 & 1.37 & 0.70 \\
+PyTorch & grilla & S1-PRE & 10 & 10 & 3 & 1.669 & 0.100 & 1.590 -- 1.782 & 0.065 & 0.127 & 1.55 & 0.79 \\
+PyTorch & grilla & S1-PRE & 20 & 0 & 3 & 2.941 & 0.011 & 2.935 -- 2.954 & 0.091 & 0.178 & 0.12 & 0.06 \\
+PyTorch & grilla & S1-PRE & 20 & 1 & 3 & 2.123 & 0.091 & 2.058 -- 2.227 & 0.070 & 0.137 & 1.30 & 0.66 \\
+PyTorch & grilla & S1-PRE & 20 & 5 & 3 & 1.541 & 0.064 & 1.503 -- 1.615 & 0.057 & 0.112 & 1.12 & 0.57 \\
+PyTorch & grilla & S1-PRE & 20 & 10 & 3 & 1.308 & 0.056 & 1.256 -- 1.367 & 0.053 & 0.103 & 1.06 & 0.54 \\
+PyTorch & grilla & S1-ORACLE & 5 & 0 & 3 & 0.003 & 0.001 & 0.002 -- 0.003 & 0.000 & 0.000 & 12.76 & 6.50 \\
+PyTorch & grilla & S1-ORACLE & 5 & 1 & 3 & 0.497 & 0.335 & 0.293 -- 0.884 & 0.039 & 0.076 & 8.61 & 4.39 \\
+PyTorch & grilla & S1-ORACLE & 5 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-ORACLE & 5 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-ORACLE & 10 & 0 & 3 & 0.003 & 0.001 & 0.002 -- 0.003 & 0.000 & 0.000 & 12.76 & 6.50 \\
+PyTorch & grilla & S1-ORACLE & 10 & 1 & 3 & 0.330 & 0.181 & 0.203 -- 0.536 & 0.027 & 0.053 & 6.68 & 3.40 \\
+PyTorch & grilla & S1-ORACLE & 10 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-ORACLE & 10 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-ORACLE & 20 & 0 & 3 & 0.003 & 0.001 & 0.002 -- 0.003 & 0.000 & 0.000 & 12.76 & 6.50 \\
+PyTorch & grilla & S1-ORACLE & 20 & 1 & 3 & 0.237 & 0.113 & 0.148 -- 0.364 & 0.020 & 0.038 & 5.78 & 2.94 \\
+PyTorch & grilla & S1-ORACLE & 20 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+PyTorch & grilla & S1-ORACLE & 20 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-MAML & 5 & 0 & 3 & 2.881 & 0.014 & 2.868 -- 2.897 & 0.132 & 0.258 & 0.11 & 0.06 \\
+código de los autores (TF1) & oficial & S1-MAML & 5 & 1 & 3 & 0.694 & 0.065 & 0.651 -- 0.769 & 0.039 & 0.076 & 1.66 & 0.85 \\
+código de los autores (TF1) & oficial & S1-MAML & 5 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-MAML & 5 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-MAML & 10 & 0 & 3 & 3.082 & 0.003 & 3.080 -- 3.086 & 0.126 & 0.246 & 0.03 & 0.01 \\
+código de los autores (TF1) & oficial & S1-MAML & 10 & 1 & 3 & 0.395 & 0.033 & 0.370 -- 0.433 & 0.018 & 0.036 & 1.81 & 0.92 \\
+código de los autores (TF1) & oficial & S1-MAML & 10 & 5 & 3 & diverge (1/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-MAML & 10 & 10 & 3 & diverge (1/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-MAML & 20 & 0 & 3 & 3.151 & 0.024 & 3.134 -- 3.178 & 0.125 & 0.245 & 0.19 & 0.10 \\
+código de los autores (TF1) & oficial & S1-MAML & 20 & 1 & 3 & 0.258 & 0.035 & 0.237 -- 0.299 & 0.011 & 0.022 & 3.20 & 1.63 \\
+código de los autores (TF1) & oficial & S1-MAML & 20 & 5 & 3 & 0.171 & 0.122 & 0.065 -- 0.304 & 0.027 & 0.053 & 4.53 & 2.31 \\
+código de los autores (TF1) & oficial & S1-MAML & 20 & 10 & 3 & 0.080 & 0.045 & 0.046 -- 0.131 & 0.010 & 0.019 & 4.64 & 2.37 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 5 & 0 & 3 & 5.524 & 1.133 & 4.229 -- 6.332 & 0.254 & 0.498 & 4.46 & 2.28 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 5 & 1 & 3 & 0.938 & 0.110 & 0.824 -- 1.043 & 0.053 & 0.104 & 2.07 & 1.06 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 5 & 5 & 3 & 0.574 & 0.042 & 0.544 -- 0.622 & 0.076 & 0.149 & 0.56 & 0.28 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 5 & 10 & 3 & 0.493 & 0.017 & 0.477 -- 0.511 & 0.053 & 0.105 & 0.32 & 0.16 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 10 & 0 & 3 & 5.605 & 1.085 & 4.366 -- 6.385 & 0.232 & 0.455 & 4.67 & 2.38 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 10 & 1 & 3 & 0.575 & 0.079 & 0.487 -- 0.639 & 0.030 & 0.058 & 2.68 & 1.36 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 10 & 5 & 3 & 0.189 & 0.017 & 0.170 -- 0.202 & 0.013 & 0.026 & 1.27 & 0.65 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 10 & 10 & 3 & 0.150 & 0.016 & 0.131 -- 0.160 & 0.010 & 0.020 & 1.57 & 0.80 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 20 & 0 & 3 & 5.968 & 1.150 & 4.654 -- 6.789 & 0.232 & 0.454 & 4.96 & 2.53 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 20 & 1 & 3 & 0.386 & 0.055 & 0.323 -- 0.425 & 0.018 & 0.035 & 3.05 & 1.56 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 20 & 5 & 3 & 0.080 & 0.015 & 0.069 -- 0.097 & 0.004 & 0.009 & 3.49 & 1.78 \\
+código de los autores (TF1) & oficial & S1-FOMAML & 20 & 10 & 3 & 0.054 & 0.010 & 0.047 -- 0.065 & 0.003 & 0.005 & 3.42 & 1.75 \\
+código de los autores (TF1) & oficial & S1-PRE & 5 & 0 & 3 & 2.876 & 0.016 & 2.864 -- 2.893 & 0.132 & 0.259 & 0.12 & 0.06 \\
+código de los autores (TF1) & oficial & S1-PRE & 5 & 1 & 3 & 2.416 & 0.025 & 2.399 -- 2.445 & 0.111 & 0.217 & 0.23 & 0.12 \\
+código de los autores (TF1) & oficial & S1-PRE & 5 & 5 & 3 & 2.274 & 0.029 & 2.253 -- 2.306 & 0.117 & 0.230 & 0.24 & 0.12 \\
+código de los autores (TF1) & oficial & S1-PRE & 5 & 10 & 3 & 2.243 & 0.013 & 2.233 -- 2.258 & 0.121 & 0.238 & 0.11 & 0.06 \\
+código de los autores (TF1) & oficial & S1-PRE & 10 & 0 & 3 & 3.075 & 0.005 & 3.072 -- 3.081 & 0.125 & 0.245 & 0.04 & 0.02 \\
+código de los autores (TF1) & oficial & S1-PRE & 10 & 1 & 3 & 2.395 & 0.023 & 2.370 -- 2.414 & 0.103 & 0.201 & 0.22 & 0.11 \\
+código de los autores (TF1) & oficial & S1-PRE & 10 & 5 & 3 & 1.922 & 0.012 & 1.910 -- 1.933 & 0.094 & 0.184 & 0.12 & 0.06 \\
+código de los autores (TF1) & oficial & S1-PRE & 10 & 10 & 3 & 1.737 & 0.030 & 1.716 -- 1.772 & 0.092 & 0.181 & 0.33 & 0.17 \\
+código de los autores (TF1) & oficial & S1-PRE & 20 & 0 & 3 & 3.137 & 0.004 & 3.132 -- 3.140 & 0.124 & 0.244 & 0.03 & 0.02 \\
+código de los autores (TF1) & oficial & S1-PRE & 20 & 1 & 3 & 2.295 & 0.013 & 2.280 -- 2.305 & 0.100 & 0.196 & 0.13 & 0.07 \\
+código de los autores (TF1) & oficial & S1-PRE & 20 & 5 & 3 & 1.630 & 0.020 & 1.618 -- 1.654 & 0.081 & 0.159 & 0.25 & 0.13 \\
+código de los autores (TF1) & oficial & S1-PRE & 20 & 10 & 3 & 1.377 & 0.043 & 1.352 -- 1.426 & 0.074 & 0.146 & 0.57 & 0.29 \\
+código de los autores (TF1) & oficial & S1-ORACLE & 5 & 0 & 3 & 0.003 & 0.002 & 0.002 -- 0.006 & 0.000 & 0.000 & 14.71 & 7.51 \\
+código de los autores (TF1) & oficial & S1-ORACLE & 5 & 1 & 3 & 0.589 & 0.412 & 0.270 -- 1.053 & 0.075 & 0.147 & 5.49 & 2.80 \\
+código de los autores (TF1) & oficial & S1-ORACLE & 5 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-ORACLE & 5 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-ORACLE & 10 & 0 & 3 & 0.003 & 0.002 & 0.002 -- 0.005 & 0.000 & 0.000 & 19.64 & 10.02 \\
+código de los autores (TF1) & oficial & S1-ORACLE & 10 & 1 & 3 & 0.338 & 0.273 & 0.133 -- 0.647 & 0.034 & 0.067 & 8.00 & 4.08 \\
+código de los autores (TF1) & oficial & S1-ORACLE & 10 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-ORACLE & 10 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-ORACLE & 20 & 0 & 3 & 0.003 & 0.002 & 0.002 -- 0.005 & 0.000 & 0.000 & 24.16 & 12.33 \\
+código de los autores (TF1) & oficial & S1-ORACLE & 20 & 1 & 3 & 0.265 & 0.219 & 0.101 -- 0.514 & 0.027 & 0.052 & 8.25 & 4.21 \\
+código de los autores (TF1) & oficial & S1-ORACLE & 20 & 5 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+código de los autores (TF1) & oficial & S1-ORACLE & 20 & 10 & 3 & diverge (3/3 corridas) &  &  &  &  &  &  \\
+\bottomrule
+\end{tabular}

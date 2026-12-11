@@ -1,0 +1,42 @@
+spec: L1-CD-RANDOM
+family: L1
+task: CD
+method: random
+seeds:
+- 0
+- 1
+- 2
+env:
+  horizon: 200
+  comvel: subtree
+policy:
+  hidden:
+  - 100
+  - 100
+  nonlinearity: relu
+  init_std: 1.0
+algorithm:
+  discount: 0.99
+  gae_lambda: 1.0
+  baseline_reg: 1.0e-05
+  center_advantages: true
+training: null
+evaluation:
+  goals: 40
+  goals_seed: 1
+  steps: 3
+  sampling:
+    mode: exact
+    trajectories: 20
+  alpha_first: 1.0
+  alpha_rest_factor: 0.5
+  sampling_seed: goal
+  alpha_first_variants:
+  - 0.5
+evaluation_other:
+  family_protocol: L2
+  sampling:
+    mode: budget
+    trajectories: 20
+  alpha_rest_factor: 0.5
+published: icml_cheetahdirec_results_random

@@ -1,0 +1,277 @@
+{
+  "spec": "N1-ORACLE",
+  "seed": 2,
+  "modelo_evaluado": "last",
+  "std_politica": [
+    0.40744391083717346,
+    0.42177915573120117
+  ],
+  "recompensa": "dist2",
+  "terminacion": "paper",
+  "alpha_test": [
+    0.0,
+    0.0
+  ],
+  "oraculo": true,
+  "horizonte": 100,
+  "segundos": {
+    "id": 0.09074410001630895,
+    "ood": 0.08667300001252443
+  },
+  "protocolo": {
+    "env": {
+      "reward": "dist2",
+      "termination": "paper",
+      "radius": 0.01,
+      "action_bound": 0.1,
+      "goal_range": 0.5,
+      "horizon": 100
+    },
+    "policy": {
+      "hidden": [
+        100,
+        100
+      ],
+      "nonlinearity": "relu",
+      "init_std": 1.0
+    },
+    "algorithm": {
+      "discount": 0.99,
+      "gae_lambda": 1.0,
+      "baseline_reg": 1e-05,
+      "center_advantages": true
+    },
+    "evaluation": {
+      "goals": 40,
+      "goals_seed": 1,
+      "trajectories": 40,
+      "steps": 0,
+      "alpha_first": 0.0,
+      "alpha_rest": 0.0,
+      "seed": 4,
+      "figure_goal": 6
+    },
+    "evaluated_model": "last",
+    "goals": {
+      "count": 40,
+      "seed": 1,
+      "inner": 0.5,
+      "outer": 1.0
+    },
+    "figure_goal_id": 6,
+    "figure_goal_ood": 0,
+    "smoke": false
+  },
+  "resumen": {
+    "principal": {
+      "id": {
+        "goals": 40,
+        "retorno_media": [
+          -0.32242208844521114
+        ],
+        "retorno_ic95": [
+          0.04395043440019729
+        ],
+        "retorno_mediana": [
+          -0.31276796959463016
+        ],
+        "rel_mediana": [
+          0.01797980379193305
+        ],
+        "rel_p25": [
+          0.014451437075807079
+        ],
+        "rel_p75": [
+          0.023011281067661583
+        ],
+        "rel_agregado": [
+          0.018162050075573973
+        ],
+        "rel_media_aux": [
+          0.026979999215116263
+        ],
+        "rel_ic95_aux": [
+          0.009345107111928961
+        ],
+        "dist_final_mediana": [
+          0.012106865628089391
+        ],
+        "dist_final_p25": [
+          0.009070132168467082
+        ],
+        "dist_final_p75": [
+          0.01795955263604742
+        ],
+        "dist_final_media": [
+          0.013792051579425275
+        ],
+        "dist_final_ic95": [
+          0.0017740789743078472
+        ],
+        "fraccion_termina_env": [
+          0.871875
+        ],
+        "fraccion_llega_001": [
+          0.871875
+        ]
+      },
+      "ood": {
+        "goals": 40,
+        "retorno_media": [
+          -2.932004045802208
+        ],
+        "retorno_ic95": [
+          0.6872252837540921
+        ],
+        "retorno_mediana": [
+          -2.617012930220165
+        ],
+        "rel_mediana": [
+          0.02758273407598988
+        ],
+        "rel_p25": [
+          0.02229128444608494
+        ],
+        "rel_p75": [
+          0.03919948625974178
+        ],
+        "rel_agregado": [
+          0.03480176712814347
+        ],
+        "rel_media_aux": [
+          0.03169175650680326
+        ],
+        "rel_ic95_aux": [
+          0.0043041020352983855
+        ],
+        "dist_final_mediana": [
+          0.03427673608067923
+        ],
+        "dist_final_p25": [
+          0.01363064971134638
+        ],
+        "dist_final_p75": [
+          0.11288630227714586
+        ],
+        "dist_final_media": [
+          0.06856333537137768
+        ],
+        "dist_final_ic95": [
+          0.021822319116651792
+        ],
+        "fraccion_termina_env": [
+          0.5075000000000001
+        ],
+        "fraccion_llega_001": [
+          0.5075000000000001
+        ]
+      },
+      "recompensa": "dist2"
+    },
+    "dist": {
+      "id": {
+        "goals": 40,
+        "retorno_media": [
+          -2.897221477811399
+        ],
+        "retorno_ic95": [
+          0.26206819242807294
+        ],
+        "retorno_mediana": [
+          -2.710993507705139
+        ],
+        "rel_mediana": [
+          0.07320174650250941
+        ],
+        "rel_p25": [
+          0.05296872423574625
+        ],
+        "rel_p75": [
+          0.08941272823400254
+        ],
+        "rel_agregado": [
+          0.07228173066119141
+        ],
+        "rel_media_aux": [
+          0.08161722701227644
+        ],
+        "rel_ic95_aux": [
+          0.012482203147687958
+        ],
+        "dist_final_mediana": [
+          0.012106865628089391
+        ],
+        "dist_final_p25": [
+          0.009070132168467082
+        ],
+        "dist_final_p75": [
+          0.01795955263604742
+        ],
+        "dist_final_media": [
+          0.013792051579425275
+        ],
+        "dist_final_ic95": [
+          0.0017740789743078472
+        ],
+        "fraccion_termina_env": [
+          0.871875
+        ],
+        "fraccion_llega_001": [
+          0.871875
+        ]
+      },
+      "ood": {
+        "goals": 40,
+        "retorno_media": [
+          -10.275242996482408
+        ],
+        "retorno_ic95": [
+          2.080959205923177
+        ],
+        "retorno_mediana": [
+          -7.560682877132498
+        ],
+        "rel_mediana": [
+          0.08640724717483127
+        ],
+        "rel_p25": [
+          0.061564349743424895
+        ],
+        "rel_p75": [
+          0.15215447347259184
+        ],
+        "rel_agregado": [
+          0.1136604072436473
+        ],
+        "rel_media_aux": [
+          0.10807094152223659
+        ],
+        "rel_ic95_aux": [
+          0.017575321484590175
+        ],
+        "dist_final_mediana": [
+          0.03427673608067923
+        ],
+        "dist_final_p25": [
+          0.01363064971134638
+        ],
+        "dist_final_p75": [
+          0.11288630227714586
+        ],
+        "dist_final_media": [
+          0.06856333537137768
+        ],
+        "dist_final_ic95": [
+          0.021822319116651792
+        ],
+        "fraccion_termina_env": [
+          0.5075000000000001
+        ],
+        "fraccion_llega_001": [
+          0.5075000000000001
+        ]
+      },
+      "recompensa": "dist"
+    }
+  }
+}

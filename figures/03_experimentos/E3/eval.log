@@ -1,0 +1,200 @@
+$ scripts/eval_e3_ood_nav2d.py --device cuda
+# 2026-12-05T17:46:24.997666+00:00
+E3-OOD | device cuda | 14 specs x 3 semillas | smoke=False
+N2-MAML             s0 (best  ) | ID  ret -39.95 / -10.86 / -9.20 / -8.61 / -11.22 | rel med 1.005 / 0.231 / 0.245 / 0.235 / 0.264
+                                | OOD ret -90.15 / -52.66 / -29.95 / -23.10 / -27.17 | rel med 0.999 / 0.583 / 0.321 / 0.207 / 0.253 | 1.20 s
+N2-MAML             s1 (best  ) | ID  ret -40.00 / -10.12 / -8.37 / -8.61 / -8.25 | rel med 0.990 / 0.193 / 0.224 / 0.220 / 0.207
+                                | OOD ret -90.28 / -50.97 / -27.99 / -19.30 / -21.07 | rel med 0.996 / 0.562 / 0.308 / 0.202 / 0.218 | 0.91 s
+N2-MAML             s2 (best  ) | ID  ret -40.35 / -12.02 / -4.17 / -3.10 / -3.55 | rel med 1.005 / 0.282 / 0.087 / 0.074 / 0.084
+                                | OOD ret -90.58 / -56.79 / -38.77 / -18.84 / -10.19 | rel med 1.002 / 0.630 / 0.437 / 0.214 / 0.101 | 0.94 s
+N2-PRE              s0 (best  ) | ID  ret -39.95 / -14.49 / -7.32 / -5.26 / -4.89 | rel med 0.999 / 0.368 / 0.169 / 0.128 / 0.120
+                                | OOD ret -90.23 / -60.63 / -44.57 / -25.95 / -11.87 | rel med 0.999 / 0.668 / 0.495 / 0.285 / 0.107 | 0.90 s
+N2-PRE              s1 (best  ) | ID  ret -40.06 / -14.04 / -6.33 / -4.65 / -4.64 | rel med 1.000 / 0.331 / 0.142 / 0.109 / 0.109
+                                | OOD ret -90.34 / -59.84 / -43.30 / -23.63 / -13.69 | rel med 1.000 / 0.656 / 0.464 / 0.221 / 0.121 | 0.87 s
+N2-PRE              s2 (best  ) | ID  ret -40.62 / -13.34 / -5.73 / -4.85 / -4.68 | rel med 1.014 / 0.328 / 0.129 / 0.116 / 0.108
+                                | OOD ret -90.69 / -59.31 / -42.09 / -22.29 / -9.61 | rel med 1.003 / 0.654 / 0.469 / 0.252 / 0.095 | 0.90 s
+N2-RANDOM           s0 (random) | ID  ret -81.78 / -58.35 / -47.26 / -43.22 / -39.47 | rel med 1.853 / 1.401 / 1.115 / 0.983 / 0.904
+                                | OOD ret -115.30 / -75.19 / -62.66 / -58.43 / -53.92 | rel med 1.246 / 0.818 / 0.692 / 0.654 / 0.592 | 0.89 s
+N2-RANDOM           s1 (random) | ID  ret -96.10 / -66.27 / -53.37 / -48.60 / -43.58 | rel med 2.250 / 1.471 / 1.278 / 1.146 / 0.992
+                                | OOD ret -127.33 / -84.35 / -69.80 / -63.94 / -58.48 | rel med 1.363 / 0.948 / 0.731 / 0.677 / 0.640 | 0.92 s
+N2-RANDOM           s2 (random) | ID  ret -82.20 / -60.20 / -47.30 / -43.30 / -39.62 | rel med 1.849 / 1.485 / 1.119 / 1.006 / 0.957
+                                | OOD ret -117.29 / -75.18 / -63.44 / -58.75 / -54.64 | rel med 1.208 / 0.791 / 0.681 / 0.634 / 0.583 | 0.95 s
+N2-ORACLE           s0 (last  ) | ID  ret -1.72 | rel med 0.042
+                                | OOD ret -6.82 | rel med 0.060 | 0.18 s
+N2-ORACLE           s1 (last  ) | ID  ret -3.29 | rel med 0.081
+                                | OOD ret -10.75 | rel med 0.101 | 0.19 s
+N2-ORACLE           s2 (last  ) | ID  ret -4.44 | rel med 0.107
+                                | OOD ret -10.61 | rel med 0.101 | 0.14 s
+E9-N2-100IT         s0 (best  ) | ID  ret -40.01 / -11.37 / -4.03 / -3.22 / -3.65 | rel med 0.993 / 0.273 / 0.090 / 0.078 / 0.085
+                                | OOD ret -90.35 / -55.79 / -37.19 / -17.36 / -9.96 | rel med 1.000 / 0.619 / 0.414 / 0.157 / 0.091 | 0.94 s
+E9-N2-100IT         s1 (best  ) | ID  ret -40.53 / -12.25 / -3.73 / -3.16 / -3.00 | rel med 1.018 / 0.290 / 0.078 / 0.073 / 0.068
+                                | OOD ret -90.68 / -56.13 / -37.62 / -18.11 / -11.70 | rel med 1.007 / 0.622 / 0.420 / 0.189 / 0.106 | 1.02 s
+E9-N2-100IT         s2 (best  ) | ID  ret -40.35 / -12.02 / -4.17 / -3.10 / -3.55 | rel med 1.005 / 0.282 / 0.087 / 0.074 / 0.084
+                                | OOD ret -90.58 / -56.79 / -38.77 / -18.84 / -10.19 | rel med 1.002 / 0.630 / 0.437 / 0.214 / 0.101 | 0.88 s
+E9-N2-COD           s0 (last  ) | ID  ret -40.18 / -9.64 / -3.95 / -4.06 / -4.11 | rel med 1.011 / 0.214 / 0.082 / 0.083 / 0.092
+                                | OOD ret -90.20 / -53.39 / -28.46 / -26.72 / -21.07 | rel med 1.001 / 0.592 / 0.292 / 0.177 / 0.196 | 0.89 s
+E9-N2-COD           s1 (last  ) | ID  ret -40.55 / -9.29 / -3.91 / -3.60 / -3.88 | rel med 1.015 / 0.217 / 0.084 / 0.080 / 0.093
+                                | OOD ret -90.44 / -53.25 / -30.52 / -13.07 / -17.29 | rel med 1.000 / 0.586 / 0.347 / 0.107 / 0.162 | 0.85 s
+E9-N2-COD           s2 (last  ) | ID  ret -40.18 / -10.46 / -3.54 / -3.56 / -3.58 | rel med 1.006 / 0.231 / 0.081 / 0.082 / 0.086
+                                | OOD ret -90.48 / -53.66 / -31.72 / -13.20 / -18.21 | rel med 1.001 / 0.602 / 0.353 / 0.140 / 0.160 | 0.89 s
+E1-N2-FOMAML        s0 (best  ) | ID  ret -39.91 / -12.16 / -4.18 / -3.50 / -3.62 | rel med 0.984 / 0.306 / 0.071 / 0.055 / 0.063
+                                | OOD ret -90.21 / -58.31 / -40.58 / -20.58 / -13.63 | rel med 0.992 / 0.648 / 0.448 / 0.197 / 0.129 | 0.88 s
+E1-N2-FOMAML        s1 (best  ) | ID  ret -40.06 / -12.88 / -4.46 / -5.68 / -6.90 | rel med 1.001 / 0.312 / 0.095 / 0.132 / 0.187
+                                | OOD ret -90.34 / -58.48 / -40.45 / -19.51 / -16.79 | rel med 1.000 / 0.646 / 0.448 / 0.193 / 0.156 | 0.87 s
+E1-N2-FOMAML        s2 (best  ) | ID  ret -39.65 / -11.26 / -3.97 / -3.37 / -3.54 | rel med 0.989 / 0.302 / 0.087 / 0.078 / 0.087
+                                | OOD ret -90.06 / -55.55 / -36.48 / -16.21 / -9.72 | rel med 0.995 / 0.610 / 0.405 / 0.158 / 0.087 | 0.89 s
+E1-N2-FOMAML-100IT  s0 (best  ) | ID  ret -39.90 / -10.66 / -3.78 / -2.80 / -3.13 | rel med 0.979 / 0.266 / 0.086 / 0.058 / 0.064
+                                | OOD ret -90.20 / -55.77 / -36.93 / -17.16 / -11.65 | rel med 0.990 / 0.621 / 0.405 / 0.157 / 0.105 | 0.86 s
+E1-N2-FOMAML-100IT  s1 (best  ) | ID  ret -40.05 / -10.90 / -3.98 / -2.69 / -2.54 | rel med 0.990 / 0.270 / 0.082 / 0.060 / 0.058
+                                | OOD ret -90.31 / -56.26 / -37.48 / -17.11 / -10.28 | rel med 0.995 / 0.624 / 0.410 / 0.161 / 0.094 | 0.88 s
+E1-N2-FOMAML-100IT  s2 (best  ) | ID  ret -39.65 / -11.26 / -3.97 / -3.37 / -3.54 | rel med 0.989 / 0.302 / 0.087 / 0.078 / 0.087
+                                | OOD ret -90.06 / -55.55 / -36.48 / -16.21 / -9.72 | rel med 0.995 / 0.610 / 0.405 / 0.158 / 0.087 | 0.91 s
+N1-MAML             s0 (best  ) | ID  ret -17.89 / -1.85 / -1.33 / -1.22 / -1.39 | rel med 1.007 / 0.059 / 0.070 / 0.064 / 0.082
+                                | OOD ret -84.41 / -30.27 / -12.03 / -4.67 / -9.98 | rel med 1.002 / 0.340 / 0.125 / 0.047 / 0.072 | 0.91 s
+N1-MAML             s1 (best  ) | ID  ret -18.05 / -1.81 / -1.32 / -1.08 / -1.51 | rel med 1.024 / 0.057 / 0.083 / 0.056 / 0.098
+                                | OOD ret -84.81 / -30.72 / -12.26 / -4.67 / -12.68 | rel med 1.006 / 0.341 / 0.121 / 0.041 / 0.062 | 0.90 s
+N1-MAML             s2 (best  ) | ID  ret -17.61 / -1.83 / -1.49 / -1.68 / -1.34 | rel med 0.978 / 0.044 / 0.086 / 0.069 / 0.084
+                                | OOD ret -83.88 / -28.91 / -11.14 / -4.90 / -8.88 | rel med 0.991 / 0.327 / 0.111 / 0.045 / 0.062 | 0.88 s
+N1-FOMAML           s0 (best  ) | ID  ret -17.94 / -2.20 / -0.78 / -1.03 / -0.99 | rel med 1.005 / 0.085 / 0.037 / 0.063 / 0.050
+                                | OOD ret -84.40 / -33.81 / -15.49 / -4.16 / -6.65 | rel med 1.005 / 0.382 / 0.155 / 0.033 / 0.057 | 0.91 s
+N1-FOMAML           s1 (best  ) | ID  ret -17.63 / -2.12 / -0.57 / -0.69 / -0.77 | rel med 0.973 / 0.095 / 0.025 / 0.022 / 0.040
+                                | OOD ret -83.95 / -35.52 / -17.43 / -5.34 / -4.26 | rel med 0.987 / 0.407 / 0.181 / 0.044 / 0.042 | 0.96 s
+N1-FOMAML           s2 (best  ) | ID  ret -17.59 / -2.34 / -0.44 / -0.60 / -0.65 | rel med 0.975 / 0.103 / 0.018 / 0.023 / 0.033
+                                | OOD ret -83.87 / -37.10 / -19.56 / -6.84 / -3.68 | rel med 0.987 / 0.426 / 0.207 / 0.054 / 0.038 | 0.87 s
+N1-PRE              s0 (best  ) | ID  ret -17.95 / -2.34 / -0.65 / -0.51 / -0.51 | rel med 1.004 / 0.121 / 0.032 / 0.028 / 0.027
+                                | OOD ret -83.97 / -35.48 / -18.35 / -6.21 / -3.68 | rel med 0.999 / 0.417 / 0.206 / 0.051 / 0.033 | 0.89 s
+N1-PRE              s1 (best  ) | ID  ret -17.96 / -2.44 / -0.64 / -0.56 / -0.49 | rel med 0.996 / 0.122 / 0.031 / 0.026 / 0.028
+                                | OOD ret -84.12 / -34.91 / -17.13 / -5.40 / -3.81 | rel med 0.995 / 0.396 / 0.169 / 0.034 / 0.033 | 0.92 s
+N1-PRE              s2 (best  ) | ID  ret -18.37 / -2.28 / -0.60 / -0.52 / -0.56 | rel med 1.052 / 0.108 / 0.031 / 0.029 / 0.030
+                                | OOD ret -85.05 / -34.51 / -16.72 / -5.01 / -4.04 | rel med 1.010 / 0.395 / 0.179 / 0.042 / 0.033 | 0.89 s
+N1-MAML-ADAM        s0 (best  ) | ID  ret -18.01 / -1.81 / -0.62 / -0.58 / -0.59 | rel med 1.001 / 0.076 / 0.031 / 0.030 / 0.028
+                                | OOD ret -83.97 / -28.62 / -10.78 / -3.23 / -4.00 | rel med 1.003 / 0.335 / 0.113 / 0.034 / 0.036 | 0.90 s
+N1-MAML-ADAM        s1 (best  ) | ID  ret -18.30 / -1.82 / -0.59 / -0.62 / -0.56 | rel med 1.038 / 0.069 / 0.032 / 0.035 / 0.033
+                                | OOD ret -84.72 / -29.15 / -11.59 / -3.08 / -3.65 | rel med 1.006 / 0.329 / 0.126 / 0.032 / 0.037 | 0.90 s
+N1-MAML-ADAM        s2 (best  ) | ID  ret -18.08 / -1.95 / -0.59 / -0.60 / -0.62 | rel med 1.049 / 0.100 / 0.034 / 0.032 / 0.033
+                                | OOD ret -84.20 / -31.33 / -13.49 / -3.73 / -3.93 | rel med 0.997 / 0.365 / 0.137 / 0.031 / 0.036 | 0.89 s
+N1-RANDOM           s0 (random) | ID  ret -104.64 / -45.88 / -29.44 / -23.90 / -20.17 | rel med 4.747 / 2.265 / 1.605 / 1.207 / 1.050
+                                | OOD ret -171.24 / -70.15 / -49.60 / -42.25 / -36.78 | rel med 1.840 / 0.778 / 0.567 / 0.496 / 0.422 | 0.92 s
+N1-RANDOM           s1 (random) | ID  ret -158.88 / -69.36 / -43.79 / -35.04 / -26.23 | rel med 8.366 / 2.763 / 2.051 / 1.592 / 1.203
+                                | OOD ret -225.52 / -96.70 / -68.25 / -53.68 / -43.67 | rel med 2.358 / 0.976 / 0.640 / 0.538 / 0.486 | 0.87 s
+N1-RANDOM           s2 (random) | ID  ret -120.34 / -53.05 / -31.89 / -25.62 / -21.10 | rel med 4.751 / 2.798 / 1.579 / 1.327 / 1.112
+                                | OOD ret -185.83 / -75.25 / -54.40 / -44.57 / -38.44 | rel med 1.734 / 0.838 / 0.551 / 0.476 / 0.410 | 0.95 s
+N1-ORACLE           s0 (last  ) | ID  ret -0.23 | rel med 0.013
+                                | OOD ret -2.20 | rel med 0.023 | 0.14 s
+N1-ORACLE           s1 (last  ) | ID  ret -0.33 | rel med 0.018
+                                | OOD ret -3.12 | rel med 0.030 | 0.17 s
+N1-ORACLE           s2 (last  ) | ID  ret -0.32 | rel med 0.018
+                                | OOD ret -2.93 | rel med 0.028 | 0.18 s
+Evaluación: 38.3 s
+
+=== E3: mediana del retorno relativo (promedio de semillas por meta), pasos 0..4; menor es mejor ===
+piso optimo ID: -dist 0.0131, -dist^2 0.0072
+piso optimo OOD: -dist 0.0338, -dist^2 0.0209
+N2-MAML [dist]               ID  rel med 0.992 / 0.236 / 0.175 / 0.174 / 0.187 | agr 1.000 / 0.274 / 0.181 / 0.169 / 0.191 | llega<0.01 0.00 / 0.27 / 0.46 / 0.45 / 0.41
+N2-MAML [dist]               OOD rel med 0.996 / 0.587 / 0.359 / 0.202 / 0.216 | agr 0.999 / 0.592 / 0.357 / 0.226 / 0.215 | llega<0.01 0.00 / 0.00 / 0.05 / 0.21 / 0.25
+N2-PRE [dist]                ID  rel med 1.002 / 0.362 / 0.143 / 0.118 / 0.108 | agr 1.003 / 0.348 / 0.161 / 0.123 / 0.118 | llega<0.01 0.02 / 0.24 / 0.59 / 0.67 / 0.69
+N2-PRE [dist]                OOD rel med 1.000 / 0.666 / 0.488 / 0.258 / 0.109 | agr 1.000 / 0.663 / 0.479 / 0.265 / 0.130 | llega<0.01 0.00 / 0.00 / 0.02 / 0.17 / 0.46
+N2-RANDOM [dist]             ID  rel med 2.043 / 1.415 / 1.149 / 1.043 / 0.950 | agr 2.163 / 1.537 / 1.230 / 1.124 / 1.020 | llega<0.01 0.01 / 0.03 / 0.03 / 0.04 / 0.05
+N2-RANDOM [dist]             OOD rel med 1.314 / 0.864 / 0.715 / 0.673 / 0.620 | agr 1.327 / 0.865 / 0.722 / 0.668 / 0.616 | llega<0.01 0.00 / 0.02 / 0.02 / 0.02 / 0.03
+N2-ORACLE [dist]             ID  rel med 0.077 | agr 0.079 | llega<0.01 0.86
+N2-ORACLE [dist]             OOD rel med 0.094 | agr 0.104 | llega<0.01 0.54
+E9-N2-100IT [dist]           ID  rel med 1.003 / 0.271 / 0.085 / 0.078 / 0.086 | agr 1.005 / 0.296 / 0.099 / 0.079 / 0.085 | llega<0.01 0.01 / 0.28 / 0.78 / 0.85 / 0.82
+E9-N2-100IT [dist]           OOD rel med 0.999 / 0.626 / 0.431 / 0.185 / 0.112 | agr 1.001 / 0.622 / 0.419 / 0.200 / 0.117 | llega<0.01 0.00 / 0.00 / 0.03 / 0.31 / 0.47
+E9-N2-COD [dist]             ID  rel med 1.008 / 0.226 / 0.090 / 0.089 / 0.093 | agr 1.006 / 0.244 / 0.095 / 0.093 / 0.096 | llega<0.01 0.01 / 0.33 / 0.65 / 0.65 / 0.64
+E9-N2-COD [dist]             OOD rel med 1.001 / 0.597 / 0.336 / 0.156 / 0.182 | agr 1.000 / 0.591 / 0.334 / 0.195 / 0.209 | llega<0.01 0.00 / 0.00 / 0.07 / 0.29 / 0.21
+E1-N2-FOMAML [dist]          ID  rel med 0.985 / 0.306 / 0.103 / 0.102 / 0.127 | agr 0.995 / 0.302 / 0.105 / 0.104 / 0.117 | llega<0.01 0.01 / 0.24 / 0.64 / 0.66 / 0.60
+E1-N2-FOMAML [dist]          OOD rel med 0.994 / 0.640 / 0.434 / 0.183 / 0.138 | agr 0.998 / 0.635 / 0.433 / 0.208 / 0.148 | llega<0.01 0.00 / 0.00 / 0.03 / 0.25 / 0.32
+E1-N2-FOMAML-100IT [dist]    ID  rel med 0.985 / 0.280 / 0.096 / 0.074 / 0.074 | agr 0.995 / 0.273 / 0.098 / 0.074 / 0.077 | llega<0.01 0.02 / 0.32 / 0.76 / 0.87 / 0.85
+E1-N2-FOMAML-100IT [dist]    OOD rel med 0.994 / 0.626 / 0.408 / 0.166 / 0.097 | agr 0.998 / 0.618 / 0.409 / 0.186 / 0.117 | llega<0.01 0.00 / 0.00 / 0.04 / 0.31 / 0.49
+N1-MAML [dist2]              ID  rel med 1.007 / 0.051 / 0.085 / 0.057 / 0.090 | agr 1.005 / 0.103 / 0.078 / 0.075 / 0.080 | llega<0.01 0.00 / 0.18 / 0.16 / 0.10 / 0.05
+N1-MAML [dist2]              OOD rel med 1.001 / 0.329 / 0.122 / 0.046 / 0.062 | agr 1.001 / 0.356 / 0.140 / 0.056 / 0.125 | llega<0.01 0.00 / 0.00 / 0.04 / 0.14 / 0.05
+N1-MAML [dist]               ID  rel med 1.001 / 0.211 / 0.271 / 0.221 / 0.287 | agr 1.002 / 0.276 / 0.254 / 0.244 / 0.271 | llega<0.01 0.00 / 0.18 / 0.16 / 0.10 / 0.05
+N1-MAML [dist]               OOD rel med 1.000 / 0.572 / 0.338 / 0.174 / 0.224 | agr 1.001 / 0.579 / 0.334 / 0.184 / 0.278 | llega<0.01 0.00 / 0.00 / 0.04 / 0.14 / 0.05
+N1-FOMAML [dist2]            ID  rel med 0.996 / 0.092 / 0.032 / 0.038 / 0.047 | agr 0.998 / 0.125 / 0.034 / 0.044 / 0.045 | llega<0.01 0.00 / 0.14 / 0.40 / 0.35 / 0.23
+N1-FOMAML [dist2]            OOD rel med 0.999 / 0.408 / 0.181 / 0.044 / 0.049 | agr 0.998 / 0.421 / 0.208 / 0.065 / 0.058 | llega<0.01 0.00 / 0.00 / 0.02 / 0.14 / 0.10
+N1-FOMAML [dist]             ID  rel med 0.996 / 0.297 / 0.122 / 0.159 / 0.191 | agr 0.998 / 0.316 / 0.139 / 0.165 / 0.183 | llega<0.01 0.00 / 0.14 / 0.40 / 0.35 / 0.23
+N1-FOMAML [dist]             OOD rel med 0.999 / 0.638 / 0.421 / 0.168 / 0.176 | agr 0.999 / 0.635 / 0.424 / 0.197 / 0.189 | llega<0.01 0.00 / 0.00 / 0.02 / 0.14 / 0.10
+N1-PRE [dist2]               ID  rel med 1.014 / 0.116 / 0.033 / 0.030 / 0.029 | agr 1.019 / 0.133 / 0.035 / 0.030 / 0.029 | llega<0.01 0.02 / 0.27 / 0.62 / 0.66 / 0.67
+N1-PRE [dist2]               OOD rel med 0.999 / 0.402 / 0.181 / 0.040 / 0.037 | agr 1.002 / 0.415 / 0.207 / 0.066 / 0.046 | llega<0.01 0.00 / 0.00 / 0.02 / 0.27 / 0.36
+N1-PRE [dist]                ID  rel med 0.998 / 0.303 / 0.126 / 0.116 / 0.115 | agr 1.002 / 0.312 / 0.135 / 0.121 / 0.119 | llega<0.01 0.02 / 0.27 / 0.62 / 0.66 / 0.67
+N1-PRE [dist]                OOD rel med 0.999 / 0.631 / 0.417 / 0.148 / 0.136 | agr 1.000 / 0.630 / 0.424 / 0.193 / 0.149 | llega<0.01 0.00 / 0.00 / 0.02 / 0.27 / 0.36
+N1-MAML-ADAM [dist2]         ID  rel med 1.035 / 0.088 / 0.033 / 0.035 / 0.033 | agr 1.021 / 0.105 / 0.034 / 0.034 / 0.033 | llega<0.01 0.02 / 0.34 / 0.68 / 0.68 / 0.68
+N1-MAML-ADAM [dist2]         OOD rel med 0.989 / 0.353 / 0.125 / 0.037 / 0.040 | agr 1.001 / 0.353 / 0.142 / 0.040 / 0.046 | llega<0.01 0.00 / 0.00 / 0.07 / 0.41 / 0.34
+N1-MAML-ADAM [dist]          ID  rel med 0.986 / 0.257 / 0.120 / 0.128 / 0.120 | agr 1.002 / 0.270 / 0.128 / 0.128 / 0.126 | llega<0.01 0.02 / 0.34 / 0.68 / 0.68 / 0.68
+N1-MAML-ADAM [dist]          OOD rel med 0.993 / 0.591 / 0.340 / 0.123 / 0.135 | agr 0.999 / 0.575 / 0.335 / 0.133 / 0.152 | llega<0.01 0.00 / 0.00 / 0.07 / 0.41 / 0.34
+N1-RANDOM [dist2]            ID  rel med 6.535 / 2.690 / 1.747 / 1.412 / 1.139 | agr 7.208 / 3.160 / 1.974 / 1.588 / 1.267 | llega<0.01 0.01 / 0.02 / 0.04 / 0.04 / 0.05
+N1-RANDOM [dist2]            OOD rel med 2.267 / 0.899 / 0.624 / 0.536 / 0.456 | agr 2.305 / 0.958 / 0.682 / 0.556 / 0.470 | llega<0.01 0.00 / 0.01 / 0.02 / 0.02 / 0.03
+N1-RANDOM [dist]             ID  rel med 2.043 / 1.406 / 1.156 / 1.037 / 0.938 | agr 2.163 / 1.505 / 1.217 / 1.109 / 1.006 | llega<0.01 0.01 / 0.02 / 0.04 / 0.04 / 0.05
+N1-RANDOM [dist]             OOD rel med 1.314 / 0.848 / 0.707 / 0.657 / 0.613 | agr 1.327 / 0.848 / 0.723 / 0.655 / 0.609 | llega<0.01 0.00 / 0.01 / 0.02 / 0.02 / 0.03
+N1-ORACLE [dist2]            ID  rel med 0.017 | agr 0.017 | llega<0.01 0.90
+N1-ORACLE [dist2]            OOD rel med 0.029 | agr 0.033 | llega<0.01 0.62
+N1-ORACLE [dist]             ID  rel med 0.063 | agr 0.065 | llega<0.01 0.90
+N1-ORACLE [dist]             OOD rel med 0.088 | agr 0.101 | llega<0.01 0.62
+
+=== Diferencia pareada MAML - PRE (promedio de semillas), pasos [1, 3]: mediana rel (<0 MAML mejor) y fraccion MAML mejor ===
+E9-N2-100IT - N2-PRE         [dist ] ID  -0.059 / -0.045 | 0.80 / 1.00
+E9-N2-100IT - N2-PRE         [dist ] OOD -0.041 / -0.064 | 1.00 / 0.90
+N2-MAML - N2-PRE             [dist ] ID  -0.104 / 0.061 | 0.75 / 0.25
+N2-MAML - N2-PRE             [dist ] OOD -0.072 / -0.060 | 1.00 / 0.65
+E9-N2-COD - N2-PRE           [dist ] ID  -0.122 / -0.035 | 0.80 / 0.88
+E9-N2-COD - N2-PRE           [dist ] OOD -0.065 / -0.033 | 1.00 / 0.57
+E1-N2-FOMAML-100IT - N2-PRE  [dist ] ID  -0.082 / -0.050 | 0.82 / 1.00
+E1-N2-FOMAML-100IT - N2-PRE  [dist ] OOD -0.042 / -0.082 | 1.00 / 0.95
+E1-N2-FOMAML - N2-PRE        [dist ] ID  -0.052 / -0.020 | 0.78 / 0.62
+E1-N2-FOMAML - N2-PRE        [dist ] OOD -0.022 / -0.060 | 0.97 / 0.88
+N1-MAML - N1-PRE             [dist2] ID  -0.034 / 0.030 | 0.78 / 0.05
+N1-MAML - N1-PRE             [dist2] OOD -0.072 / -0.000 | 0.95 / 0.50
+N1-MAML - N1-PRE             [dist ] ID  -0.066 / 0.104 | 0.72 / 0.05
+N1-MAML - N1-PRE             [dist ] OOD -0.052 / -0.009 | 0.93 / 0.50
+N1-FOMAML - N1-PRE           [dist2] ID  -0.018 / 0.011 | 0.78 / 0.28
+N1-FOMAML - N1-PRE           [dist2] OOD 0.006 / -0.005 | 0.47 / 0.60
+N1-FOMAML - N1-PRE           [dist ] ID  -0.013 / 0.048 | 0.60 / 0.23
+N1-FOMAML - N1-PRE           [dist ] OOD 0.007 / -0.007 | 0.40 / 0.55
+N1-MAML-ADAM - N1-PRE        [dist2] ID  -0.023 / 0.004 | 0.68 / 0.25
+N1-MAML-ADAM - N1-PRE        [dist2] OOD -0.063 / -0.010 | 1.00 / 0.70
+N1-MAML-ADAM - N1-PRE        [dist ] ID  -0.050 / 0.006 | 0.65 / 0.30
+N1-MAML-ADAM - N1-PRE        [dist ] OOD -0.057 / -0.042 | 1.00 / 0.70
+
+Control ID contra spec 02 / E1 / E9: hecho
+  N2-MAML             s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-MAML             s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-MAML             s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-PRE              s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-PRE              s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-PRE              s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-RANDOM           s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-RANDOM           s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-RANDOM           s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-ORACLE           s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-ORACLE           s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-ORACLE           s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-100IT         s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-100IT         s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-100IT         s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-COD           s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-COD           s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-COD           s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML        s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML        s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML        s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML-100IT  s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML-100IT  s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML-100IT  s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML             s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML             s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML             s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-FOMAML           s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-FOMAML           s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-FOMAML           s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-PRE              s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-PRE              s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-PRE              s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML-ADAM        s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML-ADAM        s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML-ADAM        s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-RANDOM           s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-RANDOM           s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-RANDOM           s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-ORACLE           s0: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-ORACLE           s1: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-ORACLE           s2: identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00

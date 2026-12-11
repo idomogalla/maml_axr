@@ -1,0 +1,8 @@
+fila,paso 0,paso 1,paso 2,paso 3
+"Paper, Tabla 5 (MAML)",-50.69,293.19,313.48,315.65
+"Paper, Tabla 5 (context vector, no replicada)",-40.49,-44.08,-38.27,-42.50
+Datos publicados (icml_cheetahdirec_results_maml.pkl),-50.69,293.19,313.48,315.65
+"L1-CD-MAML s0 (mejor modelo, it. 326; recompensa L1)",5.34 ± 8.25,241.81 ± 24.82,275.99 ± 22.44,299.33 ± 24.13
+"L1-CD-MAML s0 (mejor modelo, it. 326; mismas tray., recompensa L2)",-42.40 ± 8.25,191.89 ± 24.48,225.75 ± 22.07,248.67 ± 23.81
+L2-CD-MAML s0 (checkpoint autores itr_100; recompensa L2),-38.14 ± 9.02,187.27 ± 19.07,229.18 ± 14.54,244.68 ± 15.41
+"L2-CD-MAML s0 (checkpoint autores itr_100; mismas tray., recompensa L1)",5.98 ± 9.04,233.91 ± 19.45,276.63 ± 14.94,292.68 ± 15.87

@@ -1,0 +1,14 @@
+$ scripts/eval_e2_ood_sinusoides.py --device cuda
+# 2026-12-05T16:00:57.602740+00:00
+S1-PRE semilla 2: modelo results\01_sinusoides\S1-PRE\seed2\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-PRE ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.573 / 0.477 / 0.456 | divergen 0
+  S1-PRE ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.752 / 0.512 / 0.37 / 0.306 | divergen 0
+  S1-PRE E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.759 / 0.714 / 0.691 / 0.683 | cociente OOD/ID 1.1 / 1.35 / 1.54 / 1.62 | divergen 0
+  S1-PRE E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.759 / 0.763 / 0.665 / 0.583 | cociente OOD/ID 1.1 / 1.65 / 1.92 / 1.95 | divergen 0
+  S1-PRE E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.21 / 1.9 / 1.63 / 1.51 | cociente OOD/ID 3.02 / 3.11 / 3 / 2.96 | divergen 0
+  S1-PRE E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.21 / 1.64 / 1.16 / 0.969 | cociente OOD/ID 3.02 / 3 / 2.79 / 2.8 | divergen 0
+  S1-PRE E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 0.75 / 0.572 / 0.476 / 0.454 | cociente OOD/ID 0.999 / 0.998 / 0.998 / 0.998 | divergen 0
+  S1-PRE E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 0.75 / 0.511 / 0.368 / 0.304 | cociente OOD/ID 0.999 / 0.998 / 0.996 / 0.994 | divergen 0
+  S1-PRE E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.02 / 1.03 / 1.04 | cociente OOD/ID 1.36 / 1.81 / 2.22 / 2.38 | divergen 0
+  S1-PRE E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.01 / 1.06 / 1.09 / 1.1 | cociente OOD/ID 1.36 / 2.2 / 3.11 / 3.82 | divergen 0

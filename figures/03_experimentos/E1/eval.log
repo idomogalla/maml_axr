@@ -1,0 +1,65 @@
+$ scripts/eval_e1_fomaml.py
+# 2026-12-06T19:14:01.135209+00:00
+[sinusoides] PyTorch                     oficial K= 5: mediana MAML 0.336 / 0.136, FOMAML 0.605 / 0.198 (pasos 1 / 10) | FO/MAML 1.80 / 1.45 | FO mejor por par 32% / 37% (entre promedios 18% / 25%)
+[sinusoides] PyTorch                     oficial K=10: mediana MAML 0.231 / 0.051, FOMAML 0.372 / 0.076 (pasos 1 / 10) | FO/MAML 1.61 / 1.49 | FO mejor por par 31% / 34% (entre promedios 16% / 24%)
+[sinusoides] PyTorch                     oficial K=20: mediana MAML 0.155 / 0.025, FOMAML 0.249 / 0.035 (pasos 1 / 10) | FO/MAML 1.61 / 1.38 | FO mejor por par 28% / 32% (entre promedios 13% / 24%)
+[sinusoides] PyTorch                     grilla  K= 5: mediana MAML 0.412 / 0.175, FOMAML 0.650 / 0.252 (pasos 1 / 10) | FO/MAML 1.58 / 1.44 | FO mejor por par 30% / 35% (entre promedios 17% / 26%)
+[sinusoides] PyTorch                     grilla  K=10: mediana MAML 0.226 / 0.056, FOMAML 0.389 / 0.082 (pasos 1 / 10) | FO/MAML 1.72 / 1.48 | FO mejor por par 28% / 31% (entre promedios 14% / 21%)
+[sinusoides] PyTorch                     grilla  K=20: mediana MAML 0.143 / 0.027, FOMAML 0.242 / 0.038 (pasos 1 / 10) | FO/MAML 1.69 / 1.40 | FO mejor por par 26% / 27% (entre promedios 11% / 19%)
+[sinusoides] código de los autores (TF1) oficial K= 5: mediana MAML 0.367 / 0.152, FOMAML 0.507 / 0.155 (pasos 1 / 10) | FO/MAML 1.38 / 1.02 | FO mejor por par 38% / 45% (entre promedios 34% / 44%)
+[sinusoides] código de los autores (TF1) oficial K=10: mediana MAML 0.242 / 0.053, FOMAML 0.333 / 0.064 (pasos 1 / 10) | FO/MAML 1.37 / 1.20 | FO mejor por par 37% / 45% (entre promedios 34% / 44%)
+[sinusoides] código de los autores (TF1) oficial K=20: mediana MAML 0.169 / 0.028, FOMAML 0.231 / 0.031 (pasos 1 / 10) | FO/MAML 1.37 / 1.13 | FO mejor por par 33% / 46% (entre promedios 30% / 44%)
+[nav2d] N1    N1-MAML             s0: -17.89 / -1.85 / -1.33 / -1.22 / -1.39 | std best [0.14464884996414185, 0.13871264457702637] | rechazos 3 (1 NaN) | cg_min_pHp<0 en 0 it. | backtracks 1.02
+[nav2d] N1    N1-MAML             s1: -18.05 / -1.81 / -1.32 / -1.08 / -1.51 | std best [0.14303873479366302, 0.1466442048549652] | rechazos 9 (8 NaN) | cg_min_pHp<0 en 3 it. | backtracks 1.24
+[nav2d] N1    N1-MAML             s2: -17.61 / -1.83 / -1.49 / -1.68 / -1.34 | std best [0.14043553173542023, 0.1399255096912384] | rechazos 1 (0 NaN) | cg_min_pHp<0 en 0 it. | backtracks 0.59
+[nav2d] N1    N1-FOMAML           s0: -17.94 / -2.20 / -0.78 / -1.03 / -0.99 | std best [0.14822809398174286, 0.15266136825084686] | rechazos 101 (83 NaN) | cg_min_pHp<0 en 81 it. | backtracks 5.91
+[nav2d] N1    N1-FOMAML           s1: -17.63 / -2.12 / -0.57 / -0.69 / -0.77 | std best [0.1482718139886856, 0.1458132117986679] | rechazos 107 (100 NaN) | cg_min_pHp<0 en 79 it. | backtracks 5.35
+[nav2d] N1    N1-FOMAML           s2: -17.59 / -2.34 / -0.44 / -0.60 / -0.65 | std best [0.144132599234581, 0.15006116032600403] | rechazos 120 (111 NaN) | cg_min_pHp<0 en 72 it. | backtracks 5.56
+[nav2d] N2    N2-MAML             s0: -39.95 / -10.86 / -9.20 / -8.61 / -11.22 | std best [0.17462027072906494, 0.1779491901397705] | rechazos 9 (5 NaN) | cg_min_pHp<0 en 2 it. | backtracks 1.35
+[nav2d] N2    N2-MAML             s1: -40.00 / -10.12 / -8.37 / -8.61 / -8.25 | std best [0.20903681218624115, 0.21152636408805847] | rechazos 3 (1 NaN) | cg_min_pHp<0 en 0 it. | backtracks 1.10
+[nav2d] N2    N2-MAML             s2: -40.35 / -12.02 / -4.17 / -3.10 / -3.55 | std best [0.4867282211780548, 0.468937486410141] | rechazos 0 (0 NaN) | cg_min_pHp<0 en 0 it. | backtracks 0.68
+[nav2d] N2    E1-N2-FOMAML        s0: -39.91 / -12.16 / -4.18 / -3.50 / -3.62 | std best [0.22283053398132324, 0.2281651496887207] | rechazos 96 (79 NaN) | cg_min_pHp<0 en 78 it. | backtracks 5.25
+[nav2d] N2    E1-N2-FOMAML        s1: -40.06 / -12.88 / -4.46 / -5.68 / -6.90 | std best [0.157918319106102, 0.1568562388420105] | rechazos 85 (70 NaN) | cg_min_pHp<0 en 80 it. | backtracks 4.79
+[nav2d] N2    E1-N2-FOMAML        s2: -39.65 / -11.26 / -3.97 / -3.37 / -3.54 | std best [0.4687589108943939, 0.4661448299884796] | rechazos 65 (58 NaN) | cg_min_pHp<0 en 46 it. | backtracks 3.78
+[nav2d] 100IT E9-N2-100IT         s0: -40.01 / -11.37 / -4.03 / -3.22 / -3.65 | std best [0.4753466546535492, 0.5013336539268494] | rechazos 0 (0 NaN) | cg_min_pHp<0 en 0 it. | backtracks 0.82
+[nav2d] 100IT E9-N2-100IT         s1: -40.53 / -12.25 / -3.73 / -3.16 / -3.00 | std best [0.40781036019325256, 0.43811851739883423] | rechazos 0 (0 NaN) | cg_min_pHp<0 en 0 it. | backtracks 0.77
+[nav2d] 100IT E9-N2-100IT         s2: -40.35 / -12.02 / -4.17 / -3.10 / -3.55 | std best [0.4867282211780548, 0.468937486410141] | rechazos 0 (0 NaN) | cg_min_pHp<0 en 0 it. | backtracks 0.72
+[nav2d] 100IT E1-N2-FOMAML-100IT  s0: -39.90 / -10.66 / -3.78 / -2.80 / -3.13 | std best [0.3511108458042145, 0.37264060974121094] | rechazos 11 (11 NaN) | cg_min_pHp<0 en 5 it. | backtracks 3.80
+[nav2d] 100IT E1-N2-FOMAML-100IT  s1: -40.05 / -10.90 / -3.98 / -2.69 / -2.54 | std best [0.37047556042671204, 0.3823346793651581] | rechazos 8 (6 NaN) | cg_min_pHp<0 en 8 it. | backtracks 3.74
+[nav2d] 100IT E1-N2-FOMAML-100IT  s2: -39.65 / -11.26 / -3.97 / -3.37 / -3.54 | std best [0.4687589108943939, 0.4661448299884796] | rechazos 9 (8 NaN) | cg_min_pHp<0 en 8 it. | backtracks 3.76
+[costo] benchmark aislado | sinusoides | 1 | cuda | 0.698 | 1.43 | 0.983
+[costo] benchmark aislado | sinusoides | 5 | cuda | 0.573 | 1.74 | 0.934
+[costo] benchmark aislado | nav2d | 1 | cuda | 0.769 | 1.30 | 0.584
+[costo] corrida completa | sinusoides | 1 | cuda | 0.746 | 1.34 | 0.983
+[costo] corrida completa | nav2d N1 500 it. | 1 | cuda | 0.790 | 1.27 | 
+[costo] corrida completa | nav2d N2 500 it. | 1 | cuda | 0.790 | 1.27 | 
+[costo] corrida completa | nav2d 100 it. | 1 | cuda | 0.765 | 1.31 | 
+Control 2: S1-MAML (cuda) benchmark 6.242 ms/it vs corrida 6.060 ms/it (cociente 1.03) | memoria 17.06 vs 17.11 MiB (cociente 1.00) — el benchmark sincroniza la GPU en cada paso
+Control 2: S1-FOMAML (cuda) benchmark 4.356 ms/it vs corrida 4.518 ms/it (cociente 0.96) | memoria 16.76 vs 16.82 MiB (cociente 1.00) — el benchmark sincroniza la GPU en cada paso
+Control 2: N1-MAML (cuda) benchmark 403.022 ms/it vs corrida 401.695 ms/it (cociente 1.00) — pocas iteraciones, sin los rechazos/backtracks de TRPO de la corrida completa
+Control 2: N1-FOMAML (cuda) benchmark 310.121 ms/it vs corrida 317.160 ms/it (cociente 0.98) — pocas iteraciones, sin los rechazos/backtracks de TRPO de la corrida completa
+[H4] sinusoides | 1 paso(s) | inicializacion | 1 | 1.0000 [1.0000, 1.0000] | 0.0204 [0.0204, 0.0204] | 1.0204 |  |  |  | 
+[H4] sinusoides | 5 paso(s) | inicializacion | 1 | 1.0000 [0.9999, 1.0000] | 0.1064 [0.1063, 0.1067] | 1.1063 |  |  |  | 
+[H4] sinusoides | 1 paso(s) | S1-MAML | 3 | 0.6950 [0.2920, 0.8973] | 0.7960 [0.4555, 1.4432] | 0.9905 |  |  |  | 
+[H4] sinusoides | 5 paso(s) | S1-MAML | 3 | 0.4667 [-0.4073, 0.9094] | 0.9513 [0.4697, 1.7292] | 0.6960 |  |  |  | 
+[H4] sinusoides | 1 paso(s) | S1-FOMAML | 3 | 0.3963 [-0.4949, 0.9493] | 0.9446 [0.3202, 1.5546] | 0.7791 |  |  |  | 
+[H4] sinusoides | 5 paso(s) | S1-FOMAML | 3 | 0.6214 [-0.5606, 0.9090] | 1.0659 [0.5715, 2.1480] | 1.3138 |  |  |  | 
+[H4] nav2d | gradiente de surr | inicializacion (-dist2) | 1 | 0.9994 [0.9991, 0.9997] | 0.0350 [0.0250, 0.0429] | 0.9894 |  |  |  | 
+[H4] nav2d | HVP de la KL | inicializacion (-dist2) | 1 | 1.0000 [0.9999, 1.0000] | 0.0101 [0.0073, 0.0116] | 0.9941 | 0% / 0% | 0.0008 / 0.0008 | 0% [0%] / 0% [0%] | 0% / 0%
+[H4] nav2d | gradiente de surr | inicializacion (-dist) | 1 | 0.9993 [0.9989, 0.9996] | 0.0394 [0.0288, 0.0498] | 0.9868 |  |  |  | 
+[H4] nav2d | HVP de la KL | inicializacion (-dist) | 1 | 1.0000 [0.9999, 1.0000] | 0.0098 [0.0065, 0.0111] | 0.9943 | 0% / 0% | 0.0009 / 0.0009 | 0% [0%] / 0% [0%] | 0% / 0%
+[H4] nav2d | gradiente de surr | N1-MAML | 3 | 0.6510 [0.4242, 0.8934] | 0.7363 [0.4494, 0.9073] | 0.6722 |  |  |  | 
+[H4] nav2d | HVP de la KL | N1-MAML | 3 | 0.7075 [0.4027, 0.9714] | 0.6691 [0.2377, 0.9164] | 0.6879 | 0% / 0% | 0.0009 / 0.0027 | 0% [0%] / 20% [0%] | 7% / 30%
+[H4] nav2d | gradiente de surr | N1-FOMAML | 3 | 0.4840 [0.2851, 0.9388] | 0.8501 [0.3445, 0.9585] | 0.4951 |  |  |  | 
+[H4] nav2d | HVP de la KL | N1-FOMAML | 3 | 0.4623 [0.3033, 0.9005] | 0.8705 [0.4370, 0.9543] | 0.4105 | 0% / 0% | 0.0020 / 0.0051 | 0% [0%] / 7% [0%] | 30% / 30%
+[H4] nav2d | gradiente de surr | N2-MAML | 3 | 0.7614 [0.4892, 0.9851] | 0.6112 [0.1718, 0.8742] | 0.7681 |  |  |  | 
+[H4] nav2d | HVP de la KL | N2-MAML | 3 | 0.8992 [0.5436, 0.9995] | 0.3747 [0.0317, 0.8412] | 0.8842 | 0% / 0% | 0.0009 / 0.0018 | 0% [0%] / 3% [0%] | 10% / 17%
+[H4] nav2d | gradiente de surr | E9-N2-100IT | 3 | 0.7544 [0.3915, 0.9851] | 0.6005 [0.1718, 0.9203] | 0.7410 |  |  |  | 
+[H4] nav2d | HVP de la KL | E9-N2-100IT | 3 | 0.9250 [0.6626, 0.9995] | 0.3143 [0.0317, 0.7501] | 0.9128 | 0% / 0% | 0.0005 / 0.0016 | 0% [0%] / 3% [0%] | 0% / 3%
+[H4] nav2d | gradiente de surr | E1-N2-FOMAML | 3 | 0.6072 [0.3167, 0.9728] | 0.7562 [0.2321, 0.9485] | 0.5994 |  |  |  | 
+[H4] nav2d | HVP de la KL | E1-N2-FOMAML | 3 | 0.6898 [0.3116, 0.9982] | 0.6399 [0.0600, 0.9522] | 0.6567 | 0% / 0% | 0.0006 / 0.0037 | 0% [0%] / 10% [0%] | 3% / 20%
+[H4] nav2d | gradiente de surr | E1-N2-FOMAML-100IT | 3 | 0.7413 [0.4130, 0.9728] | 0.6267 [0.2321, 0.9125] | 0.7163 |  |  |  | 
+[H4] nav2d | HVP de la KL | E1-N2-FOMAML-100IT | 3 | 0.8891 [0.4335, 0.9983] | 0.3856 [0.0598, 0.9045] | 0.8701 | 0% / 0% | 0.0003 / 0.0021 | 0% [0%] / 13% [0%] | 0% / 10%
+[H4] Control ||grad KL(theta)|| max = 4.20e-07 (esperado ~0)
+Control 1: 153 comprobaciones contra los resúmenes de la réplica, todas iguales
+{"salida": "figures\\03_experimentos\\E1"}

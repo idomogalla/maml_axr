@@ -1,0 +1,231 @@
+% bibliografia.bib — biblatex + biber. Solo se imprimen las entradas citadas.
+% Cada entrada que se cite en el cuerpo debe tener su resumen de estudio en
+% informe/estudio/ si es un trabajo posterior al paper.
+
+% --- Paper analizado y su código ---------------------------------------------
+@inproceedings{finn2017maml,
+  author    = {Finn, Chelsea and Abbeel, Pieter and Levine, Sergey},
+  title     = {Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks},
+  booktitle = {Proceedings of the 34th International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {70},
+  pages     = {1126--1135},
+  year      = {2017},
+}
+
+@software{finn2017codigo,
+  author = {Finn, Chelsea},
+  title  = {maml: código de los experimentos supervisados de {MAML} ({TensorFlow})},
+  url    = {https://github.com/cbfinn/maml},
+  year   = {2017},
+}
+
+@software{finn2017codigorl,
+  author = {Finn, Chelsea},
+  title  = {maml\_rl: código de los experimentos de aprendizaje por refuerzo de {MAML} (rllab)},
+  url    = {https://github.com/cbfinn/maml_rl},
+  year   = {2017},
+}
+
+% --- Bibliografía de la materia ----------------------------------------------
+@book{sutton2018,
+  author    = {Sutton, Richard S. and Barto, Andrew G.},
+  title     = {Reinforcement Learning: An Introduction},
+  edition   = {2},
+  publisher = {MIT Press},
+  location  = {Cambridge, MA},
+  year      = {2018},
+}
+
+@book{lapan2020,
+  author    = {Lapan, Maxim},
+  title     = {Deep Reinforcement Learning Hands-On},
+  edition   = {2},
+  publisher = {Packt Publishing},
+  location  = {Birmingham},
+  year      = {2020},
+}
+
+@book{prince2023,
+  author    = {Prince, Simon J. D.},
+  title     = {Understanding Deep Learning},
+  publisher = {MIT Press},
+  location  = {Cambridge, MA},
+  year      = {2023},
+}
+
+% --- Gradientes de política y TRPO -------------------------------------------
+@article{williams1992,
+  author  = {Williams, Ronald J.},
+  title   = {Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning},
+  journal = {Machine Learning},
+  volume  = {8},
+  number  = {3--4},
+  pages   = {229--256},
+  year    = {1992},
+}
+
+@inproceedings{schulman2015trpo,
+  author    = {Schulman, John and Levine, Sergey and Moritz, Philipp and Jordan, Michael and Abbeel, Pieter},
+  title     = {Trust Region Policy Optimization},
+  booktitle = {Proceedings of the 32nd International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {37},
+  pages     = {1889--1897},
+  year      = {2015},
+}
+
+@inproceedings{schulman2016gae,
+  author    = {Schulman, John and Moritz, Philipp and Levine, Sergey and Jordan, Michael and Abbeel, Pieter},
+  title     = {High-Dimensional Continuous Control Using Generalized Advantage Estimation},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2016},
+}
+
+@inproceedings{duan2016benchmark,
+  author    = {Duan, Yan and Chen, Xi and Houthooft, Rein and Schulman, John and Abbeel, Pieter},
+  title     = {Benchmarking Deep Reinforcement Learning for Continuous Control},
+  booktitle = {Proceedings of the 33rd International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {48},
+  pages     = {1329--1338},
+  year      = {2016},
+}
+
+% --- Few-shot y datos ----------------------------------------------------------
+@inproceedings{lake2011,
+  author    = {Lake, Brenden M. and Salakhutdinov, Ruslan and Gross, Jason and Tenenbaum, Joshua B.},
+  title     = {One Shot Learning of Simple Visual Concepts},
+  booktitle = {Proceedings of the 33rd Annual Conference of the Cognitive Science Society},
+  pages     = {2568--2573},
+  year      = {2011},
+}
+
+@article{lake2015,
+  author  = {Lake, Brenden M. and Salakhutdinov, Ruslan and Tenenbaum, Joshua B.},
+  title   = {Human-Level Concept Learning through Probabilistic Program Induction},
+  journal = {Science},
+  volume  = {350},
+  number  = {6266},
+  pages   = {1332--1338},
+  year    = {2015},
+}
+
+@inproceedings{vinyals2016,
+  author    = {Vinyals, Oriol and Blundell, Charles and Lillicrap, Timothy and Kavukcuoglu, Koray and Wierstra, Daan},
+  title     = {Matching Networks for One Shot Learning},
+  booktitle = {Advances in Neural Information Processing Systems 29},
+  pages     = {3630--3638},
+  year      = {2016},
+}
+
+@inproceedings{ravi2017,
+  author    = {Ravi, Sachin and Larochelle, Hugo},
+  title     = {Optimization as a Model for Few-Shot Learning},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2017},
+}
+
+@inproceedings{santoro2016,
+  author    = {Santoro, Adam and Bartunov, Sergey and Botvinick, Matthew and Wierstra, Daan and Lillicrap, Timothy},
+  title     = {Meta-Learning with Memory-Augmented Neural Networks},
+  booktitle = {Proceedings of the 33rd International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {48},
+  pages     = {1842--1850},
+  year      = {2016},
+}
+
+% --- Herramientas --------------------------------------------------------------
+@inproceedings{paszke2019pytorch,
+  author    = {Paszke, Adam and Gross, Sam and Massa, Francisco and Lerer, Adam and Bradbury, James and Chanan, Gregory and others},
+  title     = {{PyTorch}: An Imperative Style, High-Performance Deep Learning Library},
+  booktitle = {Advances in Neural Information Processing Systems 32},
+  pages     = {8024--8035},
+  year      = {2019},
+}
+
+@inproceedings{abadi2016tensorflow,
+  author    = {Abadi, Mart{\'\i}n and Barham, Paul and Chen, Jianmin and Chen, Zhifeng and Davis, Andy and Dean, Jeffrey and others},
+  title     = {{TensorFlow}: A System for Large-Scale Machine Learning},
+  booktitle = {12th USENIX Symposium on Operating Systems Design and Implementation (OSDI)},
+  pages     = {265--283},
+  year      = {2016},
+}
+
+@misc{towers2024gymnasium,
+  author        = {Towers, Mark and Kwiatkowski, Ariel and Terry, Jordan and Balis, John U. and others},
+  title         = {Gymnasium: A Standard Interface for Reinforcement Learning Environments},
+  year          = {2024},
+  eprint        = {2407.17032},
+  eprinttype    = {arXiv},
+}
+
+@inproceedings{todorov2012mujoco,
+  author    = {Todorov, Emanuel and Erez, Tom and Tassa, Yuval},
+  title     = {{MuJoCo}: A Physics Engine for Model-Based Control},
+  booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages     = {5026--5033},
+  year      = {2012},
+}
+
+% --- Trabajos posteriores (cada uno con su resumen en informe/estudio/) ------
+@misc{nichol2018reptile,
+  author     = {Nichol, Alex and Achiam, Joshua and Schulman, John},
+  title      = {On First-Order Meta-Learning Algorithms},
+  year       = {2018},
+  eprint     = {1803.02999},
+  eprinttype = {arXiv},
+}
+
+@inproceedings{raghu2020anil,
+  author    = {Raghu, Aniruddh and Raghu, Maithra and Bengio, Samy and Vinyals, Oriol},
+  title     = {Rapid Learning or Feature Reuse? Towards Understanding the Effectiveness of {MAML}},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2020},
+}
+
+@inproceedings{antoniou2019maml,
+  author    = {Antoniou, Antreas and Edwards, Harrison and Storkey, Amos},
+  title     = {How to Train Your {MAML}},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2019},
+}
+
+@inproceedings{foerster2018dice,
+  author    = {Foerster, Jakob and Farquhar, Gregory and Al-Shedivat, Maruan and Rockt{\"a}schel, Tim and Xing, Eric and Whiteson, Shimon},
+  title     = {{DiCE}: The Infinitely Differentiable {Monte Carlo} Estimator},
+  booktitle = {Proceedings of the 35th International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {80},
+  pages     = {1529--1538},
+  year      = {2018},
+}
+
+@inproceedings{rothfuss2019promp,
+  author    = {Rothfuss, Jonas and Lee, Dennis and Clavera, Ignasi and Asfour, Tamim and Abbeel, Pieter},
+  title     = {{ProMP}: Proximal Meta-Policy Search},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2019},
+}
+
+@inproceedings{rakelly2019pearl,
+  author    = {Rakelly, Kate and Zhou, Aurick and Quillen, Deirdre and Finn, Chelsea and Levine, Sergey},
+  title     = {Efficient Off-Policy Meta-Reinforcement Learning via Probabilistic Context Variables},
+  booktitle = {Proceedings of the 36th International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {97},
+  pages     = {5331--5340},
+  year      = {2019},
+}
+
+@inproceedings{henderson2018matters,
+  author    = {Henderson, Peter and Islam, Riashat and Bachman, Philip and Pineau, Joelle and Precup, Doina and Meger, David},
+  title     = {Deep Reinforcement Learning that Matters},
+  booktitle = {Proceedings of the Thirty-Second {AAAI} Conference on Artificial Intelligence},
+  volume    = {32},
+  number    = {1},
+  pages     = {3207--3214},
+  year      = {2018},
+  doi       = {10.1609/aaai.v32i1.11694},
+}

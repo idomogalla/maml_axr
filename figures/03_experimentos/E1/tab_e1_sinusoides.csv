@@ -1,0 +1,82 @@
+código,protocolo,K,método,corrida,media paso 0,media paso 1,media paso 5,media paso 10,mediana paso 0,mediana paso 1,mediana paso 5,mediana paso 10,tareas no finitas,tareas sube > 10%,tareas rebote > 2x
+PyTorch,oficial,5,S1-MAML,seed0,2.898 ± 0.262,0.656 ± 0.071,0.436 ± 0.089,0.401 ± 0.095,1.632,0.332,0.150,0.133,0,377,90
+PyTorch,oficial,5,S1-MAML,seed1,2.866 ± 0.258,0.671 ± 0.072,diverge (9/600),diverge (13/600),1.506,0.335,0.176,0.152,8,422,132
+PyTorch,oficial,5,S1-MAML,seed2,2.893 ± 0.259,0.628 ± 0.067,diverge (1/600),diverge (3/600),1.623,0.340,0.141,0.122,1,354,66
+PyTorch,oficial,5,S1-MAML,promedio de 3 medianas,,,,,1.587,0.336,0.156,0.136,,,
+PyTorch,oficial,5,S1-FOMAML,seed0,5.557 ± 0.506,0.982 ± 0.106,0.564 ± 0.100,0.502 ± 0.107,3.087,0.555,0.187,0.173,0,279,55
+PyTorch,oficial,5,S1-FOMAML,seed1,4.686 ± 0.443,0.968 ± 0.094,diverge (1/600),diverge (1/600),2.634,0.607,0.196,0.180,0,311,53
+PyTorch,oficial,5,S1-FOMAML,seed2,7.085 ± 0.589,1.189 ± 0.120,0.618 ± 0.078,0.582 ± 0.075,4.617,0.653,0.256,0.240,0,244,54
+PyTorch,oficial,5,S1-FOMAML,promedio de 3 medianas,,,,,3.446,0.605,0.213,0.198,,,
+PyTorch,oficial,5,FOMAML / MAML,cociente de promedios de medianas,,,,,2.171,1.803,1.368,1.455,,,
+PyTorch,oficial,10,S1-MAML,seed0,3.089 ± 0.246,0.368 ± 0.034,0.138 ± 0.018,0.112 ± 0.015,1.884,0.224,0.062,0.049,0,242,27
+PyTorch,oficial,10,S1-MAML,seed1,3.074 ± 0.247,0.382 ± 0.035,0.281 ± 0.066,0.178 ± 0.036,1.923,0.237,0.070,0.053,0,320,75
+PyTorch,oficial,10,S1-MAML,seed2,3.102 ± 0.250,0.380 ± 0.037,0.139 ± 0.020,0.116 ± 0.019,1.924,0.231,0.063,0.050,0,223,24
+PyTorch,oficial,10,S1-MAML,promedio de 3 medianas,,,,,1.911,0.231,0.065,0.051,,,
+PyTorch,oficial,10,S1-FOMAML,seed0,5.627 ± 0.462,0.606 ± 0.061,0.206 ± 0.026,0.161 ± 0.018,3.568,0.340,0.087,0.072,0,173,21
+PyTorch,oficial,10,S1-FOMAML,seed1,4.768 ± 0.398,0.600 ± 0.055,0.194 ± 0.025,0.160 ± 0.022,3.045,0.365,0.088,0.073,0,172,11
+PyTorch,oficial,10,S1-FOMAML,seed2,7.544 ± 0.622,0.708 ± 0.068,0.228 ± 0.030,0.189 ± 0.027,4.922,0.409,0.097,0.083,0,113,10
+PyTorch,oficial,10,S1-FOMAML,promedio de 3 medianas,,,,,3.845,0.372,0.090,0.076,,,
+PyTorch,oficial,10,FOMAML / MAML,cociente de promedios de medianas,,,,,2.012,1.610,1.386,1.491,,,
+PyTorch,oficial,20,S1-MAML,seed0,3.145 ± 0.244,0.233 ± 0.019,0.060 ± 0.006,0.043 ± 0.004,2.039,0.152,0.033,0.025,0,140,6
+PyTorch,oficial,20,S1-MAML,seed1,3.130 ± 0.245,0.245 ± 0.020,0.378 ± 0.332,diverge (1/600),2.010,0.160,0.034,0.025,0,204,52
+PyTorch,oficial,20,S1-MAML,seed2,3.153 ± 0.248,0.240 ± 0.020,0.060 ± 0.006,0.043 ± 0.004,1.988,0.154,0.033,0.025,0,126,7
+PyTorch,oficial,20,S1-MAML,promedio de 3 medianas,,,,,2.012,0.155,0.033,0.025,,,
+PyTorch,oficial,20,S1-FOMAML,seed0,5.995 ± 0.461,0.398 ± 0.037,0.101 ± 0.021,0.061 ± 0.006,3.853,0.238,0.049,0.036,0,80,10
+PyTorch,oficial,20,S1-FOMAML,seed1,5.080 ± 0.398,0.393 ± 0.032,0.083 ± 0.008,0.059 ± 0.005,3.359,0.263,0.045,0.035,0,63,1
+PyTorch,oficial,20,S1-FOMAML,seed2,7.218 ± 0.595,0.449 ± 0.042,0.090 ± 0.009,0.065 ± 0.007,4.625,0.247,0.048,0.034,0,64,3
+PyTorch,oficial,20,S1-FOMAML,promedio de 3 medianas,,,,,3.946,0.249,0.047,0.035,,,
+PyTorch,oficial,20,FOMAML / MAML,cociente de promedios de medianas,,,,,1.961,1.606,1.421,1.381,,,
+PyTorch,grilla,5,S1-MAML,seed0,2.947 ± 0.178,0.634 ± 0.042,0.406 ± 0.044,diverge (1/1000),1.837,0.408,0.185,0.162,0,441,81
+PyTorch,grilla,5,S1-MAML,seed1,2.938 ± 0.178,0.643 ± 0.043,diverge (5/1000),diverge (7/1000),1.788,0.425,0.230,0.210,4,551,172
+PyTorch,grilla,5,S1-MAML,seed2,2.968 ± 0.179,0.617 ± 0.042,0.389 ± 0.041,0.324 ± 0.033,1.877,0.405,0.174,0.153,0,383,60
+PyTorch,grilla,5,S1-MAML,promedio de 3 medianas,,,,,1.834,0.412,0.196,0.175,,,
+PyTorch,grilla,5,S1-FOMAML,seed0,5.537 ± 0.348,1.015 ± 0.075,0.572 ± 0.057,0.516 ± 0.053,3.452,0.599,0.255,0.234,0,302,43
+PyTorch,grilla,5,S1-FOMAML,seed1,4.664 ± 0.301,1.015 ± 0.074,0.548 ± 0.054,0.498 ± 0.049,2.879,0.620,0.269,0.244,0,318,33
+PyTorch,grilla,5,S1-FOMAML,seed2,7.476 ± 0.426,1.077 ± 0.074,0.543 ± 0.047,0.510 ± 0.045,5.429,0.730,0.302,0.278,0,216,24
+PyTorch,grilla,5,S1-FOMAML,promedio de 3 medianas,,,,,3.920,0.650,0.275,0.252,,,
+PyTorch,grilla,5,FOMAML / MAML,cociente de promedios de medianas,,,,,2.137,1.576,1.403,1.438,,,
+PyTorch,grilla,10,S1-MAML,seed0,2.947 ± 0.178,0.354 ± 0.025,0.150 ± 0.015,0.117 ± 0.012,1.837,0.231,0.068,0.054,0,274,34
+PyTorch,grilla,10,S1-MAML,seed1,2.938 ± 0.178,0.363 ± 0.026,diverge (1/1000),diverge (1/1000),1.788,0.233,0.076,0.059,1,406,104
+PyTorch,grilla,10,S1-MAML,seed2,2.968 ± 0.179,0.349 ± 0.025,0.149 ± 0.021,0.113 ± 0.011,1.877,0.214,0.065,0.054,0,248,21
+PyTorch,grilla,10,S1-MAML,promedio de 3 medianas,,,,,1.834,0.226,0.070,0.056,,,
+PyTorch,grilla,10,S1-FOMAML,seed0,5.537 ± 0.348,0.590 ± 0.045,0.228 ± 0.029,0.176 ± 0.019,3.452,0.366,0.095,0.079,0,169,22
+PyTorch,grilla,10,S1-FOMAML,seed1,4.664 ± 0.301,0.588 ± 0.042,0.191 ± 0.017,0.156 ± 0.014,2.879,0.371,0.093,0.078,0,163,4
+PyTorch,grilla,10,S1-FOMAML,seed2,7.476 ± 0.426,0.658 ± 0.049,0.212 ± 0.019,0.176 ± 0.016,5.429,0.429,0.112,0.091,0,108,2
+PyTorch,grilla,10,S1-FOMAML,promedio de 3 medianas,,,,,3.920,0.389,0.100,0.082,,,
+PyTorch,grilla,10,FOMAML / MAML,cociente de promedios de medianas,,,,,2.137,1.720,1.430,1.476,,,
+PyTorch,grilla,20,S1-MAML,seed0,2.947 ± 0.178,0.222 ± 0.014,0.062 ± 0.005,0.044 ± 0.003,1.837,0.143,0.033,0.026,0,146,10
+PyTorch,grilla,20,S1-MAML,seed1,2.938 ± 0.178,0.232 ± 0.015,0.173 ± 0.038,0.089 ± 0.019,1.788,0.148,0.034,0.027,0,252,72
+PyTorch,grilla,20,S1-MAML,seed2,2.968 ± 0.179,0.227 ± 0.015,0.067 ± 0.009,0.047 ± 0.004,1.877,0.138,0.033,0.027,0,155,15
+PyTorch,grilla,20,S1-MAML,promedio de 3 medianas,,,,,1.834,0.143,0.033,0.027,,,
+PyTorch,grilla,20,S1-FOMAML,seed0,5.537 ± 0.348,0.387 ± 0.028,0.114 ± 0.020,0.067 ± 0.007,3.452,0.225,0.050,0.037,0,97,13
+PyTorch,grilla,20,S1-FOMAML,seed1,4.664 ± 0.301,0.379 ± 0.026,0.084 ± 0.007,0.060 ± 0.004,2.879,0.239,0.046,0.036,0,82,0
+PyTorch,grilla,20,S1-FOMAML,seed2,7.476 ± 0.426,0.435 ± 0.031,0.090 ± 0.006,0.064 ± 0.004,5.429,0.263,0.051,0.039,0,35,0
+PyTorch,grilla,20,S1-FOMAML,promedio de 3 medianas,,,,,3.920,0.242,0.049,0.038,,,
+PyTorch,grilla,20,FOMAML / MAML,cociente de promedios de medianas,,,,,2.137,1.689,1.480,1.398,,,
+código de los autores (TF1),oficial,5,S1-MAML,corrida0,2.877 ± 0.257,0.651 ± 0.069,diverge (3/600),diverge (3/600),1.559,0.349,0.227,0.191,1,472,202
+código de los autores (TF1),oficial,5,S1-MAML,corrida1,2.897 ± 0.262,0.769 ± 0.089,diverge (1/600),diverge (3/600),1.608,0.395,0.163,0.135,2,349,74
+código de los autores (TF1),oficial,5,S1-MAML,corrida2,2.868 ± 0.256,0.664 ± 0.071,diverge (1/600),diverge (1/600),1.590,0.356,0.153,0.130,1,339,59
+código de los autores (TF1),oficial,5,S1-MAML,promedio de 3 medianas,,,,,1.586,0.367,0.181,0.152,,,
+código de los autores (TF1),oficial,5,S1-FOMAML,corrida0,6.332 ± 0.560,1.043 ± 0.120,0.622 ± 0.164,0.491 ± 0.084,3.893,0.553,0.197,0.173,0,301,51
+código de los autores (TF1),oficial,5,S1-FOMAML,corrida1,6.010 ± 0.535,0.947 ± 0.104,0.544 ± 0.145,0.511 ± 0.125,3.489,0.527,0.177,0.148,0,278,41
+código de los autores (TF1),oficial,5,S1-FOMAML,corrida2,4.229 ± 0.398,0.824 ± 0.088,0.556 ± 0.138,0.477 ± 0.106,2.428,0.440,0.167,0.144,0,312,63
+código de los autores (TF1),oficial,5,S1-FOMAML,promedio de 3 medianas,,,,,3.270,0.507,0.180,0.155,,,
+código de los autores (TF1),oficial,5,FOMAML / MAML,cociente de promedios de medianas,,,,,2.062,1.381,0.996,1.021,,,
+código de los autores (TF1),oficial,10,S1-MAML,corrida0,3.080 ± 0.247,0.370 ± 0.034,diverge (3/600),diverge (3/600),1.913,0.218,0.084,0.055,2,377,138
+código de los autores (TF1),oficial,10,S1-MAML,corrida1,3.086 ± 0.244,0.433 ± 0.039,0.196 ± 0.033,0.134 ± 0.019,1.866,0.273,0.071,0.053,0,221,39
+código de los autores (TF1),oficial,10,S1-MAML,corrida2,3.081 ± 0.247,0.382 ± 0.035,0.143 ± 0.017,0.110 ± 0.013,1.851,0.236,0.063,0.051,0,217,17
+código de los autores (TF1),oficial,10,S1-MAML,promedio de 3 medianas,,,,,1.877,0.242,0.073,0.053,,,
+código de los autores (TF1),oficial,10,S1-FOMAML,corrida0,6.385 ± 0.512,0.639 ± 0.063,0.202 ± 0.028,0.160 ± 0.020,4.199,0.381,0.088,0.074,0,178,12
+código de los autores (TF1),oficial,10,S1-FOMAML,corrida1,6.064 ± 0.488,0.599 ± 0.061,0.195 ± 0.027,0.158 ± 0.022,3.870,0.329,0.076,0.062,0,132,8
+código de los autores (TF1),oficial,10,S1-FOMAML,corrida2,4.366 ± 0.364,0.487 ± 0.050,0.170 ± 0.024,0.131 ± 0.018,2.784,0.288,0.071,0.056,0,156,17
+código de los autores (TF1),oficial,10,S1-FOMAML,promedio de 3 medianas,,,,,3.618,0.333,0.078,0.064,,,
+código de los autores (TF1),oficial,10,FOMAML / MAML,cociente de promedios de medianas,,,,,1.928,1.374,1.078,1.198,,,
+código de los autores (TF1),oficial,20,S1-MAML,corrida0,3.141 ± 0.246,0.239 ± 0.019,0.304 ± 0.094,0.131 ± 0.044,2.000,0.158,0.039,0.026,0,317,98
+código de los autores (TF1),oficial,20,S1-MAML,corrida1,3.178 ± 0.245,0.299 ± 0.027,0.143 ± 0.058,0.062 ± 0.009,2.071,0.190,0.040,0.029,0,117,21
+código de los autores (TF1),oficial,20,S1-MAML,corrida2,3.134 ± 0.245,0.237 ± 0.019,0.065 ± 0.007,0.046 ± 0.004,2.028,0.160,0.037,0.028,0,116,4
+código de los autores (TF1),oficial,20,S1-MAML,promedio de 3 medianas,,,,,2.033,0.169,0.039,0.028,,,
+código de los autores (TF1),oficial,20,S1-FOMAML,corrida0,6.789 ± 0.511,0.425 ± 0.038,0.097 ± 0.011,0.065 ± 0.007,4.549,0.259,0.049,0.036,0,77,5
+código de los autores (TF1),oficial,20,S1-FOMAML,corrida1,6.460 ± 0.486,0.410 ± 0.038,0.074 ± 0.007,0.050 ± 0.005,4.245,0.240,0.041,0.028,0,49,2
+código de los autores (TF1),oficial,20,S1-FOMAML,corrida2,4.654 ± 0.367,0.323 ± 0.029,0.069 ± 0.007,0.047 ± 0.004,3.110,0.195,0.038,0.030,0,58,2
+código de los autores (TF1),oficial,20,S1-FOMAML,promedio de 3 medianas,,,,,3.968,0.231,0.043,0.031,,,
+código de los autores (TF1),oficial,20,FOMAML / MAML,cociente de promedios de medianas,,,,,1.952,1.366,1.112,1.134,,,

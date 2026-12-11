@@ -1,0 +1,14 @@
+$ scripts/eval_e2_ood_sinusoides.py --device cuda
+# 2026-12-05T16:00:20.879859+00:00
+S1-FOMAML semilla 1: modelo results\01_sinusoides\S1-FOMAML\seed1\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-FOMAML ID_k5            MSE rel. mediana (pasos [0, 1, 5, 10]) 1.33 / 0.216 / 0.103 / 0.0958 | divergen 0
+  S1-FOMAML ID_k10           MSE rel. mediana (pasos [0, 1, 5, 10]) 1.33 / 0.128 / 0.0366 / 0.0315 | divergen 0
+  S1-FOMAML E2a_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.266 / 0.23 / 0.204 | cociente OOD/ID 0.753 / 1.36 / 2.36 / 2.35 | divergen 34
+  S1-FOMAML E2a_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 0.765 / 0.2 / 0.115 / 0.0823 | cociente OOD/ID 0.753 / 1.93 / 3.68 / 3.08 | divergen 17
+  S1-FOMAML E2b_k5           MSE rel. mediana (pasos [0, 1, 5, 10]) 2.52 / 1.05 / 0.785 / 0.752 | cociente OOD/ID 2.2 / 4.21 / 6.16 / 6.28 | divergen 2
+  S1-FOMAML E2b_k10          MSE rel. mediana (pasos [0, 1, 5, 10]) 2.52 / 0.888 / 0.499 / 0.401 | cociente OOD/ID 2.2 / 5.76 / 9.89 / 9.53 | divergen 0
+  S1-FOMAML E2c_dentro_k5    MSE rel. mediana (pasos [0, 1, 5, 10]) 1.32 / 0.217 / 0.103 / 0.096 | cociente OOD/ID 0.997 / 1 / 0.999 / 0.999 | divergen 0
+  S1-FOMAML E2c_dentro_k10   MSE rel. mediana (pasos [0, 1, 5, 10]) 1.32 / 0.127 / 0.0363 / 0.0311 | cociente OOD/ID 0.997 / 1 / 0.998 / 0.997 | divergen 0
+  S1-FOMAML E2c_fuera_k5     MSE rel. mediana (pasos [0, 1, 5, 10]) 7.47 / 9.45 / 8.83 / 8.87 | cociente OOD/ID 7.89 / 37.2 / 86.1 / 93.3 | divergen 14
+  S1-FOMAML E2c_fuera_k10    MSE rel. mediana (pasos [0, 1, 5, 10]) 7.47 / 9.39 / 9.37 / 9.39 | cociente OOD/ID 7.89 / 64.6 / 241 / 293 | divergen 13

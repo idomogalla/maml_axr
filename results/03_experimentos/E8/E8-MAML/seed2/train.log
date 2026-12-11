@@ -1,0 +1,104 @@
+$ scripts/run_sinusoid.py --spec E8-MAML --seed 2 --device cuda
+# 2026-12-06T00:46:36.848521+00:00
+E8-MAML seed 2 | device cuda | 70000 iterations
+E8-MAML seed 2 | 1/70000 | validation pre 4.0866 post 4.3696 | 0.00 ms/it | 0:00:00 transcurrido, ~4:18:47 restante
+E8-MAML seed 2 | 1000/70000 | train pre 3.4860 post 3.4531 | validation pre 3.3149 post 3.2061 | 6.02 ms/it | 0:00:06 transcurrido, ~0:07:10 restante
+E8-MAML seed 2 | 2000/70000 | train pre 3.1462 post 3.1139 | validation pre 3.1860 post 3.0556 | 6.07 ms/it | 0:00:12 transcurrido, ~0:07:00 restante
+E8-MAML seed 2 | 3000/70000 | train pre 3.0609 post 2.8747 | validation pre 3.0259 post 2.6921 | 6.15 ms/it | 0:00:18 transcurrido, ~0:06:57 restante
+E8-MAML seed 2 | 4000/70000 | train pre 3.3471 post 1.7497 | validation pre 3.1687 post 1.4688 | 6.16 ms/it | 0:00:24 transcurrido, ~0:06:50 restante
+E8-MAML seed 2 | 5000/70000 | train pre 3.2050 post 1.2090 | validation pre 3.1570 post 0.9129 | 6.17 ms/it | 0:00:31 transcurrido, ~0:06:43 restante
+E8-MAML seed 2 | 6000/70000 | train pre 3.1035 post 0.8753 | validation pre 3.0681 post 0.6024 | 6.16 ms/it | 0:00:37 transcurrido, ~0:06:36 restante
+E8-MAML seed 2 | 7000/70000 | train pre 3.1521 post 0.8037 | validation pre 3.0570 post 0.4792 | 6.16 ms/it | 0:00:43 transcurrido, ~0:06:30 restante
+E8-MAML seed 2 | 8000/70000 | train pre 3.0515 post 0.7416 | validation pre 3.0386 post 0.4399 | 6.16 ms/it | 0:00:49 transcurrido, ~0:06:23 restante
+E8-MAML seed 2 | 9000/70000 | train pre 3.0703 post 0.7061 | validation pre 2.9574 post 0.4340 | 6.18 ms/it | 0:00:55 transcurrido, ~0:06:18 restante
+E8-MAML seed 2 | 10000/70000 | train pre 3.1071 post 0.6748 | validation pre 3.1669 post 0.4772 | 6.18 ms/it | 0:01:02 transcurrido, ~0:06:12 restante
+E8-MAML seed 2 | 11000/70000 | train pre 2.9766 post 0.6454 | validation pre 3.0094 post 0.4096 | 6.19 ms/it | 0:01:08 transcurrido, ~0:06:06 restante
+E8-MAML seed 2 | 12000/70000 | train pre 3.1167 post 0.6760 | validation pre 3.0540 post 0.4302 | 6.19 ms/it | 0:01:14 transcurrido, ~0:06:00 restante
+E8-MAML seed 2 | 13000/70000 | train pre 3.0783 post 0.6542 | validation pre 3.0420 post 0.4117 | 6.20 ms/it | 0:01:20 transcurrido, ~0:05:54 restante
+E8-MAML seed 2 | 14000/70000 | train pre 2.9402 post 0.6152 | validation pre 3.0223 post 0.3902 | 6.20 ms/it | 0:01:27 transcurrido, ~0:05:48 restante
+E8-MAML seed 2 | 15000/70000 | train pre 3.0278 post 0.6165 | validation pre 3.0716 post 0.4136 | 6.19 ms/it | 0:01:33 transcurrido, ~0:05:41 restante
+E8-MAML seed 2 | 16000/70000 | train pre 3.0949 post 0.6149 | validation pre 3.2795 post 0.4462 | 6.18 ms/it | 0:01:39 transcurrido, ~0:05:34 restante
+E8-MAML seed 2 | 17000/70000 | train pre 2.9570 post 0.5979 | validation pre 2.9393 post 0.4024 | 6.18 ms/it | 0:01:45 transcurrido, ~0:05:28 restante
+E8-MAML seed 2 | 18000/70000 | train pre 3.0518 post 0.6285 | validation pre 2.9615 post 0.4130 | 6.18 ms/it | 0:01:51 transcurrido, ~0:05:22 restante
+E8-MAML seed 2 | 19000/70000 | train pre 3.0614 post 0.6065 | validation pre 2.9513 post 0.4130 | 6.19 ms/it | 0:01:57 transcurrido, ~0:05:16 restante
+E8-MAML seed 2 | 20000/70000 | train pre 2.9861 post 0.6038 | validation pre 2.9403 post 0.4054 | 6.19 ms/it | 0:02:04 transcurrido, ~0:05:10 restante
+E8-MAML seed 2 | 21000/70000 | train pre 3.0565 post 0.5823 | validation pre 3.0552 post 0.3957 | 6.19 ms/it | 0:02:10 transcurrido, ~0:05:04 restante
+E8-MAML seed 2 | 22000/70000 | train pre 3.1206 post 0.5989 | validation pre 2.9392 post 0.4311 | 6.20 ms/it | 0:02:16 transcurrido, ~0:04:58 restante
+E8-MAML seed 2 | 23000/70000 | train pre 3.0081 post 0.5785 | validation pre 3.0359 post 0.3906 | 6.20 ms/it | 0:02:22 transcurrido, ~0:04:51 restante
+E8-MAML seed 2 | 24000/70000 | train pre 3.0586 post 0.5910 | validation pre 2.9983 post 0.4301 | 6.20 ms/it | 0:02:29 transcurrido, ~0:04:45 restante
+E8-MAML seed 2 | 25000/70000 | train pre 3.0295 post 0.5656 | validation pre 2.9856 post 0.4139 | 6.20 ms/it | 0:02:35 transcurrido, ~0:04:39 restante
+E8-MAML seed 2 | 26000/70000 | train pre 3.0591 post 0.5757 | validation pre 2.9891 post 0.4178 | 6.21 ms/it | 0:02:41 transcurrido, ~0:04:33 restante
+E8-MAML seed 2 | 27000/70000 | train pre 2.9901 post 0.5864 | validation pre 2.9213 post 0.4215 | 6.21 ms/it | 0:02:47 transcurrido, ~0:04:27 restante
+E8-MAML seed 2 | 28000/70000 | train pre 3.0714 post 0.5893 | validation pre 3.0324 post 0.3997 | 6.21 ms/it | 0:02:54 transcurrido, ~0:04:21 restante
+E8-MAML seed 2 | 29000/70000 | train pre 3.1143 post 0.5701 | validation pre 2.9637 post 0.4323 | 6.21 ms/it | 0:03:00 transcurrido, ~0:04:15 restante
+E8-MAML seed 2 | 30000/70000 | train pre 2.9551 post 0.5580 | validation pre 3.0077 post 0.4262 | 6.21 ms/it | 0:03:06 transcurrido, ~0:04:09 restante
+E8-MAML seed 2 | 31000/70000 | train pre 3.0861 post 0.5589 | validation pre 3.0144 post 0.4267 | 6.22 ms/it | 0:03:13 transcurrido, ~0:04:02 restante
+E8-MAML seed 2 | 32000/70000 | train pre 3.0715 post 0.5553 | validation pre 2.9272 post 0.4078 | 6.22 ms/it | 0:03:19 transcurrido, ~0:03:56 restante
+E8-MAML seed 2 | 33000/70000 | train pre 3.1109 post 0.5648 | validation pre 3.0199 post 0.3886 | 6.22 ms/it | 0:03:25 transcurrido, ~0:03:50 restante
+E8-MAML seed 2 | 34000/70000 | train pre 3.0998 post 0.5592 | validation pre 2.9571 post 0.3927 | 6.22 ms/it | 0:03:31 transcurrido, ~0:03:44 restante
+E8-MAML seed 2 | 35000/70000 | train pre 3.1168 post 0.5768 | validation pre 2.9898 post 0.3923 | 6.22 ms/it | 0:03:37 transcurrido, ~0:03:37 restante
+E8-MAML seed 2 | 36000/70000 | train pre 3.0411 post 0.5755 | validation pre 3.0398 post 0.4060 | 6.22 ms/it | 0:03:44 transcurrido, ~0:03:31 restante
+E8-MAML seed 2 | 37000/70000 | train pre 3.0814 post 0.5480 | validation pre 3.0245 post 0.3846 | 6.21 ms/it | 0:03:50 transcurrido, ~0:03:25 restante
+E8-MAML seed 2 | 38000/70000 | train pre 3.0095 post 0.5623 | validation pre 3.0133 post 0.3863 | 6.21 ms/it | 0:03:56 transcurrido, ~0:03:19 restante
+E8-MAML seed 2 | 39000/70000 | train pre 3.0213 post 0.5403 | validation pre 3.0593 post 0.4078 | 6.21 ms/it | 0:04:02 transcurrido, ~0:03:12 restante
+E8-MAML seed 2 | 40000/70000 | train pre 2.9890 post 0.5465 | validation pre 2.9909 post 0.3802 | 6.21 ms/it | 0:04:08 transcurrido, ~0:03:06 restante
+E8-MAML seed 2 | 41000/70000 | train pre 3.1126 post 0.5603 | validation pre 2.9521 post 0.3995 | 6.21 ms/it | 0:04:15 transcurrido, ~0:03:00 restante
+E8-MAML seed 2 | 42000/70000 | train pre 3.0553 post 0.5280 | validation pre 2.9945 post 0.3775 | 6.21 ms/it | 0:04:21 transcurrido, ~0:02:54 restante
+E8-MAML seed 2 | 43000/70000 | train pre 3.0802 post 0.5343 | validation pre 2.9999 post 0.4360 | 6.21 ms/it | 0:04:27 transcurrido, ~0:02:47 restante
+E8-MAML seed 2 | 44000/70000 | train pre 3.0380 post 0.5229 | validation pre 2.9591 post 0.4229 | 6.21 ms/it | 0:04:33 transcurrido, ~0:02:41 restante
+E8-MAML seed 2 | 45000/70000 | train pre 2.9559 post 0.5054 | validation pre 3.0269 post 0.3938 | 6.21 ms/it | 0:04:39 transcurrido, ~0:02:35 restante
+E8-MAML seed 2 | 46000/70000 | train pre 3.0856 post 0.5473 | validation pre 2.9976 post 0.3749 | 6.20 ms/it | 0:04:45 transcurrido, ~0:02:29 restante
+E8-MAML seed 2 | 47000/70000 | train pre 2.9919 post 0.5177 | validation pre 3.0508 post 0.3831 | 6.20 ms/it | 0:04:51 transcurrido, ~0:02:22 restante
+E8-MAML seed 2 | 48000/70000 | train pre 2.9642 post 0.4995 | validation pre 3.0043 post 0.3835 | 6.20 ms/it | 0:04:58 transcurrido, ~0:02:16 restante
+E8-MAML seed 2 | 49000/70000 | train pre 3.0625 post 0.5198 | validation pre 2.9817 post 0.3806 | 6.20 ms/it | 0:05:04 transcurrido, ~0:02:10 restante
+E8-MAML seed 2 | 50000/70000 | train pre 3.0180 post 0.5208 | validation pre 3.1268 post 0.4039 | 6.21 ms/it | 0:05:10 transcurrido, ~0:02:04 restante
+E8-MAML seed 2 | 51000/70000 | train pre 2.9404 post 0.5257 | validation pre 2.9031 post 0.4130 | 6.21 ms/it | 0:05:16 transcurrido, ~0:01:58 restante
+E8-MAML seed 2 | 52000/70000 | train pre 3.0960 post 0.5192 | validation pre 2.9814 post 0.4011 | 6.21 ms/it | 0:05:23 transcurrido, ~0:01:51 restante
+E8-MAML seed 2 | 53000/70000 | train pre 3.0665 post 0.5114 | validation pre 3.0026 post 0.3916 | 6.21 ms/it | 0:05:29 transcurrido, ~0:01:45 restante
+E8-MAML seed 2 | 54000/70000 | train pre 3.1421 post 0.5244 | validation pre 2.9760 post 0.3698 | 6.21 ms/it | 0:05:35 transcurrido, ~0:01:39 restante
+E8-MAML seed 2 | 55000/70000 | train pre 3.0043 post 0.4995 | validation pre 3.1433 post 0.3752 | 6.21 ms/it | 0:05:41 transcurrido, ~0:01:33 restante
+E8-MAML seed 2 | 56000/70000 | train pre 3.1147 post 0.5016 | validation pre 2.9517 post 0.3395 | 6.21 ms/it | 0:05:47 transcurrido, ~0:01:26 restante
+E8-MAML seed 2 | 57000/70000 | train pre 2.9879 post 0.5022 | validation pre 2.9785 post 0.3726 | 6.21 ms/it | 0:05:54 transcurrido, ~0:01:20 restante
+E8-MAML seed 2 | 58000/70000 | train pre 3.1137 post 0.5183 | validation pre 2.9467 post 0.3615 | 6.21 ms/it | 0:06:00 transcurrido, ~0:01:14 restante
+E8-MAML seed 2 | 59000/70000 | train pre 3.0534 post 0.4792 | validation pre 3.0205 post 0.3550 | 6.21 ms/it | 0:06:06 transcurrido, ~0:01:08 restante
+E8-MAML seed 2 | 60000/70000 | train pre 3.0360 post 0.4883 | validation pre 2.9991 post 0.3770 | 6.20 ms/it | 0:06:12 transcurrido, ~0:01:02 restante
+E8-MAML seed 2 | 61000/70000 | train pre 3.0969 post 0.4917 | validation pre 3.3367 post 0.3903 | 6.21 ms/it | 0:06:18 transcurrido, ~0:00:55 restante
+E8-MAML seed 2 | 62000/70000 | train pre 2.9998 post 0.4724 | validation pre 3.0342 post 0.3336 | 6.20 ms/it | 0:06:24 transcurrido, ~0:00:49 restante
+E8-MAML seed 2 | 63000/70000 | train pre 3.1040 post 0.4633 | validation pre 2.9655 post 0.3330 | 6.20 ms/it | 0:06:31 transcurrido, ~0:00:43 restante
+E8-MAML seed 2 | 64000/70000 | train pre 2.9693 post 0.4661 | validation pre 3.0415 post 0.3219 | 6.21 ms/it | 0:06:37 transcurrido, ~0:00:37 restante
+E8-MAML seed 2 | 65000/70000 | train pre 3.1267 post 0.4891 | validation pre 3.1029 post 0.3338 | 6.21 ms/it | 0:06:43 transcurrido, ~0:00:31 restante
+E8-MAML seed 2 | 66000/70000 | train pre 3.0591 post 0.4727 | validation pre 3.1005 post 0.3619 | 6.21 ms/it | 0:06:50 transcurrido, ~0:00:24 restante
+E8-MAML seed 2 | 67000/70000 | train pre 2.9187 post 0.4720 | validation pre 2.9561 post 0.3737 | 6.21 ms/it | 0:06:56 transcurrido, ~0:00:18 restante
+E8-MAML seed 2 | 68000/70000 | train pre 3.0463 post 0.4718 | validation pre 3.0576 post 0.3746 | 6.21 ms/it | 0:07:02 transcurrido, ~0:00:12 restante
+E8-MAML seed 2 | 69000/70000 | train pre 3.0661 post 0.4589 | validation pre 3.1105 post 0.3614 | 6.21 ms/it | 0:07:08 transcurrido, ~0:00:06 restante
+E8-MAML seed 2 | 70000/70000 | train pre 2.9901 post 0.4325 | validation pre 3.0480 post 0.3666 | 6.21 ms/it | 0:07:14 transcurrido, ~0:00:00 restante
+Evaluando el último modelo...
+Evaluación de E8-MAML seed 2:
+[oficial] K = 5: media paso 1/5/10 = 0.7223/0.3630/0.3298 | mediana = 0.3807/0.1622/0.1426 | tareas con subida > 10% 251/600, rebote > 2x 36, no finitas 0
+   rebote: tarea 44, A = 2.313, fase = 1.179, MSE por paso [0.934, 0.043, 0.078, 0.281, 0.057, 0.54, 0.074, 0.407, 0.158, 0.193, 0.186]
+   rebote: tarea 320, A = 2.758, fase = 1.680, MSE por paso [0.41, 0.121, 0.152, 0.089, 0.23, 0.173, 0.456, 0.431, 0.89, 1.047, 0.883]
+   rebote: tarea 521, A = 1.772, fase = 1.590, MSE por paso [0.093, 0.048, 0.152, 0.142, 0.389, 0.191, 0.262, 0.158, 0.081, 0.062, 0.03]
+   rebote: tarea 82, A = 1.991, fase = 1.796, MSE por paso [0.11, 0.02, 0.154, 0.018, 0.089, 0.053, 0.064, 0.07, 0.064, 0.069, 0.065]
+   rebote: tarea 117, A = 3.066, fase = 3.111, MSE por paso [5.638, 0.031, 0.078, 0.113, 0.143, 0.167, 0.181, 0.193, 0.2, 0.207, 0.212]
+[oficial] K = 10: media paso 1/5/10 = 0.4714/0.1567/0.1215 | mediana = 0.2991/0.0940/0.0733 | tareas con subida > 10% 127/600, rebote > 2x 7, no finitas 0
+   rebote: tarea 520, A = 1.614, fase = 0.785, MSE por paso [1.263, 0.01, 0.058, 0.037, 0.041, 0.04, 0.041, 0.042, 0.042, 0.043, 0.044]
+   rebote: tarea 322, A = 1.492, fase = 1.723, MSE por paso [0.033, 0.027, 0.026, 0.028, 0.035, 0.051, 0.069, 0.115, 0.126, 0.128, 0.132]
+   rebote: tarea 466, A = 1.741, fase = 1.955, MSE por paso [0.074, 0.055, 0.141, 0.05, 0.135, 0.043, 0.123, 0.033, 0.094, 0.025, 0.074]
+   rebote: tarea 301, A = 1.333, fase = 1.492, MSE por paso [0.104, 0.05, 0.067, 0.098, 0.128, 0.12, 0.095, 0.05, 0.041, 0.038, 0.036]
+   rebote: tarea 54, A = 1.716, fase = 2.146, MSE por paso [0.254, 0.103, 0.118, 0.174, 0.246, 0.164, 0.091, 0.14, 0.114, 0.135, 0.128]
+[oficial] K = 20: media paso 1/5/10 = 0.3311/0.0929/0.0666 | mediana = 0.2382/0.0677/0.0499 | tareas con subida > 10% 38/600, rebote > 2x 2, no finitas 0
+   rebote: tarea 574, A = 1.355, fase = 0.573, MSE por paso [1.385, 0.023, 0.081, 0.031, 0.043, 0.037, 0.037, 0.036, 0.035, 0.034, 0.033]
+   rebote: tarea 418, A = 1.993, fase = 2.181, MSE por paso [0.505, 0.014, 0.031, 0.008, 0.017, 0.007, 0.011, 0.007, 0.009, 0.007, 0.008]
+[grilla] K = 5: media paso 1/5/10 = 0.7039/0.3659/0.3264 | mediana = 0.4815/0.2105/0.1851 | tareas con subida > 10% 259/1000, rebote > 2x 26, no finitas 0
+   rebote: tarea 643, A = 1.666, fase = 1.640, MSE por paso [0.056, 0.07, 0.102, 0.441, 0.545, 0.345, 0.171, 0.119, 0.088, 0.115, 0.096]
+   rebote: tarea 117, A = 1.814, fase = 1.916, MSE por paso [0.134, 0.097, 0.13, 0.088, 0.36, 0.388, 0.754, 0.029, 0.027, 0.025, 0.026]
+   rebote: tarea 200, A = 1.971, fase = 1.368, MSE por paso [0.272, 0.153, 0.693, 0.575, 1.102, 0.292, 0.276, 0.097, 0.107, 0.107, 0.109]
+   rebote: tarea 185, A = 2.298, fase = 1.258, MSE por paso [0.609, 0.442, 1.09, 0.463, 2.614, 0.226, 0.136, 0.111, 0.109, 0.111, 0.111]
+   rebote: tarea 432, A = 1.891, fase = 1.370, MSE por paso [0.246, 0.221, 0.453, 0.36, 0.702, 0.607, 1.071, 1.208, 0.177, 0.107, 0.105]
+[grilla] K = 10: media paso 1/5/10 = 0.4326/0.1553/0.1259 | mediana = 0.2954/0.0980/0.0802 | tareas con subida > 10% 112/1000, rebote > 2x 4, no finitas 0
+   rebote: tarea 117, A = 1.814, fase = 1.916, MSE por paso [0.134, 0.077, 0.108, 0.067, 0.292, 0.345, 0.333, 0.065, 0.034, 0.032, 0.031]
+   rebote: tarea 185, A = 2.298, fase = 1.258, MSE por paso [0.609, 0.198, 0.351, 0.38, 0.623, 0.108, 0.26, 0.178, 0.28, 0.057, 0.126]
+   rebote: tarea 179, A = 2.431, fase = 1.593, MSE por paso [0.308, 0.15, 0.112, 0.387, 0.187, 0.168, 0.059, 0.092, 0.063, 0.077, 0.07]
+   rebote: tarea 731, A = 2.610, fase = 1.623, MSE por paso [0.431, 0.238, 0.251, 0.566, 0.363, 0.215, 0.102, 0.091, 0.073, 0.087, 0.073]
+[grilla] K = 20: media paso 1/5/10 = 0.3156/0.0922/0.0677 | mediana = 0.2222/0.0682/0.0521 | tareas con subida > 10% 34/1000, rebote > 2x 1, no finitas 0
+   rebote: tarea 193, A = 1.900, fase = 1.981, MSE por paso [0.207, 0.116, 0.167, 0.239, 0.084, 0.069, 0.031, 0.026, 0.019, 0.021, 0.018]

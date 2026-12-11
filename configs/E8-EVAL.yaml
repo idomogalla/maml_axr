@@ -1,0 +1,19 @@
+# Experiment E8 — alpha de entrenamiento 0.01 (paper) contra 0.001 (comando del código).
+# Todo es [NUESTRO]: la tabla 2 x 2
+# (alpha_train x alpha_test) recalcula las 4 celdas desde los model.pt["last"] de S1-* y E8-*.
+spec: E8-EVAL
+methods: [MAML, FOMAML]
+train_specs:                          # método -> {alpha_train: spec entrenada}
+  MAML: {0.01: S1-MAML, 0.001: E8-MAML}       # 0.01 [PAPER Sección 5.1]; 0.001 [CÓDIGO main.py:4, 52]
+  FOMAML: {0.01: S1-FOMAML, 0.001: E8-FOMAML} # FOMAML en sinusoides es nivel 3 (main.py:60)
+test_alphas: [0.01, 0.001]            # se evalúan los dos en los 4 modelos
+ks: [5, 10, 20]                       # [PAPER Sección 5.1]
+steps: 10                             # pasos 0..10 (Tabla 2)
+grid_tasks: 1000                      # protocolo grilla: sample_tasks(task, 1000, 20, seed 1234)
+grid_points: 100                      # 100 x equiespaciados en [-5, 5]
+grid_seed: 1234                       # evaluation.seed de S1
+official_tasks: 600                   # main.py test(), NUM_TEST_POINTS, np.random.seed(1)
+diverge_mse: 100.0                    # DIVERGE_MSE de S1 (pasos 1-10)
+seeds: [0, 1, 2]                      # semillas PyTorch
+corridas: [0, 1, 2]                   # corridas del código de los autores (TF1, sin semilla)
+smoke: {tasks: 20, seeds: [0], corridas: [0]}

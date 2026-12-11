@@ -1,0 +1,26 @@
+# Experiment E7 — puntos en una mitad. Solo evaluación, no reentrena.
+# Todo es [NUESTRO] salvo lo que viene de S1.
+spec: E7-MITAD
+specs: [S1-MAML, S1-FOMAML, S1-PRE]   # modelos "last" de results/01_sinusoides/; S1-ORACLE queda afuera
+seeds: [0, 1, 2]                      # semillas PyTorch y corridas 0-2 del código de los autores (TF1)
+ks: [5, 10]                           # soportes anidados x[:, :K]
+steps: 10                             # pasos 0..10 con los mismos K puntos (Sección 5.1)
+summary_steps: [0, 1, 5, 10]
+ratio_steps: [1, 5, 10]               # cociente pareado "sin puntos / todo" y "con puntos / todo" (misma mitad)
+pair_steps: [0, 1, 5, 10]             # diferencias pareadas (paso 0 solo como referencia en .csv / JSON)
+pairs: [[S1-MAML, S1-PRE], [S1-MAML, S1-FOMAML]]
+overfit_steps: [1, 10]
+# alpha de test: el de configs/S1-*.yaml (evaluation.alpha_by_k)
+tasks:
+  count: 1000
+  base_points: 20                     # como _evaluate_grid (max K de S1 = 20): mismo flujo del generador
+  seed: 1234                          # evaluation.seed de S1
+half_points: 10                       # una sola tirada de 10 puntos por tarea y condición de mitad
+half_seed: 2018                       # HALF_SEED: primero derecha, después izquierda
+grid: [-5.0, 5.0, 100]                # 50 puntos < 0 y 50 > 0 (ninguno en 0)
+conditions:                           # rango de los puntos de soporte
+  derecha: [0.0, 5.0]
+  izquierda: [-5.0, 0.0]
+  todo: [-5.0, 5.0]                   # los mismos tasks.x de la grilla de S1
+diverge_mse: 100.0                    # DIVERGE_MSE de S1 (pasos 1-10), umbral fijo
+smoke_tasks: 20

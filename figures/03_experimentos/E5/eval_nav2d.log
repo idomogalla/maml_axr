@@ -1,0 +1,955 @@
+$ scripts/eval_e5_alpha.py --dominio nav2d --device cuda
+# 2026-12-05T21:06:17.824513+00:00
+E5-ALPHA nav2d | device cuda | smoke=False
+E9-N2-100IT         s0 mitad_a0.025 (best  ) ret -40.01 / -31.46 / -27.54 / -23.72 / -19.97 | llega 0.02 / 0.059 / 0.085 / 0.13 / 0.16 | 0.78 s
+E9-N2-100IT         s0 fijo_a0.025  (best  ) ret -40.01 / -31.46 / -23.7 / -16.38 / -9.734 | llega 0.02 / 0.059 / 0.13 / 0.21 / 0.41 | 0.47 s
+E9-N2-100IT         s0 mitad_a0.05  (best  ) ret -40.01 / -23.17 / -16.16 / -9.683 / -5.72 | llega 0.02 / 0.16 / 0.24 / 0.42 / 0.64 | 0.43 s
+E9-N2-100IT         s0 fijo_a0.05   (best  ) ret -40.01 / -23.17 / -9.607 / -3.858 / -3.495 | llega 0.02 / 0.16 / 0.44 / 0.8 / 0.83 | 0.47 s
+E9-N2-100IT         s0 mitad_a0.1   (best  ) ret -40.01 / -11.37 / -4.032 / -3.216 / -3.647 | llega 0.02 / 0.32 / 0.77 / 0.85 / 0.8 | 0.47 s
+E9-N2-100IT         s0 fijo_a0.1    (best  ) ret -40.01 / -11.37 / -11.91 / -10.45 / -10.02 | llega 0.02 / 0.32 / 0.3 / 0.37 / 0.39 | 0.44 s
+E9-N2-100IT         s0 mitad_a0.2   (best  ) ret -40.01 / -29.38 / -11.12 / -8.168 / -8.779 | llega 0.02 / 0.031 / 0.31 / 0.47 / 0.48 | 0.45 s
+E9-N2-100IT         s0 fijo_a0.2    (best  ) ret -40.01 / -29.38 / -31.75 / -25.05 / -26.84 | llega 0.02 / 0.031 / 0.0069 / 0.061 / 0.05 | 0.42 s
+E9-N2-100IT         s0 mitad_a0.5   (best  ) ret -40.01 / -221 / -35.96 / -30.66 / -29.67 | llega 0.02 / 0 / 0.024 / 0.047 / 0.028 | 0.46 s
+E9-N2-100IT         s0 fijo_a0.5    (best  ) ret -40.01 / -221 / -25.49 / -81 / -34.75 | llega 0.02 / 0 / 0.092 / 0.013 / 0.08 | 0.48 s
+E9-N2-100IT         s0 mitad_a1     (best  ) ret -40.01 / -568.7 / -559.5 / -527.9 / -442.1 | llega 0.02 / 0 / 0 / 0 / 0.014 | 0.49 s
+E9-N2-100IT         s0 fijo_a1      (best  ) ret -40.01 / -568.7 / -571.6 / -519.8 / -430 | llega 0.02 / 0 / 0.00063 / 0 / 0 | 0.48 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E9-N2-100IT         s1 mitad_a0.025 (best  ) ret -40.53 / -31.78 / -27.77 / -23.85 / -20.09 | llega 0.0013 / 0.049 / 0.076 / 0.11 / 0.15 | 0.47 s
+E9-N2-100IT         s1 fijo_a0.025  (best  ) ret -40.53 / -31.78 / -23.75 / -16.21 / -9.724 | llega 0.0013 / 0.049 / 0.13 / 0.24 / 0.42 | 0.44 s
+E9-N2-100IT         s1 mitad_a0.05  (best  ) ret -40.53 / -23.49 / -16.5 / -10.03 / -4.938 | llega 0.0013 / 0.15 / 0.21 / 0.38 / 0.68 | 0.44 s
+E9-N2-100IT         s1 fijo_a0.05   (best  ) ret -40.53 / -23.49 / -9.856 / -3.119 / -3.774 | llega 0.0013 / 0.15 / 0.42 / 0.85 / 0.79 | 0.45 s
+E9-N2-100IT         s1 mitad_a0.1   (best  ) ret -40.53 / -12.25 / -3.729 / -3.156 / -2.998 | llega 0.0013 / 0.26 / 0.8 / 0.85 / 0.86 | 0.46 s
+E9-N2-100IT         s1 fijo_a0.1    (best  ) ret -40.53 / -12.25 / -13.8 / -11.91 / -13.85 | llega 0.0013 / 0.26 / 0.23 / 0.23 / 0.26 | 0.47 s
+E9-N2-100IT         s1 mitad_a0.2   (best  ) ret -40.53 / -31.62 / -12.37 / -10.84 / -11.41 | llega 0.0013 / 0.013 / 0.24 / 0.4 / 0.29 | 0.44 s
+E9-N2-100IT         s1 fijo_a0.2    (best  ) ret -40.53 / -31.62 / -33.01 / -26.92 / -30.8 | llega 0.0013 / 0.013 / 0.0075 / 0.03 / 0.0081 | 0.45 s
+E9-N2-100IT         s1 mitad_a0.5   (best  ) ret -40.53 / -235.3 / -36.19 / -32.6 / -30.18 | llega 0.0013 / 0 / 0.0081 / 0.046 / 0.017 | 0.44 s
+E9-N2-100IT         s1 fijo_a0.5    (best  ) ret -40.53 / -235.3 / -25.76 / -84.75 / -39.8 | llega 0.0013 / 0 / 0.12 / 0.0094 / 0.059 | 0.48 s
+E9-N2-100IT         s1 mitad_a1     (best  ) ret -40.53 / -583.2 / -579.9 / -539.4 / -478.9 | llega 0.0013 / 0 / 0 / 0 / 0 | 0.46 s
+E9-N2-100IT         s1 fijo_a1      (best  ) ret -40.53 / -583.2 / -599.8 / -518.1 / -435.3 | llega 0.0013 / 0 / 0 / 0 / 0.0056 | 0.48 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E9-N2-100IT         s2 mitad_a0.025 (best  ) ret -40.35 / -31.92 / -28.18 / -24.3 / -20.67 | llega 0.0075 / 0.049 / 0.075 / 0.12 / 0.15 | 0.49 s
+E9-N2-100IT         s2 fijo_a0.025  (best  ) ret -40.35 / -31.92 / -24.44 / -17.22 / -10.74 | llega 0.0075 / 0.049 / 0.11 / 0.19 / 0.35 | 0.44 s
+E9-N2-100IT         s2 mitad_a0.05  (best  ) ret -40.35 / -23.74 / -17.09 / -10.58 / -6.263 | llega 0.0075 / 0.15 / 0.2 / 0.36 / 0.59 | 0.44 s
+E9-N2-100IT         s2 fijo_a0.05   (best  ) ret -40.35 / -23.74 / -10.58 / -3.733 / -3.414 | llega 0.0075 / 0.15 / 0.38 / 0.8 / 0.83 | 0.49 s
+E9-N2-100IT         s2 mitad_a0.1   (best  ) ret -40.35 / -12.02 / -4.169 / -3.1 / -3.549 | llega 0.0075 / 0.27 / 0.76 / 0.86 / 0.81 | 0.46 s
+E9-N2-100IT         s2 fijo_a0.1    (best  ) ret -40.35 / -12.02 / -10.44 / -9.378 / -9.229 | llega 0.0075 / 0.27 / 0.42 / 0.41 / 0.42 | 0.45 s
+E9-N2-100IT         s2 mitad_a0.2   (best  ) ret -40.35 / -28.27 / -11.51 / -9.05 / -8.345 | llega 0.0075 / 0.031 / 0.29 / 0.5 / 0.49 | 0.43 s
+E9-N2-100IT         s2 fijo_a0.2    (best  ) ret -40.35 / -28.27 / -31.57 / -24.9 / -29.99 | llega 0.0075 / 0.031 / 0.029 / 0.03 / 0.034 | 0.47 s
+E9-N2-100IT         s2 mitad_a0.5   (best  ) ret -40.35 / -190.5 / -35.99 / -29.42 / -31.69 | llega 0.0075 / 0 / 0.037 / 0.012 / 0.014 | 0.44 s
+E9-N2-100IT         s2 fijo_a0.5    (best  ) ret -40.35 / -190.5 / -25.79 / -82.74 / -33.71 | llega 0.0075 / 0 / 0.041 / 0 / 0.024 | 0.46 s
+E9-N2-100IT         s2 mitad_a1     (best  ) ret -40.35 / -568.7 / -555.3 / -504.6 / -412.7 | llega 0.0075 / 0 / 0.0019 / 0.0013 / 0 | 0.44 s
+E9-N2-100IT         s2 fijo_a1      (best  ) ret -40.35 / -568.7 / -567.7 / -501 / -410.7 | llega 0.0075 / 0 / 0.0069 / 0 / 0.0019 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E9-N2-COD           s0 mitad_a0.025 (last  ) ret -40.18 / -38.37 / -37.47 / -36.6 / -35.66 | llega 0.01 / 0.013 / 0.011 / 0.014 / 0.014 | 0.47 s
+E9-N2-COD           s0 fijo_a0.025  (last  ) ret -40.18 / -38.37 / -36.58 / -34.78 / -32.99 | llega 0.01 / 0.013 / 0.014 / 0.022 / 0.022 | 0.45 s
+E9-N2-COD           s0 mitad_a0.05  (last  ) ret -40.18 / -36.56 / -34.77 / -33 / -31.22 | llega 0.01 / 0.014 / 0.017 / 0.023 / 0.026 | 0.44 s
+E9-N2-COD           s0 fijo_a0.05   (last  ) ret -40.18 / -36.56 / -33.02 / -29.43 / -25.96 | llega 0.01 / 0.014 / 0.019 / 0.035 / 0.058 | 0.44 s
+E9-N2-COD           s0 mitad_a0.1   (last  ) ret -40.18 / -32.92 / -29.43 / -26.01 / -22.65 | llega 0.01 / 0.028 / 0.034 / 0.057 / 0.084 | 0.45 s
+E9-N2-COD           s0 fijo_a0.1    (last  ) ret -40.18 / -32.92 / -25.8 / -19.14 / -12.88 | llega 0.01 / 0.028 / 0.069 / 0.14 / 0.26 | 0.49 s
+E9-N2-COD           s0 mitad_a0.2   (last  ) ret -40.18 / -25.64 / -19.14 / -12.55 / -7.593 | llega 0.01 / 0.087 / 0.14 / 0.27 / 0.47 | 0.46 s
+E9-N2-COD           s0 fijo_a0.2    (last  ) ret -40.18 / -25.64 / -12.49 / -4.579 / -3.215 | llega 0.01 / 0.087 / 0.29 / 0.61 / 0.72 | 0.44 s
+E9-N2-COD           s0 mitad_a0.5   (last  ) ret -40.18 / -9.638 / -3.949 / -4.064 / -4.112 | llega 0.01 / 0.36 / 0.63 / 0.64 / 0.62 | 0.47 s
+E9-N2-COD           s0 fijo_a0.5    (last  ) ret -40.18 / -9.638 / -15.85 / -13.39 / -14.98 | llega 0.01 / 0.36 / 0.22 / 0.23 / 0.21 | 0.50 s
+E9-N2-COD           s0 mitad_a1     (last  ) ret -40.18 / -39.6 / -11.62 / -10.17 / -11.49 | llega 0.01 / 0.016 / 0.3 / 0.34 / 0.28 | 0.46 s
+E9-N2-COD           s0 fijo_a1      (last  ) ret -40.18 / -39.6 / -24.24 / -46.74 / -28.86 | llega 0.01 / 0.016 / 0.033 / 0.031 / 0.046 | 0.41 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E9-N2-COD           s1 mitad_a0.025 (last  ) ret -40.55 / -38.71 / -37.78 / -36.87 / -35.92 | llega 0.005 / 0.0031 / 0.0063 / 0.0063 / 0.0063 | 0.47 s
+E9-N2-COD           s1 fijo_a0.025  (last  ) ret -40.55 / -38.71 / -36.87 / -35.05 / -33.17 | llega 0.005 / 0.0031 / 0.0069 / 0.0081 / 0.016 | 0.46 s
+E9-N2-COD           s1 mitad_a0.05  (last  ) ret -40.55 / -36.86 / -35 / -33.22 / -31.3 | llega 0.005 / 0.0044 / 0.01 / 0.012 / 0.017 | 0.45 s
+E9-N2-COD           s1 fijo_a0.05   (last  ) ret -40.55 / -36.86 / -33.18 / -29.56 / -25.97 | llega 0.005 / 0.0044 / 0.012 / 0.026 / 0.046 | 0.42 s
+E9-N2-COD           s1 mitad_a0.1   (last  ) ret -40.55 / -33.14 / -29.57 / -25.99 / -22.49 | llega 0.005 / 0.017 / 0.022 / 0.044 / 0.079 | 0.49 s
+E9-N2-COD           s1 fijo_a0.1    (last  ) ret -40.55 / -33.14 / -25.97 / -18.98 / -12.92 | llega 0.005 / 0.017 / 0.049 / 0.14 / 0.24 | 0.44 s
+E9-N2-COD           s1 mitad_a0.2   (last  ) ret -40.55 / -25.68 / -18.85 / -12.7 / -7.413 | llega 0.005 / 0.068 / 0.15 / 0.27 / 0.42 | 0.43 s
+E9-N2-COD           s1 fijo_a0.2    (last  ) ret -40.55 / -25.68 / -12.3 / -3.647 / -3.063 | llega 0.005 / 0.068 / 0.3 / 0.67 / 0.7 | 0.48 s
+E9-N2-COD           s1 mitad_a0.5   (last  ) ret -40.55 / -9.291 / -3.914 / -3.597 / -3.876 | llega 0.005 / 0.35 / 0.64 / 0.66 / 0.64 | 0.45 s
+E9-N2-COD           s1 fijo_a0.5    (last  ) ret -40.55 / -9.291 / -13.49 / -10.97 / -15.24 | llega 0.005 / 0.35 / 0.25 / 0.27 / 0.21 | 0.47 s
+E9-N2-COD           s1 mitad_a1     (last  ) ret -40.55 / -35.45 / -12.27 / -10.97 / -12.45 | llega 0.005 / 0.013 / 0.29 / 0.33 / 0.23 | 0.45 s
+E9-N2-COD           s1 fijo_a1      (last  ) ret -40.55 / -35.45 / -27.13 / -50.96 / -27.98 | llega 0.005 / 0.013 / 0.011 / 0.011 / 0.05 | 0.43 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E9-N2-COD           s2 mitad_a0.025 (last  ) ret -40.18 / -38.32 / -37.4 / -36.53 / -35.62 | llega 0.013 / 0.016 / 0.025 / 0.021 / 0.024 | 0.45 s
+E9-N2-COD           s2 fijo_a0.025  (last  ) ret -40.18 / -38.32 / -36.52 / -34.72 / -32.98 | llega 0.013 / 0.016 / 0.025 / 0.029 / 0.035 | 0.44 s
+E9-N2-COD           s2 mitad_a0.05  (last  ) ret -40.18 / -36.5 / -34.68 / -32.91 / -31.24 | llega 0.013 / 0.018 / 0.031 / 0.036 / 0.037 | 0.46 s
+E9-N2-COD           s2 fijo_a0.05   (last  ) ret -40.18 / -36.5 / -32.88 / -29.46 / -26.16 | llega 0.013 / 0.018 / 0.038 / 0.059 / 0.075 | 0.45 s
+E9-N2-COD           s2 mitad_a0.1   (last  ) ret -40.18 / -32.78 / -29.5 / -26.1 / -22.77 | llega 0.013 / 0.041 / 0.045 / 0.076 / 0.1 | 0.44 s
+E9-N2-COD           s2 fijo_a0.1    (last  ) ret -40.18 / -32.78 / -26.04 / -19.57 / -13.16 | llega 0.013 / 0.041 / 0.081 / 0.14 / 0.26 | 0.46 s
+E9-N2-COD           s2 mitad_a0.2   (last  ) ret -40.18 / -25.4 / -19.27 / -13.7 / -8.061 | llega 0.013 / 0.12 / 0.15 / 0.2 / 0.4 | 0.44 s
+E9-N2-COD           s2 fijo_a0.2    (last  ) ret -40.18 / -25.4 / -13.05 / -4.095 / -3.213 | llega 0.013 / 0.12 / 0.27 / 0.61 / 0.68 | 0.44 s
+E9-N2-COD           s2 mitad_a0.5   (last  ) ret -40.18 / -10.46 / -3.538 / -3.555 / -3.578 | llega 0.013 / 0.28 / 0.68 / 0.66 / 0.67 | 0.48 s
+E9-N2-COD           s2 fijo_a0.5    (last  ) ret -40.18 / -10.46 / -12.44 / -11.24 / -11.1 | llega 0.013 / 0.28 / 0.3 / 0.26 / 0.3 | 0.45 s
+E9-N2-COD           s2 mitad_a1     (last  ) ret -40.18 / -38.39 / -12.33 / -10.74 / -9.444 | llega 0.013 / 0.013 / 0.29 / 0.33 / 0.34 | 0.47 s
+E9-N2-COD           s2 fijo_a1      (last  ) ret -40.18 / -38.39 / -21.41 / -36.55 / -29.93 | llega 0.013 / 0.013 / 0.11 / 0.068 / 0.066 | 0.43 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-MAML             s0 mitad_a0.025 (best  ) ret -39.95 / -30.36 / -25.78 / -21.1 / -16.83 | llega 0 / 0.05 / 0.071 / 0.14 / 0.2 | 0.48 s
+N2-MAML             s0 fijo_a0.025  (best  ) ret -39.95 / -30.36 / -21.41 / -13.14 / -6.633 | llega 0 / 0.05 / 0.11 / 0.25 / 0.43 | 0.45 s
+N2-MAML             s0 mitad_a0.05  (best  ) ret -39.95 / -21.72 / -13.21 / -6.918 / -3.201 | llega 0 / 0.073 / 0.26 / 0.4 / 0.73 | 0.46 s
+N2-MAML             s0 fijo_a0.05   (best  ) ret -39.95 / -21.72 / -9.092 / -9.1 / -8.354 | llega 0 / 0.073 / 0.23 / 0.28 / 0.23 | 0.45 s
+N2-MAML             s0 mitad_a0.1   (best  ) ret -39.95 / -10.86 / -9.199 / -8.608 / -11.22 | llega 0 / 0.22 / 0.25 / 0.26 / 0.11 | 0.45 s
+N2-MAML             s0 fijo_a0.1    (best  ) ret -39.95 / -10.86 / -31.14 / -14.96 / -24.29 | llega 0 / 0.22 / 0.029 / 0.1 / 0.031 | 0.49 s
+N2-MAML             s0 mitad_a0.2   (best  ) ret -39.95 / -41.16 / -13.82 / -20.9 / -18.75 | llega 0 / 0.018 / 0.17 / 0.1 / 0.037 | 0.43 s
+N2-MAML             s0 fijo_a0.2    (best  ) ret -39.95 / -41.16 / -28.83 / -41.69 / -32.28 | llega 0 / 0.018 / 0.025 / 0.0013 / 0.0087 | 0.46 s
+N2-MAML             s0 mitad_a0.5   (best  ) ret -39.95 / -448.9 / -156.1 / -106 / -81.36 | llega 0 / 0 / 0.00063 / 0.026 / 0.0013 | 0.47 s
+N2-MAML             s0 fijo_a0.5    (best  ) ret -39.95 / -448.9 / -168 / -283.1 / -177.7 | llega 0 / 0 / 0.026 / 0 / 0 | 0.48 s
+N2-MAML             s0 mitad_a1     (best  ) ret -39.95 / -612.6 / -583.7 / -565.6 / -501.5 | llega 0 / 0 / 0 / 0 / 0 | 0.43 s
+N2-MAML             s0 fijo_a1      (best  ) ret -39.95 / -612.6 / -580.7 / -624 / -598.2 | llega 0 / 0 / 0 / 0 / 0 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-MAML             s1 mitad_a0.025 (best  ) ret -40 / -30.05 / -25.38 / -20.75 / -16.31 | llega 0 / 0.053 / 0.083 / 0.14 / 0.22 | 0.44 s
+N2-MAML             s1 fijo_a0.025  (best  ) ret -40 / -30.05 / -20.91 / -12.65 / -5.435 | llega 0 / 0.053 / 0.14 / 0.25 / 0.59 | 0.46 s
+N2-MAML             s1 mitad_a0.05  (best  ) ret -40 / -21.05 / -12.65 / -5.276 / -3.218 | llega 0 / 0.12 / 0.27 / 0.62 / 0.76 | 0.48 s
+N2-MAML             s1 fijo_a0.05   (best  ) ret -40 / -21.05 / -7.259 / -8.849 / -7.168 | llega 0 / 0.12 / 0.45 / 0.26 / 0.37 | 0.47 s
+N2-MAML             s1 mitad_a0.1   (best  ) ret -40 / -10.12 / -8.369 / -8.615 / -8.249 | llega 0 / 0.32 / 0.36 / 0.22 / 0.31 | 0.45 s
+N2-MAML             s1 fijo_a0.1    (best  ) ret -40 / -10.12 / -25.66 / -17.58 / -21.86 | llega 0 / 0.32 / 0.034 / 0.028 / 0.00063 | 0.44 s
+N2-MAML             s1 mitad_a0.2   (best  ) ret -40 / -43.85 / -12.45 / -18.76 / -19.67 | llega 0 / 0.013 / 0.26 / 0.048 / 0.028 | 0.44 s
+N2-MAML             s1 fijo_a0.2    (best  ) ret -40 / -43.85 / -28.83 / -38.99 / -29.32 | llega 0 / 0.013 / 0.019 / 0.005 / 0.0019 | 0.46 s
+N2-MAML             s1 mitad_a0.5   (best  ) ret -40 / -421.3 / -134.6 / -78.21 / -83.84 | llega 0 / 0 / 0.005 / 0.005 / 0.0081 | 0.43 s
+N2-MAML             s1 fijo_a0.5    (best  ) ret -40 / -421.3 / -128.4 / -185 / -127.4 | llega 0 / 0 / 0.025 / 0.021 / 0.0063 | 0.46 s
+N2-MAML             s1 mitad_a1     (best  ) ret -40 / -613.7 / -602 / -553.5 / -504.7 | llega 0 / 0 / 0 / 0 / 0 | 0.45 s
+N2-MAML             s1 fijo_a1      (best  ) ret -40 / -613.7 / -605.6 / -579.2 / -586.9 | llega 0 / 0 / 0 / 0 / 0 | 0.45 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-MAML             s2 mitad_a0.025 (best  ) ret -40.35 / -31.92 / -28.18 / -24.3 / -20.67 | llega 0.0075 / 0.049 / 0.075 / 0.12 / 0.15 | 0.47 s
+N2-MAML             s2 fijo_a0.025  (best  ) ret -40.35 / -31.92 / -24.44 / -17.22 / -10.74 | llega 0.0075 / 0.049 / 0.11 / 0.19 / 0.35 | 0.49 s
+N2-MAML             s2 mitad_a0.05  (best  ) ret -40.35 / -23.74 / -17.09 / -10.58 / -6.263 | llega 0.0075 / 0.15 / 0.2 / 0.36 / 0.59 | 0.43 s
+N2-MAML             s2 fijo_a0.05   (best  ) ret -40.35 / -23.74 / -10.58 / -3.733 / -3.414 | llega 0.0075 / 0.15 / 0.38 / 0.8 / 0.83 | 0.45 s
+N2-MAML             s2 mitad_a0.1   (best  ) ret -40.35 / -12.02 / -4.169 / -3.1 / -3.549 | llega 0.0075 / 0.27 / 0.76 / 0.86 / 0.81 | 0.46 s
+N2-MAML             s2 fijo_a0.1    (best  ) ret -40.35 / -12.02 / -10.44 / -9.378 / -9.229 | llega 0.0075 / 0.27 / 0.42 / 0.41 / 0.42 | 0.47 s
+N2-MAML             s2 mitad_a0.2   (best  ) ret -40.35 / -28.27 / -11.51 / -9.05 / -8.345 | llega 0.0075 / 0.031 / 0.29 / 0.5 / 0.49 | 0.44 s
+N2-MAML             s2 fijo_a0.2    (best  ) ret -40.35 / -28.27 / -31.57 / -24.9 / -29.99 | llega 0.0075 / 0.031 / 0.029 / 0.03 / 0.034 | 0.45 s
+N2-MAML             s2 mitad_a0.5   (best  ) ret -40.35 / -190.5 / -35.99 / -29.42 / -31.69 | llega 0.0075 / 0 / 0.037 / 0.012 / 0.014 | 0.50 s
+N2-MAML             s2 fijo_a0.5    (best  ) ret -40.35 / -190.5 / -25.79 / -82.74 / -33.71 | llega 0.0075 / 0 / 0.041 / 0 / 0.024 | 0.45 s
+N2-MAML             s2 mitad_a1     (best  ) ret -40.35 / -568.7 / -555.3 / -504.6 / -412.7 | llega 0.0075 / 0 / 0.0019 / 0.0013 / 0 | 0.47 s
+N2-MAML             s2 fijo_a1      (best  ) ret -40.35 / -568.7 / -567.7 / -501 / -410.7 | llega 0.0075 / 0 / 0.0069 / 0 / 0.0019 | 0.46 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E1-N2-FOMAML-100IT  s0 mitad_a0.025 (best  ) ret -39.9 / -31.37 / -27.2 / -23.16 / -19.39 | llega 0.01 / 0.036 / 0.07 / 0.12 / 0.16 | 0.44 s
+E1-N2-FOMAML-100IT  s0 fijo_a0.025  (best  ) ret -39.9 / -31.37 / -22.95 / -15.52 / -8.992 | llega 0.01 / 0.036 / 0.15 / 0.24 / 0.44 | 0.46 s
+E1-N2-FOMAML-100IT  s0 mitad_a0.05  (best  ) ret -39.9 / -22.83 / -15.66 / -8.989 / -4.317 | llega 0.01 / 0.15 / 0.22 / 0.43 / 0.74 | 0.48 s
+E1-N2-FOMAML-100IT  s0 fijo_a0.05   (best  ) ret -39.9 / -22.83 / -8.942 / -3.33 / -3.145 | llega 0.01 / 0.15 / 0.46 / 0.81 / 0.84 | 0.44 s
+E1-N2-FOMAML-100IT  s0 mitad_a0.1   (best  ) ret -39.9 / -10.66 / -3.783 / -2.802 / -3.127 | llega 0.01 / 0.32 / 0.75 / 0.87 / 0.83 | 0.43 s
+E1-N2-FOMAML-100IT  s0 fijo_a0.1    (best  ) ret -39.9 / -10.66 / -13.96 / -12.71 / -13.19 | llega 0.01 / 0.32 / 0.28 / 0.24 / 0.23 | 0.45 s
+E1-N2-FOMAML-100IT  s0 mitad_a0.2   (best  ) ret -39.9 / -29.34 / -11.78 / -11.5 / -11.58 | llega 0.01 / 0.015 / 0.29 / 0.35 / 0.31 | 0.45 s
+E1-N2-FOMAML-100IT  s0 fijo_a0.2    (best  ) ret -39.9 / -29.34 / -33.12 / -23.05 / -27.82 | llega 0.01 / 0.015 / 0.014 / 0.073 / 0.022 | 0.45 s
+E1-N2-FOMAML-100IT  s0 mitad_a0.5   (best  ) ret -39.9 / -236.4 / -38.67 / -33.73 / -29.65 | llega 0.01 / 0 / 0.0087 / 0.0025 / 0.029 | 0.47 s
+E1-N2-FOMAML-100IT  s0 fijo_a0.5    (best  ) ret -39.9 / -236.4 / -24.5 / -87.12 / -35.53 | llega 0.01 / 0 / 0.11 / 0 / 0.04 | 0.43 s
+E1-N2-FOMAML-100IT  s0 mitad_a1     (best  ) ret -39.9 / -565.2 / -576 / -484.6 / -394 | llega 0.01 / 0 / 0 / 0 / 0.00063 | 0.43 s
+E1-N2-FOMAML-100IT  s0 fijo_a1      (best  ) ret -39.9 / -565.2 / -580.7 / -540.5 / -441.5 | llega 0.01 / 0 / 0 / 0 / 0 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E1-N2-FOMAML-100IT  s1 mitad_a0.025 (best  ) ret -40.05 / -31.63 / -27.61 / -23.66 / -19.94 | llega 0.0075 / 0.036 / 0.058 / 0.1 / 0.14 | 0.45 s
+E1-N2-FOMAML-100IT  s1 fijo_a0.025  (best  ) ret -40.05 / -31.63 / -23.46 / -16.09 / -9.724 | llega 0.0075 / 0.036 / 0.13 / 0.22 / 0.38 | 0.48 s
+E1-N2-FOMAML-100IT  s1 mitad_a0.05  (best  ) ret -40.05 / -23.29 / -16.09 / -9.474 / -4.578 | llega 0.0075 / 0.14 / 0.22 / 0.42 / 0.7 | 0.47 s
+E1-N2-FOMAML-100IT  s1 fijo_a0.05   (best  ) ret -40.05 / -23.29 / -9.311 / -3.436 / -3.429 | llega 0.0075 / 0.14 / 0.45 / 0.8 / 0.8 | 0.45 s
+E1-N2-FOMAML-100IT  s1 mitad_a0.1   (best  ) ret -40.05 / -10.9 / -3.984 / -2.69 / -2.538 | llega 0.0075 / 0.31 / 0.76 / 0.89 / 0.89 | 0.46 s
+E1-N2-FOMAML-100IT  s1 fijo_a0.1    (best  ) ret -40.05 / -10.9 / -15.86 / -11.87 / -11.51 | llega 0.0075 / 0.31 / 0.2 / 0.24 / 0.35 | 0.45 s
+E1-N2-FOMAML-100IT  s1 mitad_a0.2   (best  ) ret -40.05 / -29.05 / -11.97 / -9.957 / -11.22 | llega 0.0075 / 0.018 / 0.27 / 0.43 / 0.36 | 0.43 s
+E1-N2-FOMAML-100IT  s1 fijo_a0.2    (best  ) ret -40.05 / -29.05 / -32.81 / -23.51 / -26.55 | llega 0.0075 / 0.018 / 0.02 / 0.077 / 0.013 | 0.46 s
+E1-N2-FOMAML-100IT  s1 mitad_a0.5   (best  ) ret -40.05 / -205.2 / -47.64 / -29.67 / -26.48 | llega 0.0075 / 0.017 / 0.0044 / 0.0056 / 0.06 | 0.42 s
+E1-N2-FOMAML-100IT  s1 fijo_a0.5    (best  ) ret -40.05 / -205.2 / -34.98 / -59.27 / -47.38 | llega 0.0075 / 0.017 / 0.12 / 0.005 / 0.0056 | 0.45 s
+E1-N2-FOMAML-100IT  s1 mitad_a1     (best  ) ret -40.05 / -567.7 / -528 / -472.1 / -407.8 | llega 0.0075 / 0.0069 / 0.0056 / 0 / 0.0069 | 0.48 s
+E1-N2-FOMAML-100IT  s1 fijo_a1      (best  ) ret -40.05 / -567.7 / -558.7 / -489.8 / -461.5 | llega 0.0075 / 0.0069 / 0 / 0.0019 / 0 | 0.48 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E1-N2-FOMAML-100IT  s2 mitad_a0.025 (best  ) ret -39.65 / -31.28 / -27.51 / -23.75 / -19.97 | llega 0.031 / 0.064 / 0.086 / 0.11 / 0.15 | 0.45 s
+E1-N2-FOMAML-100IT  s2 fijo_a0.025  (best  ) ret -39.65 / -31.28 / -23.78 / -16.31 / -9.709 | llega 0.031 / 0.064 / 0.11 / 0.21 / 0.44 | 0.43 s
+E1-N2-FOMAML-100IT  s2 mitad_a0.05  (best  ) ret -39.65 / -23.08 / -16.13 / -9.945 / -5.677 | llega 0.031 / 0.15 / 0.22 / 0.4 / 0.65 | 0.45 s
+E1-N2-FOMAML-100IT  s2 fijo_a0.05   (best  ) ret -39.65 / -23.08 / -9.462 / -3.94 / -3.457 | llega 0.031 / 0.15 / 0.47 / 0.79 / 0.83 | 0.48 s
+E1-N2-FOMAML-100IT  s2 mitad_a0.1   (best  ) ret -39.65 / -11.26 / -3.973 / -3.368 / -3.536 | llega 0.031 / 0.33 / 0.77 / 0.84 / 0.82 | 0.45 s
+E1-N2-FOMAML-100IT  s2 fijo_a0.1    (best  ) ret -39.65 / -11.26 / -13.05 / -10.3 / -11.5 | llega 0.031 / 0.33 / 0.28 / 0.35 / 0.33 | 0.45 s
+E1-N2-FOMAML-100IT  s2 mitad_a0.2   (best  ) ret -39.65 / -31.05 / -12.17 / -9.224 / -9.657 | llega 0.031 / 0.031 / 0.27 / 0.45 / 0.4 | 0.48 s
+E1-N2-FOMAML-100IT  s2 fijo_a0.2    (best  ) ret -39.65 / -31.05 / -32.32 / -22.25 / -30.38 | llega 0.031 / 0.031 / 0.021 / 0.093 / 0.01 | 0.47 s
+E1-N2-FOMAML-100IT  s2 mitad_a0.5   (best  ) ret -39.65 / -200.3 / -41.16 / -28.71 / -32.4 | llega 0.031 / 0.0069 / 0.017 / 0.031 / 0.028 | 0.46 s
+E1-N2-FOMAML-100IT  s2 fijo_a0.5    (best  ) ret -39.65 / -200.3 / -24.6 / -78.15 / -43.49 | llega 0.031 / 0.0069 / 0.13 / 0.00063 / 0.034 | 0.47 s
+E1-N2-FOMAML-100IT  s2 mitad_a1     (best  ) ret -39.65 / -570.9 / -552.8 / -511.1 / -428.8 | llega 0.031 / 0.0044 / 0.0025 / 0.0044 / 0.0044 | 0.44 s
+E1-N2-FOMAML-100IT  s2 fijo_a1      (best  ) ret -39.65 / -570.9 / -560.2 / -513.7 / -457.3 | llega 0.031 / 0.0044 / 0.0031 / 0.0044 / 0.0025 | 0.45 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E1-N2-FOMAML        s0 mitad_a0.025 (best  ) ret -39.91 / -31.88 / -28.01 / -24.02 / -20.39 | llega 0.00063 / 0.028 / 0.041 / 0.1 / 0.15 | 0.45 s
+E1-N2-FOMAML        s0 fijo_a0.025  (best  ) ret -39.91 / -31.88 / -23.98 / -16.97 / -9.961 | llega 0.00063 / 0.028 / 0.11 / 0.18 / 0.4 | 0.46 s
+E1-N2-FOMAML        s0 mitad_a0.05  (best  ) ret -39.91 / -24.14 / -16.97 / -9.91 / -4.833 | llega 0.00063 / 0.077 / 0.19 / 0.4 / 0.66 | 0.44 s
+E1-N2-FOMAML        s0 fijo_a0.05   (best  ) ret -39.91 / -24.14 / -10.74 / -3.709 / -3.143 | llega 0.00063 / 0.077 / 0.32 / 0.66 / 0.76 | 0.45 s
+E1-N2-FOMAML        s0 mitad_a0.1   (best  ) ret -39.91 / -12.16 / -4.176 / -3.504 / -3.62 | llega 0.00063 / 0.23 / 0.64 / 0.74 / 0.7 | 0.46 s
+E1-N2-FOMAML        s0 fijo_a0.1    (best  ) ret -39.91 / -12.16 / -16.08 / -13.73 / -13.59 | llega 0.00063 / 0.23 / 0.16 / 0.13 / 0.23 | 0.47 s
+E1-N2-FOMAML        s0 mitad_a0.2   (best  ) ret -39.91 / -24.84 / -12.42 / -12.55 / -11.13 | llega 0.00063 / 0.029 / 0.26 / 0.26 / 0.27 | 0.48 s
+E1-N2-FOMAML        s0 fijo_a0.2    (best  ) ret -39.91 / -24.84 / -30.55 / -23.7 / -29.3 | llega 0.00063 / 0.029 / 0.0056 / 0.017 / 0.058 | 0.42 s
+E1-N2-FOMAML        s0 mitad_a0.5   (best  ) ret -39.91 / -194.9 / -51.09 / -24.6 / -22.33 | llega 0.00063 / 0 / 0 / 0.01 / 0.032 | 0.45 s
+E1-N2-FOMAML        s0 fijo_a0.5    (best  ) ret -39.91 / -194.9 / -28.61 / -68.18 / -45.11 | llega 0.00063 / 0 / 0.066 / 0 / 0 | 0.46 s
+E1-N2-FOMAML        s0 mitad_a1     (best  ) ret -39.91 / -569.5 / -566.7 / -494.3 / -458.6 | llega 0.00063 / 0 / 0 / 0 / 0 | 0.43 s
+E1-N2-FOMAML        s0 fijo_a1      (best  ) ret -39.91 / -569.5 / -599.7 / -543.5 / -554.4 | llega 0.00063 / 0 / 0.0013 / 0 / 0 | 0.42 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E1-N2-FOMAML        s1 mitad_a0.025 (best  ) ret -40.06 / -31.8 / -27.93 / -24.04 / -20.29 | llega 0 / 0.05 / 0.059 / 0.089 / 0.14 | 0.45 s
+E1-N2-FOMAML        s1 fijo_a0.025  (best  ) ret -40.06 / -31.8 / -24.09 / -16.82 / -9.856 | llega 0 / 0.05 / 0.084 / 0.19 / 0.37 | 0.47 s
+E1-N2-FOMAML        s1 mitad_a0.05  (best  ) ret -40.06 / -24.3 / -16.78 / -10.11 / -5.107 | llega 0 / 0.041 / 0.2 / 0.33 / 0.51 | 0.47 s
+E1-N2-FOMAML        s1 fijo_a0.05   (best  ) ret -40.06 / -24.3 / -10.95 / -5.271 / -5.712 | llega 0 / 0.041 / 0.26 / 0.48 / 0.4 | 0.45 s
+E1-N2-FOMAML        s1 mitad_a0.1   (best  ) ret -40.06 / -12.88 / -4.461 / -5.681 / -6.902 | llega 0 / 0.15 / 0.51 / 0.41 / 0.27 | 0.47 s
+E1-N2-FOMAML        s1 fijo_a0.1    (best  ) ret -40.06 / -12.88 / -18.94 / -12.73 / -19.13 | llega 0 / 0.15 / 0.089 / 0.088 / 0.024 | 0.44 s
+E1-N2-FOMAML        s1 mitad_a0.2   (best  ) ret -40.06 / -27.36 / -11.72 / -16.48 / -13.1 | llega 0 / 0.02 / 0.19 / 0.11 / 0.081 | 0.45 s
+E1-N2-FOMAML        s1 fijo_a0.2    (best  ) ret -40.06 / -27.36 / -24.95 / -37.02 / -22.89 | llega 0 / 0.02 / 0.029 / 0.039 / 0.072 | 0.49 s
+E1-N2-FOMAML        s1 mitad_a0.5   (best  ) ret -40.06 / -218.2 / -63.27 / -31.03 / -27.75 | llega 0 / 0 / 0.014 / 0.01 / 0.028 | 0.46 s
+E1-N2-FOMAML        s1 fijo_a0.5    (best  ) ret -40.06 / -218.2 / -45 / -61.88 / -76.87 | llega 0 / 0 / 0.0056 / 0.013 / 0.0019 | 0.44 s
+E1-N2-FOMAML        s1 mitad_a1     (best  ) ret -40.06 / -595.7 / -565.3 / -570.5 / -512.5 | llega 0 / 0 / 0 / 0 / 0 | 0.44 s
+E1-N2-FOMAML        s1 fijo_a1      (best  ) ret -40.06 / -595.7 / -608.9 / -608.7 / -622.5 | llega 0 / 0 / 0 / 0.0025 / 0 | 0.46 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+E1-N2-FOMAML        s2 mitad_a0.025 (best  ) ret -39.65 / -31.28 / -27.51 / -23.75 / -19.97 | llega 0.031 / 0.064 / 0.086 / 0.11 / 0.15 | 0.47 s
+E1-N2-FOMAML        s2 fijo_a0.025  (best  ) ret -39.65 / -31.28 / -23.78 / -16.31 / -9.709 | llega 0.031 / 0.064 / 0.11 / 0.21 / 0.44 | 0.46 s
+E1-N2-FOMAML        s2 mitad_a0.05  (best  ) ret -39.65 / -23.08 / -16.13 / -9.945 / -5.677 | llega 0.031 / 0.15 / 0.22 / 0.4 / 0.65 | 0.47 s
+E1-N2-FOMAML        s2 fijo_a0.05   (best  ) ret -39.65 / -23.08 / -9.462 / -3.94 / -3.457 | llega 0.031 / 0.15 / 0.47 / 0.79 / 0.83 | 0.49 s
+E1-N2-FOMAML        s2 mitad_a0.1   (best  ) ret -39.65 / -11.26 / -3.973 / -3.368 / -3.536 | llega 0.031 / 0.33 / 0.77 / 0.84 / 0.82 | 0.48 s
+E1-N2-FOMAML        s2 fijo_a0.1    (best  ) ret -39.65 / -11.26 / -13.05 / -10.3 / -11.5 | llega 0.031 / 0.33 / 0.28 / 0.35 / 0.33 | 0.45 s
+E1-N2-FOMAML        s2 mitad_a0.2   (best  ) ret -39.65 / -31.05 / -12.17 / -9.224 / -9.657 | llega 0.031 / 0.031 / 0.27 / 0.45 / 0.4 | 0.46 s
+E1-N2-FOMAML        s2 fijo_a0.2    (best  ) ret -39.65 / -31.05 / -32.32 / -22.25 / -30.38 | llega 0.031 / 0.031 / 0.021 / 0.093 / 0.01 | 0.44 s
+E1-N2-FOMAML        s2 mitad_a0.5   (best  ) ret -39.65 / -200.3 / -41.16 / -28.71 / -32.4 | llega 0.031 / 0.0069 / 0.017 / 0.031 / 0.028 | 0.44 s
+E1-N2-FOMAML        s2 fijo_a0.5    (best  ) ret -39.65 / -200.3 / -24.6 / -78.15 / -43.49 | llega 0.031 / 0.0069 / 0.13 / 0.00063 / 0.034 | 0.44 s
+E1-N2-FOMAML        s2 mitad_a1     (best  ) ret -39.65 / -570.9 / -552.8 / -511.1 / -428.8 | llega 0.031 / 0.0044 / 0.0025 / 0.0044 / 0.0044 | 0.46 s
+E1-N2-FOMAML        s2 fijo_a1      (best  ) ret -39.65 / -570.9 / -560.2 / -513.7 / -457.3 | llega 0.031 / 0.0044 / 0.0031 / 0.0044 / 0.0025 | 0.46 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-PRE              s0 mitad_a0.025 (best  ) ret -39.95 / -38.54 / -37.85 / -37.13 / -36.41 | llega 0.028 / 0.026 / 0.029 / 0.027 / 0.03 | 0.49 s
+N2-PRE              s0 fijo_a0.025  (best  ) ret -39.95 / -38.54 / -37.15 / -35.75 / -34.38 | llega 0.028 / 0.026 / 0.029 / 0.032 / 0.032 | 0.47 s
+N2-PRE              s0 mitad_a0.05  (best  ) ret -39.95 / -37.11 / -35.75 / -34.38 / -33.05 | llega 0.028 / 0.028 / 0.032 / 0.033 / 0.032 | 0.45 s
+N2-PRE              s0 fijo_a0.05   (best  ) ret -39.95 / -37.11 / -34.4 / -31.55 / -29.08 | llega 0.028 / 0.028 / 0.034 / 0.057 / 0.053 | 0.43 s
+N2-PRE              s0 mitad_a0.1   (best  ) ret -39.95 / -34.28 / -31.63 / -28.93 / -26.44 | llega 0.028 / 0.034 / 0.044 / 0.068 / 0.069 | 0.45 s
+N2-PRE              s0 fijo_a0.1    (best  ) ret -39.95 / -34.28 / -29.02 / -23.77 / -18.83 | llega 0.028 / 0.034 / 0.055 / 0.094 / 0.15 | 0.43 s
+N2-PRE              s0 mitad_a0.2   (best  ) ret -39.95 / -28.51 / -23.61 / -18.86 / -14.16 | llega 0.028 / 0.078 / 0.11 / 0.15 / 0.26 | 0.46 s
+N2-PRE              s0 fijo_a0.2    (best  ) ret -39.95 / -28.51 / -18.71 / -9.723 / -5.97 | llega 0.028 / 0.078 / 0.17 / 0.44 / 0.63 | 0.44 s
+N2-PRE              s0 mitad_a0.5   (best  ) ret -39.95 / -14.49 / -7.323 / -5.259 / -4.888 | llega 0.028 / 0.23 / 0.53 / 0.65 / 0.68 | 0.48 s
+N2-PRE              s0 fijo_a0.5    (best  ) ret -39.95 / -14.49 / -7.784 / -6.44 / -5.826 | llega 0.028 / 0.23 / 0.51 / 0.58 / 0.61 | 0.45 s
+N2-PRE              s0 mitad_a1     (best  ) ret -39.95 / -20.8 / -9.494 / -7.275 / -6.198 | llega 0.028 / 0.12 / 0.44 / 0.52 / 0.59 | 0.48 s
+N2-PRE              s0 fijo_a1      (best  ) ret -39.95 / -20.8 / -20.71 / -22.02 / -20.4 | llega 0.028 / 0.12 / 0.11 / 0.16 / 0.094 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-PRE              s1 mitad_a0.025 (best  ) ret -40.06 / -38.59 / -37.84 / -37.12 / -36.39 | llega 0.022 / 0.021 / 0.021 / 0.028 / 0.028 | 0.45 s
+N2-PRE              s1 fijo_a0.025  (best  ) ret -40.06 / -38.59 / -37.13 / -35.66 / -34.26 | llega 0.022 / 0.021 / 0.022 / 0.031 / 0.032 | 0.47 s
+N2-PRE              s1 mitad_a0.05  (best  ) ret -40.06 / -37.09 / -35.7 / -34.27 / -32.86 | llega 0.022 / 0.023 / 0.024 / 0.032 / 0.035 | 0.45 s
+N2-PRE              s1 fijo_a0.05   (best  ) ret -40.06 / -37.09 / -34.3 / -31.53 / -28.78 | llega 0.022 / 0.023 / 0.031 / 0.037 / 0.049 | 0.44 s
+N2-PRE              s1 mitad_a0.1   (best  ) ret -40.06 / -34.14 / -31.44 / -28.75 / -26 | llega 0.022 / 0.029 / 0.038 / 0.047 / 0.075 | 0.48 s
+N2-PRE              s1 fijo_a0.1    (best  ) ret -40.06 / -34.14 / -28.64 / -23.4 / -18.16 | llega 0.022 / 0.029 / 0.067 / 0.098 / 0.17 | 0.49 s
+N2-PRE              s1 mitad_a0.2   (best  ) ret -40.06 / -28.19 / -23.02 / -18.09 / -13.18 | llega 0.022 / 0.084 / 0.14 / 0.17 / 0.3 | 0.49 s
+N2-PRE              s1 fijo_a0.2    (best  ) ret -40.06 / -28.19 / -18.05 / -9.101 / -5.633 | llega 0.022 / 0.084 / 0.18 / 0.47 / 0.64 | 0.46 s
+N2-PRE              s1 mitad_a0.5   (best  ) ret -40.06 / -14.04 / -6.331 / -4.651 / -4.639 | llega 0.022 / 0.23 / 0.6 / 0.7 / 0.7 | 0.47 s
+N2-PRE              s1 fijo_a0.5    (best  ) ret -40.06 / -14.04 / -9.351 / -7.397 / -8.797 | llega 0.022 / 0.23 / 0.47 / 0.53 / 0.44 | 0.44 s
+N2-PRE              s1 mitad_a1     (best  ) ret -40.06 / -23.51 / -10.13 / -7.261 / -5.974 | llega 0.022 / 0.1 / 0.36 / 0.52 / 0.6 | 0.46 s
+N2-PRE              s1 fijo_a1      (best  ) ret -40.06 / -23.51 / -22.69 / -25.6 / -25.25 | llega 0.022 / 0.1 / 0.082 / 0.12 / 0.098 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-PRE              s2 mitad_a0.025 (best  ) ret -40.62 / -39.09 / -38.33 / -37.58 / -36.81 | llega 0.011 / 0.01 / 0.013 / 0.014 / 0.021 | 0.46 s
+N2-PRE              s2 fijo_a0.025  (best  ) ret -40.62 / -39.09 / -37.58 / -36.09 / -34.62 | llega 0.011 / 0.01 / 0.014 / 0.017 / 0.022 | 0.46 s
+N2-PRE              s2 mitad_a0.05  (best  ) ret -40.62 / -37.53 / -36.07 / -34.66 / -33.19 | llega 0.011 / 0.015 / 0.021 / 0.016 / 0.024 | 0.48 s
+N2-PRE              s2 fijo_a0.05   (best  ) ret -40.62 / -37.53 / -34.64 / -31.79 / -29.02 | llega 0.011 / 0.015 / 0.022 / 0.026 / 0.046 | 0.45 s
+N2-PRE              s2 mitad_a0.1   (best  ) ret -40.62 / -34.48 / -31.59 / -28.8 / -26.14 | llega 0.011 / 0.026 / 0.042 / 0.06 / 0.058 | 0.46 s
+N2-PRE              s2 fijo_a0.1    (best  ) ret -40.62 / -34.48 / -28.7 / -23.16 / -18.01 | llega 0.011 / 0.026 / 0.063 / 0.11 / 0.17 | 0.48 s
+N2-PRE              s2 mitad_a0.2   (best  ) ret -40.62 / -28.38 / -23.07 / -17.93 / -13.52 | llega 0.011 / 0.074 / 0.12 / 0.17 / 0.24 | 0.46 s
+N2-PRE              s2 fijo_a0.2    (best  ) ret -40.62 / -28.38 / -17.85 / -8.97 / -5.317 | llega 0.011 / 0.074 / 0.18 / 0.44 / 0.66 | 0.45 s
+N2-PRE              s2 mitad_a0.5   (best  ) ret -40.62 / -13.34 / -5.733 / -4.849 / -4.684 | llega 0.011 / 0.26 / 0.62 / 0.68 / 0.7 | 0.45 s
+N2-PRE              s2 fijo_a0.5    (best  ) ret -40.62 / -13.34 / -9.778 / -8.574 / -8.053 | llega 0.011 / 0.26 / 0.42 / 0.46 / 0.5 | 0.45 s
+N2-PRE              s2 mitad_a1     (best  ) ret -40.62 / -23.53 / -9.482 / -6.899 / -6.018 | llega 0.011 / 0.079 / 0.4 / 0.54 / 0.6 | 0.45 s
+N2-PRE              s2 fijo_a1      (best  ) ret -40.62 / -23.53 / -21.46 / -23.45 / -23.87 | llega 0.011 / 0.079 / 0.13 / 0.12 / 0.11 | 0.43 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-RANDOM           s0 mitad_a0.025 (random) ret -81.78 / -78.35 / -77.15 / -75.58 / -75.9 | llega 0.0094 / 0.013 / 0.02 / 0.014 / 0.02 | 0.47 s
+N2-RANDOM           s0 fijo_a0.025  (random) ret -81.78 / -78.35 / -76.09 / -73.53 / -73.05 | llega 0.0094 / 0.013 / 0.019 / 0.013 / 0.019 | 0.47 s
+N2-RANDOM           s0 mitad_a0.05  (random) ret -81.78 / -75.64 / -73.76 / -71.52 / -71 | llega 0.0094 / 0.015 / 0.018 / 0.011 / 0.021 | 0.46 s
+N2-RANDOM           s0 fijo_a0.05   (random) ret -81.78 / -75.64 / -71.58 / -67.83 / -66.06 | llega 0.0094 / 0.015 / 0.018 / 0.022 / 0.025 | 0.49 s
+N2-RANDOM           s0 mitad_a0.1   (random) ret -81.78 / -71.36 / -67.98 / -65.07 / -63.34 | llega 0.0094 / 0.011 / 0.019 / 0.016 / 0.019 | 0.43 s
+N2-RANDOM           s0 fijo_a0.1    (random) ret -81.78 / -71.36 / -64.69 / -60.2 / -56.7 | llega 0.0094 / 0.011 / 0.029 / 0.024 / 0.03 | 0.46 s
+N2-RANDOM           s0 mitad_a0.2   (random) ret -81.78 / -64.38 / -59.86 / -56.21 / -53.02 | llega 0.0094 / 0.027 / 0.028 / 0.024 / 0.036 | 0.44 s
+N2-RANDOM           s0 fijo_a0.2    (random) ret -81.78 / -64.38 / -56.54 / -51.13 / -46.42 | llega 0.0094 / 0.027 / 0.033 / 0.028 / 0.033 | 0.46 s
+N2-RANDOM           s0 mitad_a0.5   (random) ret -81.78 / -58.35 / -47.26 / -43.22 / -39.47 | llega 0.0094 / 0.031 / 0.032 / 0.038 / 0.057 | 0.45 s
+N2-RANDOM           s0 fijo_a0.5    (random) ret -81.78 / -58.35 / -52.62 / -43.78 / -39.92 | llega 0.0094 / 0.031 / 0.017 / 0.041 / 0.046 | 0.45 s
+N2-RANDOM           s0 mitad_a1     (random) ret -81.78 / -66.23 / -45.93 / -37.39 / -35.2 | llega 0.0094 / 0.027 / 0.033 / 0.054 / 0.061 | 0.45 s
+N2-RANDOM           s0 fijo_a1      (random) ret -81.78 / -66.23 / -68.76 / -40.46 / -45.83 | llega 0.0094 / 0.027 / 0.0037 / 0.05 / 0.039 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-RANDOM           s1 mitad_a0.025 (random) ret -96.1 / -92.16 / -91.7 / -91.13 / -89.17 | llega 0.011 / 0.015 / 0.014 / 0.013 / 0.015 | 0.47 s
+N2-RANDOM           s1 fijo_a0.025  (random) ret -96.1 / -92.16 / -90.05 / -88.46 / -85.51 | llega 0.011 / 0.015 / 0.021 / 0.017 / 0.019 | 0.46 s
+N2-RANDOM           s1 mitad_a0.05  (random) ret -96.1 / -89.35 / -87.43 / -85.95 / -83.31 | llega 0.011 / 0.016 / 0.018 / 0.021 / 0.016 | 0.44 s
+N2-RANDOM           s1 fijo_a0.05   (random) ret -96.1 / -89.35 / -85.12 / -81.63 / -77.59 | llega 0.011 / 0.016 / 0.02 / 0.016 / 0.021 | 0.45 s
+N2-RANDOM           s1 mitad_a0.1   (random) ret -96.1 / -84.81 / -80.66 / -77.58 / -74.38 | llega 0.011 / 0.019 / 0.023 / 0.02 / 0.014 | 0.45 s
+N2-RANDOM           s1 fijo_a0.1    (random) ret -96.1 / -84.81 / -76.77 / -71.07 / -65.5 | llega 0.011 / 0.019 / 0.021 / 0.021 / 0.022 | 0.46 s
+N2-RANDOM           s1 mitad_a0.2   (random) ret -96.1 / -77.54 / -70.23 / -65.71 / -61.2 | llega 0.011 / 0.012 / 0.029 / 0.022 / 0.024 | 0.46 s
+N2-RANDOM           s1 fijo_a0.2    (random) ret -96.1 / -77.54 / -64.75 / -57.76 / -51.22 | llega 0.011 / 0.012 / 0.033 / 0.034 / 0.032 | 0.46 s
+N2-RANDOM           s1 mitad_a0.5   (random) ret -96.1 / -66.27 / -53.37 / -48.6 / -43.58 | llega 0.011 / 0.025 / 0.031 / 0.034 / 0.033 | 0.46 s
+N2-RANDOM           s1 fijo_a0.5    (random) ret -96.1 / -66.27 / -55.58 / -48.59 / -42.08 | llega 0.011 / 0.025 / 0.023 / 0.035 / 0.041 | 0.45 s
+N2-RANDOM           s1 mitad_a1     (random) ret -96.1 / -64.66 / -48.53 / -43.1 / -38.21 | llega 0.011 / 0.026 / 0.038 / 0.041 / 0.044 | 0.46 s
+N2-RANDOM           s1 fijo_a1      (random) ret -96.1 / -64.66 / -66 / -49.76 / -48.88 | llega 0.011 / 0.026 / 0.0063 / 0.024 / 0.019 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N2-RANDOM           s2 mitad_a0.025 (random) ret -82.2 / -77.12 / -76.71 / -75.64 / -74.51 | llega 0.021 / 0.019 / 0.02 / 0.021 / 0.022 | 0.48 s
+N2-RANDOM           s2 fijo_a0.025  (random) ret -82.2 / -77.12 / -75.39 / -73.44 / -71.65 | llega 0.021 / 0.019 / 0.019 / 0.023 / 0.019 | 0.49 s
+N2-RANDOM           s2 mitad_a0.05  (random) ret -82.2 / -74.77 / -73.32 / -71.73 / -69.83 | llega 0.021 / 0.017 / 0.019 / 0.016 / 0.022 | 0.46 s
+N2-RANDOM           s2 fijo_a0.05   (random) ret -82.2 / -74.77 / -71.27 / -68.31 / -64.93 | llega 0.021 / 0.017 / 0.023 / 0.021 / 0.03 | 0.45 s
+N2-RANDOM           s2 mitad_a0.1   (random) ret -82.2 / -70.68 / -68.02 / -65.13 / -62.65 | llega 0.021 / 0.022 / 0.027 / 0.029 / 0.021 | 0.46 s
+N2-RANDOM           s2 fijo_a0.1    (random) ret -82.2 / -70.68 / -64.8 / -60.52 / -56.49 | llega 0.021 / 0.022 / 0.036 / 0.027 / 0.028 | 0.45 s
+N2-RANDOM           s2 mitad_a0.2   (random) ret -82.2 / -64.71 / -60.27 / -56.54 / -53.06 | llega 0.021 / 0.031 / 0.027 / 0.036 / 0.037 | 0.43 s
+N2-RANDOM           s2 fijo_a0.2    (random) ret -82.2 / -64.71 / -56.77 / -51.2 / -46.37 | llega 0.021 / 0.031 / 0.034 / 0.04 / 0.041 | 0.44 s
+N2-RANDOM           s2 mitad_a0.5   (random) ret -82.2 / -60.2 / -47.3 / -43.3 / -39.62 | llega 0.021 / 0.025 / 0.037 / 0.042 / 0.05 | 0.48 s
+N2-RANDOM           s2 fijo_a0.5    (random) ret -82.2 / -60.2 / -51.72 / -42.72 / -39.41 | llega 0.021 / 0.025 / 0.034 / 0.042 / 0.046 | 0.46 s
+N2-RANDOM           s2 mitad_a1     (random) ret -82.2 / -69.69 / -42.4 / -37.82 / -36.9 | llega 0.021 / 0.033 / 0.039 / 0.055 / 0.054 | 0.47 s
+N2-RANDOM           s2 fijo_a1      (random) ret -82.2 / -69.69 / -62.37 / -44.11 / -51.52 | llega 0.021 / 0.033 / 0.005 / 0.031 / 0.016 | 0.42 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-MAML             s0 mitad_a0.025 (best  ) ret -17.89 / -11.11 / -8.44 / -6.114 / -4.219 | llega 0 / 0.05 / 0.039 / 0.15 / 0.18 | 0.44 s
+N1-MAML             s0 fijo_a0.025  (best  ) ret -17.89 / -11.11 / -6.234 / -2.821 / -0.9686 | llega 0 / 0.05 / 0.11 / 0.16 / 0.34 | 0.47 s
+N1-MAML             s0 mitad_a0.05  (best  ) ret -17.89 / -6.156 / -2.864 / -1.029 / -0.3343 | llega 0 / 0.11 / 0.15 / 0.31 / 0.63 | 0.46 s
+N1-MAML             s0 fijo_a0.05   (best  ) ret -17.89 / -6.156 / -1.573 / -1.439 / -1.152 | llega 0 / 0.11 / 0.18 / 0.12 / 0.1 | 0.43 s
+N1-MAML             s0 mitad_a0.1   (best  ) ret -17.89 / -1.851 / -1.332 / -1.222 / -1.391 | llega 0 / 0.17 / 0.17 / 0.091 / 0.069 | 0.47 s
+N1-MAML             s0 fijo_a0.1    (best  ) ret -17.89 / -1.851 / -11.13 / -1.95 / -8.678 | llega 0 / 0.17 / 0.011 / 0.1 / 0.0013 | 0.46 s
+N1-MAML             s0 mitad_a0.2   (best  ) ret -17.89 / -17.79 / -2.3 / -7.047 / -2.948 | llega 0 / 0.031 / 0.15 / 0 / 0.031 | 0.44 s
+N1-MAML             s0 fijo_a0.2    (best  ) ret -17.89 / -17.79 / -7.168 / -27.32 / -7.868 | llega 0 / 0.031 / 0.05 / 0.0019 / 0.025 | 0.48 s
+N1-MAML             s0 mitad_a0.5   (best  ) ret -17.89 / -1195 / -53.7 / -32.65 / -20.28 | llega 0 / 0 / 0.0031 / 0.0031 / 0.0013 | 0.46 s
+N1-MAML             s0 fijo_a0.5    (best  ) ret -17.89 / -1195 / -65.26 / -1160 / -1785 | llega 0 / 0 / 0.037 / 0 / 0.0081 | 0.46 s
+N1-MAML             s0 mitad_a1     (best  ) ret -17.89 / -4827 / -4831 / -3857 / -4558 | llega 0 / 0 / 0.00063 / 0 / 0 | 0.44 s
+N1-MAML             s0 fijo_a1      (best  ) ret -17.89 / -4827 / -5183 / -5096 / -5997 | llega 0 / 0 / 0 / 0 / 0 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-MAML             s1 mitad_a0.025 (best  ) ret -18.05 / -11.18 / -8.482 / -6.186 / -4.274 | llega 0 / 0.048 / 0.077 / 0.089 / 0.18 | 0.45 s
+N1-MAML             s1 fijo_a0.025  (best  ) ret -18.05 / -11.18 / -6.228 / -2.859 / -1.001 | llega 0 / 0.048 / 0.11 / 0.18 / 0.33 | 0.48 s
+N1-MAML             s1 mitad_a0.05  (best  ) ret -18.05 / -6.215 / -2.856 / -1.052 / -0.3946 | llega 0 / 0.086 / 0.19 / 0.35 / 0.63 | 0.46 s
+N1-MAML             s1 fijo_a0.05   (best  ) ret -18.05 / -6.215 / -1.286 / -1.402 / -1.076 | llega 0 / 0.086 / 0.24 / 0.074 / 0.056 | 0.47 s
+N1-MAML             s1 mitad_a0.1   (best  ) ret -18.05 / -1.812 / -1.321 / -1.081 / -1.511 | llega 0 / 0.21 / 0.18 / 0.13 / 0.04 | 0.47 s
+N1-MAML             s1 fijo_a0.1    (best  ) ret -18.05 / -1.812 / -12.18 / -1.973 / -9.16 | llega 0 / 0.21 / 0.0075 / 0.18 / 0 | 0.45 s
+N1-MAML             s1 mitad_a0.2   (best  ) ret -18.05 / -17.88 / -2.918 / -6.972 / -3.559 | llega 0 / 0.03 / 0.096 / 0.005 / 0.056 | 0.44 s
+N1-MAML             s1 fijo_a0.2    (best  ) ret -18.05 / -17.88 / -8.337 / -25.95 / -8.206 | llega 0 / 0.03 / 0.025 / 0.0025 / 0.043 | 0.42 s
+N1-MAML             s1 mitad_a0.5   (best  ) ret -18.05 / -1843 / -742 / -581.4 / -350 | llega 0 / 0.013 / 0 / 0.00063 / 0.005 | 0.44 s
+N1-MAML             s1 fijo_a0.5    (best  ) ret -18.05 / -1843 / -967.1 / -1651 / -1763 | llega 0 / 0.013 / 0.041 / 0 / 0 | 0.46 s
+N1-MAML             s1 mitad_a1     (best  ) ret -18.05 / -5117 / -4946 / -4751 / -4426 | llega 0 / 0 / 0.0025 / 0 / 0 | 0.45 s
+N1-MAML             s1 fijo_a1      (best  ) ret -18.05 / -5117 / -5106 / -5262 / -5788 | llega 0 / 0 / 0 / 0.0013 / 0 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-MAML             s2 mitad_a0.025 (best  ) ret -17.61 / -10.64 / -7.924 / -5.64 / -3.812 | llega 0 / 0.05 / 0.082 / 0.15 / 0.16 | 0.45 s
+N1-MAML             s2 fijo_a0.025  (best  ) ret -17.61 / -10.64 / -5.689 / -2.564 / -0.7464 | llega 0 / 0.05 / 0.15 / 0.11 / 0.47 | 0.48 s
+N1-MAML             s2 mitad_a0.05  (best  ) ret -17.61 / -5.699 / -2.628 / -0.7704 / -0.4357 | llega 0 / 0.12 / 0.14 / 0.38 / 0.56 | 0.47 s
+N1-MAML             s2 fijo_a0.05   (best  ) ret -17.61 / -5.699 / -1.835 / -1.599 / -1.13 | llega 0 / 0.12 / 0.19 / 0.065 / 0.11 | 0.44 s
+N1-MAML             s2 mitad_a0.1   (best  ) ret -17.61 / -1.827 / -1.487 / -1.683 / -1.339 | llega 0 / 0.16 / 0.12 / 0.089 / 0.054 | 0.46 s
+N1-MAML             s2 fijo_a0.1    (best  ) ret -17.61 / -1.827 / -11.87 / -2.054 / -7.97 | llega 0 / 0.16 / 0 / 0.1 / 0.0013 | 0.43 s
+N1-MAML             s2 mitad_a0.2   (best  ) ret -17.61 / -18.9 / -2.47 / -7.393 / -2.905 | llega 0 / 0.032 / 0.19 / 0.021 / 0.014 | 0.45 s
+N1-MAML             s2 fijo_a0.2    (best  ) ret -17.61 / -18.9 / -7.041 / -29.9 / -8.544 | llega 0 / 0.032 / 0.028 / 0 / 0.017 | 0.48 s
+N1-MAML             s2 mitad_a0.5   (best  ) ret -17.61 / -1288 / -48.89 / -38.43 / -16.95 | llega 0 / 0.00063 / 0.0069 / 0.017 / 0.023 | 0.47 s
+N1-MAML             s2 fijo_a0.5    (best  ) ret -17.61 / -1288 / -40.22 / -1122 / -2262 | llega 0 / 0.00063 / 0.00063 / 0 / 0.0044 | 0.48 s
+N1-MAML             s2 mitad_a1     (best  ) ret -17.61 / -4823 / -4518 / -4075 / -4010 | llega 0 / 0 / 0 / 0 / 0 | 0.47 s
+N1-MAML             s2 fijo_a1      (best  ) ret -17.61 / -4823 / -5104 / -4313 / -4756 | llega 0 / 0 / 0 / 0 / 0 | 0.45 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-FOMAML           s0 mitad_a0.025 (best  ) ret -17.94 / -11.66 / -9.138 / -6.929 / -5.062 | llega 0 / 0.05 / 0.077 / 0.14 / 0.19 | 0.48 s
+N1-FOMAML           s0 fijo_a0.025  (best  ) ret -17.94 / -11.66 / -6.97 / -3.54 / -1.413 | llega 0 / 0.05 / 0.13 / 0.2 / 0.3 | 0.43 s
+N1-FOMAML           s0 mitad_a0.05  (best  ) ret -17.94 / -6.96 / -3.565 / -1.399 / -0.4307 | llega 0 / 0.085 / 0.21 / 0.31 / 0.66 | 0.47 s
+N1-FOMAML           s0 fijo_a0.05   (best  ) ret -17.94 / -6.96 / -1.616 / -0.8499 / -0.9713 | llega 0 / 0.085 / 0.17 / 0.27 / 0.25 | 0.47 s
+N1-FOMAML           s0 mitad_a0.1   (best  ) ret -17.94 / -2.202 / -0.7753 / -1.028 / -0.9875 | llega 0 / 0.095 / 0.32 / 0.18 / 0.15 | 0.47 s
+N1-FOMAML           s0 fijo_a0.1    (best  ) ret -17.94 / -2.202 / -6.975 / -2.191 / -5.118 | llega 0 / 0.095 / 0.016 / 0.11 / 0.00063 | 0.47 s
+N1-FOMAML           s0 mitad_a0.2   (best  ) ret -17.94 / -12.55 / -2.305 / -3.463 / -2.202 | llega 0 / 0.033 / 0.18 / 0.16 / 0.11 | 0.47 s
+N1-FOMAML           s0 fijo_a0.2    (best  ) ret -17.94 / -12.55 / -7.186 / -18.11 / -8.7 | llega 0 / 0.033 / 0.039 / 0 / 0.061 | 0.47 s
+N1-FOMAML           s0 mitad_a0.5   (best  ) ret -17.94 / -467.9 / -44.73 / -11.03 / -15.31 | llega 0 / 0 / 0 / 0.04 / 0.0019 | 0.46 s
+N1-FOMAML           s0 fijo_a0.5    (best  ) ret -17.94 / -467.9 / -16.53 / -51.57 / -84.65 | llega 0 / 0 / 0.00063 / 0.0031 / 0.02 | 0.45 s
+N1-FOMAML           s0 mitad_a1     (best  ) ret -17.94 / -4600 / -4198 / -3905 / -3389 | llega 0 / 0 / 0 / 0 / 0 | 0.43 s
+N1-FOMAML           s0 fijo_a1      (best  ) ret -17.94 / -4600 / -4984 / -4862 / -5650 | llega 0 / 0 / 0 / 0.00063 / 0 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-FOMAML           s1 mitad_a0.025 (best  ) ret -17.63 / -11.65 / -9.237 / -7.101 / -5.283 | llega 0 / 0.05 / 0.051 / 0.094 / 0.15 | 0.48 s
+N1-FOMAML           s1 fijo_a0.025  (best  ) ret -17.63 / -11.65 / -7.148 / -3.779 / -1.603 | llega 0 / 0.05 / 0.071 / 0.22 / 0.36 | 0.46 s
+N1-FOMAML           s1 mitad_a0.05  (best  ) ret -17.63 / -7.111 / -3.787 / -1.594 / -0.4966 | llega 0 / 0.044 / 0.21 / 0.35 / 0.6 | 0.45 s
+N1-FOMAML           s1 fijo_a0.05   (best  ) ret -17.63 / -7.111 / -1.705 / -0.6092 / -0.9413 | llega 0 / 0.044 / 0.29 / 0.32 / 0.18 | 0.49 s
+N1-FOMAML           s1 mitad_a0.1   (best  ) ret -17.63 / -2.12 / -0.5735 / -0.69 / -0.767 | llega 0 / 0.17 / 0.38 / 0.44 / 0.27 | 0.48 s
+N1-FOMAML           s1 fijo_a0.1    (best  ) ret -17.63 / -2.12 / -5.38 / -2.224 / -4.522 | llega 0 / 0.17 / 0.042 / 0.065 / 0.025 | 0.47 s
+N1-FOMAML           s1 mitad_a0.2   (best  ) ret -17.63 / -9.761 / -1.808 / -2.548 / -2.764 | llega 0 / 0.011 / 0.26 / 0.079 / 0.062 | 0.43 s
+N1-FOMAML           s1 fijo_a0.2    (best  ) ret -17.63 / -9.761 / -7.404 / -15.35 / -7.396 | llega 0 / 0.011 / 0.018 / 0.015 / 0.021 | 0.46 s
+N1-FOMAML           s1 mitad_a0.5   (best  ) ret -17.63 / -395.2 / -44.15 / -10.5 / -13.97 | llega 0 / 0 / 0 / 0.016 / 0.0094 | 0.46 s
+N1-FOMAML           s1 fijo_a0.5    (best  ) ret -17.63 / -395.2 / -18.14 / -100.8 / -275.3 | llega 0 / 0 / 0.0013 / 0.00063 / 0 | 0.45 s
+N1-FOMAML           s1 mitad_a1     (best  ) ret -17.63 / -4562 / -4032 / -3742 / -3634 | llega 0 / 0 / 0 / 0 / 0 | 0.45 s
+N1-FOMAML           s1 fijo_a1      (best  ) ret -17.63 / -4562 / -4820 / -4628 / -5411 | llega 0 / 0 / 0 / 0.0081 / 0 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-FOMAML           s2 mitad_a0.025 (best  ) ret -17.59 / -11.86 / -9.515 / -7.421 / -5.624 | llega 0 / 0.05 / 0.05 / 0.079 / 0.13 | 0.45 s
+N1-FOMAML           s2 fijo_a0.025  (best  ) ret -17.59 / -11.86 / -7.461 / -4.125 / -1.922 | llega 0 / 0.05 / 0.058 / 0.19 / 0.27 | 0.46 s
+N1-FOMAML           s2 mitad_a0.05  (best  ) ret -17.59 / -7.433 / -4.136 / -1.891 / -0.6753 | llega 0 / 0.03 / 0.18 / 0.32 / 0.52 | 0.50 s
+N1-FOMAML           s2 fijo_a0.05   (best  ) ret -17.59 / -7.433 / -2.057 / -0.5249 / -0.7909 | llega 0 / 0.03 / 0.22 / 0.35 / 0.33 | 0.47 s
+N1-FOMAML           s2 mitad_a0.1   (best  ) ret -17.59 / -2.339 / -0.436 / -0.6022 / -0.6511 | llega 0 / 0.16 / 0.5 / 0.45 / 0.26 | 0.43 s
+N1-FOMAML           s2 fijo_a0.1    (best  ) ret -17.59 / -2.339 / -3.892 / -2.569 / -4.064 | llega 0 / 0.16 / 0.013 / 0.029 / 0.0019 | 0.45 s
+N1-FOMAML           s2 mitad_a0.2   (best  ) ret -17.59 / -7.697 / -1.953 / -3.371 / -1.8 | llega 0 / 0.028 / 0.19 / 0.091 / 0.1 | 0.45 s
+N1-FOMAML           s2 fijo_a0.2    (best  ) ret -17.59 / -7.697 / -7.758 / -13.68 / -7.414 | llega 0 / 0.028 / 0.1 / 0 / 0.036 | 0.43 s
+N1-FOMAML           s2 mitad_a0.5   (best  ) ret -17.59 / -360.8 / -47.98 / -9.732 / -11.26 | llega 0 / 0.005 / 0 / 0.0031 / 0.026 | 0.45 s
+N1-FOMAML           s2 fijo_a0.5    (best  ) ret -17.59 / -360.8 / -29.52 / -74.47 / -115.1 | llega 0 / 0.005 / 0.025 / 0.0031 / 0.0019 | 0.46 s
+N1-FOMAML           s2 mitad_a1     (best  ) ret -17.59 / -4596 / -3951 / -3643 / -3347 | llega 0 / 0 / 0 / 0 / 0 | 0.48 s
+N1-FOMAML           s2 fijo_a1      (best  ) ret -17.59 / -4596 / -4711 / -5055 / -5547 | llega 0 / 0 / 0 / 0 / 0 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-MAML-ADAM        s0 mitad_a0.025 (best  ) ret -18.01 / -10.94 / -8.243 / -5.977 / -4.097 | llega 0.026 / 0.073 / 0.11 / 0.13 / 0.2 | 0.47 s
+N1-MAML-ADAM        s0 fijo_a0.025  (best  ) ret -18.01 / -10.94 / -5.977 / -2.674 / -0.9883 | llega 0.026 / 0.073 / 0.14 / 0.29 / 0.54 | 0.47 s
+N1-MAML-ADAM        s0 mitad_a0.05  (best  ) ret -18.01 / -5.921 / -2.737 / -0.9908 / -0.563 | llega 0.026 / 0.15 / 0.28 / 0.55 / 0.67 | 0.49 s
+N1-MAML-ADAM        s0 fijo_a0.05   (best  ) ret -18.01 / -5.921 / -1.04 / -0.6251 / -0.5695 | llega 0.026 / 0.15 / 0.56 / 0.66 / 0.68 | 0.49 s
+N1-MAML-ADAM        s0 mitad_a0.1   (best  ) ret -18.01 / -1.812 / -0.6187 / -0.5818 / -0.5853 | llega 0.026 / 0.34 / 0.68 / 0.68 / 0.68 | 0.46 s
+N1-MAML-ADAM        s0 fijo_a0.1    (best  ) ret -18.01 / -1.812 / -2.905 / -2.878 / -2.924 | llega 0.026 / 0.34 / 0.27 / 0.27 / 0.22 | 0.44 s
+N1-MAML-ADAM        s0 mitad_a0.2   (best  ) ret -18.01 / -15.88 / -2.573 / -2.015 / -2.829 | llega 0.026 / 0.011 / 0.33 / 0.3 / 0.24 | 0.45 s
+N1-MAML-ADAM        s0 fijo_a0.2    (best  ) ret -18.01 / -15.88 / -13.02 / -5.638 / -16.58 | llega 0.026 / 0.011 / 0.0094 / 0.12 / 0.039 | 0.48 s
+N1-MAML-ADAM        s0 mitad_a0.5   (best  ) ret -18.01 / -211.3 / -5.838 / -22.57 / -16.09 | llega 0.026 / 0.0019 / 0.1 / 0.026 / 0.036 | 0.44 s
+N1-MAML-ADAM        s0 fijo_a0.5    (best  ) ret -18.01 / -211.3 / -13.29 / -57.64 / -30.71 | llega 0.026 / 0.0019 / 0.026 / 0.00063 / 0.00063 | 0.49 s
+N1-MAML-ADAM        s0 mitad_a1     (best  ) ret -18.01 / -976 / -42.86 / -74.92 / -16.32 | llega 0.026 / 0.00063 / 0.0056 / 0 / 0.024 | 0.46 s
+N1-MAML-ADAM        s0 fijo_a1      (best  ) ret -18.01 / -976 / -44.56 / -98.87 / -20.2 | llega 0.026 / 0.00063 / 0.028 / 0.0019 / 0.014 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-MAML-ADAM        s1 mitad_a0.025 (best  ) ret -18.3 / -11.15 / -8.423 / -6.132 / -4.245 | llega 0.015 / 0.072 / 0.1 / 0.14 / 0.19 | 0.46 s
+N1-MAML-ADAM        s1 fijo_a0.025  (best  ) ret -18.3 / -11.15 / -6.138 / -2.813 / -1.035 | llega 0.015 / 0.072 / 0.15 / 0.27 / 0.53 | 0.45 s
+N1-MAML-ADAM        s1 mitad_a0.05  (best  ) ret -18.3 / -6.063 / -2.798 / -1.042 / -0.5799 | llega 0.015 / 0.16 / 0.28 / 0.53 / 0.67 | 0.44 s
+N1-MAML-ADAM        s1 fijo_a0.05   (best  ) ret -18.3 / -6.063 / -1.086 / -0.6533 / -0.6581 | llega 0.015 / 0.16 / 0.55 / 0.66 / 0.64 | 0.49 s
+N1-MAML-ADAM        s1 mitad_a0.1   (best  ) ret -18.3 / -1.82 / -0.5896 / -0.6151 / -0.5624 | llega 0.015 / 0.35 / 0.68 / 0.68 / 0.7 | 0.45 s
+N1-MAML-ADAM        s1 fijo_a0.1    (best  ) ret -18.3 / -1.82 / -2.543 / -3.241 / -3.432 | llega 0.015 / 0.35 / 0.27 / 0.18 / 0.21 | 0.46 s
+N1-MAML-ADAM        s1 mitad_a0.2   (best  ) ret -18.3 / -15.11 / -2.619 / -1.813 / -2.51 | llega 0.015 / 0.013 / 0.3 / 0.36 / 0.23 | 0.46 s
+N1-MAML-ADAM        s1 fijo_a0.2    (best  ) ret -18.3 / -15.11 / -11.39 / -5.199 / -15.36 | llega 0.015 / 0.013 / 0.061 / 0.079 / 0.043 | 0.45 s
+N1-MAML-ADAM        s1 mitad_a0.5   (best  ) ret -18.3 / -214.2 / -6.387 / -20.34 / -14.47 | llega 0.015 / 0.0013 / 0.097 / 0.0056 / 0.054 | 0.46 s
+N1-MAML-ADAM        s1 fijo_a0.5    (best  ) ret -18.3 / -214.2 / -11.96 / -61.02 / -30.02 | llega 0.015 / 0.0013 / 0.031 / 0.0056 / 0.053 | 0.50 s
+N1-MAML-ADAM        s1 mitad_a1     (best  ) ret -18.3 / -998.9 / -32.82 / -66.46 / -19.61 | llega 0.015 / 0 / 0.022 / 0.0037 / 0.0081 | 0.49 s
+N1-MAML-ADAM        s1 fijo_a1      (best  ) ret -18.3 / -998.9 / -32.59 / -100.6 / -17.93 | llega 0.015 / 0 / 0.017 / 0 / 0.0037 | 0.46 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-MAML-ADAM        s2 mitad_a0.025 (best  ) ret -18.08 / -11.35 / -8.727 / -6.573 / -4.729 | llega 0.013 / 0.036 / 0.069 / 0.097 / 0.16 | 0.43 s
+N1-MAML-ADAM        s2 fijo_a0.025  (best  ) ret -18.08 / -11.35 / -6.514 / -3.19 / -1.354 | llega 0.013 / 0.036 / 0.12 / 0.29 / 0.47 | 0.46 s
+N1-MAML-ADAM        s2 mitad_a0.05  (best  ) ret -18.08 / -6.429 / -3.253 / -1.4 / -0.6939 | llega 0.013 / 0.16 / 0.29 / 0.48 / 0.61 | 0.47 s
+N1-MAML-ADAM        s2 fijo_a0.05   (best  ) ret -18.08 / -6.429 / -1.425 / -0.6721 / -0.6393 | llega 0.013 / 0.16 / 0.48 / 0.64 / 0.64 | 0.44 s
+N1-MAML-ADAM        s2 mitad_a0.1   (best  ) ret -18.08 / -1.946 / -0.5947 / -0.5985 / -0.6181 | llega 0.013 / 0.33 / 0.68 / 0.67 / 0.67 | 0.46 s
+N1-MAML-ADAM        s2 fijo_a0.1    (best  ) ret -18.08 / -1.946 / -2.493 / -2.884 / -2.05 | llega 0.013 / 0.33 / 0.3 / 0.27 / 0.32 | 0.43 s
+N1-MAML-ADAM        s2 mitad_a0.2   (best  ) ret -18.08 / -12.71 / -2.673 / -1.779 / -1.867 | llega 0.013 / 0.016 / 0.33 / 0.35 / 0.35 | 0.46 s
+N1-MAML-ADAM        s2 fijo_a0.2    (best  ) ret -18.08 / -12.71 / -12.33 / -4.925 / -14.47 | llega 0.013 / 0.016 / 0.016 / 0.09 / 0.066 | 0.45 s
+N1-MAML-ADAM        s2 mitad_a0.5   (best  ) ret -18.08 / -186.7 / -9.245 / -20.43 / -10.69 | llega 0.013 / 0.0037 / 0.13 / 0.03 / 0.055 | 0.45 s
+N1-MAML-ADAM        s2 fijo_a0.5    (best  ) ret -18.08 / -186.7 / -14.21 / -48.84 / -22.93 | llega 0.013 / 0.0037 / 0.021 / 0.041 / 0.023 | 0.46 s
+N1-MAML-ADAM        s2 mitad_a1     (best  ) ret -18.08 / -901.7 / -36.79 / -69.8 / -12.45 | llega 0.013 / 0.0025 / 0.014 / 0 / 0.057 | 0.44 s
+N1-MAML-ADAM        s2 fijo_a1      (best  ) ret -18.08 / -901.7 / -36.89 / -98.97 / -17.36 | llega 0.013 / 0.0025 / 0.0019 / 0 / 0.016 | 0.45 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-PRE              s0 mitad_a0.025 (best  ) ret -17.95 / -16.66 / -16.05 / -15.46 / -14.87 | llega 0.026 / 0.032 / 0.028 / 0.026 / 0.031 | 0.46 s
+N1-PRE              s0 fijo_a0.025  (best  ) ret -17.95 / -16.66 / -15.45 / -14.29 / -13.18 | llega 0.026 / 0.032 / 0.03 / 0.034 / 0.041 | 0.49 s
+N1-PRE              s0 mitad_a0.05  (best  ) ret -17.95 / -15.43 / -14.29 / -13.18 / -12.12 | llega 0.026 / 0.033 / 0.035 / 0.034 / 0.044 | 0.44 s
+N1-PRE              s0 fijo_a0.05   (best  ) ret -17.95 / -15.43 / -13.2 / -11.14 / -9.312 | llega 0.026 / 0.033 / 0.036 / 0.055 / 0.075 | 0.47 s
+N1-PRE              s0 mitad_a0.1   (best  ) ret -17.95 / -13.12 / -11.11 / -9.273 / -7.646 | llega 0.026 / 0.041 / 0.048 / 0.077 / 0.096 | 0.42 s
+N1-PRE              s0 fijo_a0.1    (best  ) ret -17.95 / -13.12 / -9.286 / -6.187 / -3.814 | llega 0.026 / 0.041 / 0.093 / 0.13 / 0.21 | 0.48 s
+N1-PRE              s0 mitad_a0.2   (best  ) ret -17.95 / -9.149 / -6.142 / -3.821 / -2.162 | llega 0.026 / 0.087 / 0.15 / 0.21 / 0.34 | 0.46 s
+N1-PRE              s0 fijo_a0.2    (best  ) ret -17.95 / -9.149 / -3.819 / -1.134 / -0.5043 | llega 0.026 / 0.087 / 0.22 / 0.54 / 0.68 | 0.49 s
+N1-PRE              s0 mitad_a0.5   (best  ) ret -17.95 / -2.342 / -0.65 / -0.5137 / -0.5106 | llega 0.026 / 0.29 / 0.62 / 0.68 / 0.68 | 0.44 s
+N1-PRE              s0 fijo_a0.5    (best  ) ret -17.95 / -2.342 / -1.884 / -1.577 / -1.322 | llega 0.026 / 0.29 / 0.36 / 0.39 / 0.42 | 0.44 s
+N1-PRE              s0 mitad_a1     (best  ) ret -17.95 / -8.524 / -1.839 / -1.244 / -1.138 | llega 0.026 / 0.053 / 0.32 / 0.46 / 0.48 | 0.44 s
+N1-PRE              s0 fijo_a1      (best  ) ret -17.95 / -8.524 / -8.081 / -9.066 / -9.52 | llega 0.026 / 0.053 / 0.069 / 0.035 / 0.021 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-PRE              s1 mitad_a0.025 (best  ) ret -17.96 / -16.63 / -16 / -15.39 / -14.79 | llega 0.022 / 0.029 / 0.026 / 0.028 / 0.029 | 0.48 s
+N1-PRE              s1 fijo_a0.025  (best  ) ret -17.96 / -16.63 / -15.4 / -14.22 / -13.09 | llega 0.022 / 0.029 / 0.033 / 0.033 / 0.039 | 0.49 s
+N1-PRE              s1 mitad_a0.05  (best  ) ret -17.96 / -15.36 / -14.19 / -13.06 / -12 | llega 0.022 / 0.029 / 0.027 / 0.034 / 0.04 | 0.45 s
+N1-PRE              s1 fijo_a0.05   (best  ) ret -17.96 / -15.36 / -13.07 / -11.02 / -9.127 | llega 0.022 / 0.029 / 0.042 / 0.043 / 0.081 | 0.47 s
+N1-PRE              s1 mitad_a0.1   (best  ) ret -17.96 / -13.02 / -11.01 / -9.16 / -7.473 | llega 0.022 / 0.038 / 0.041 / 0.068 / 0.098 | 0.47 s
+N1-PRE              s1 fijo_a0.1    (best  ) ret -17.96 / -13.02 / -9.171 / -6.016 / -3.596 | llega 0.022 / 0.038 / 0.066 / 0.16 / 0.22 | 0.45 s
+N1-PRE              s1 mitad_a0.2   (best  ) ret -17.96 / -8.985 / -5.967 / -3.612 / -1.948 | llega 0.022 / 0.098 / 0.15 / 0.21 / 0.36 | 0.45 s
+N1-PRE              s1 fijo_a0.2    (best  ) ret -17.96 / -8.985 / -3.647 / -1.035 / -0.4845 | llega 0.022 / 0.098 / 0.2 / 0.55 / 0.68 | 0.45 s
+N1-PRE              s1 mitad_a0.5   (best  ) ret -17.96 / -2.435 / -0.6386 / -0.564 / -0.4866 | llega 0.022 / 0.24 / 0.63 / 0.65 / 0.69 | 0.44 s
+N1-PRE              s1 fijo_a0.5    (best  ) ret -17.96 / -2.435 / -3.225 / -2.143 / -2.565 | llega 0.022 / 0.24 / 0.29 / 0.26 / 0.3 | 0.47 s
+N1-PRE              s1 mitad_a1     (best  ) ret -17.96 / -10.5 / -1.854 / -1.38 / -1.75 | llega 0.022 / 0.058 / 0.29 / 0.4 / 0.39 | 0.46 s
+N1-PRE              s1 fijo_a1      (best  ) ret -17.96 / -10.5 / -8.579 / -11.2 / -11.25 | llega 0.022 / 0.058 / 0.081 / 0.089 / 0.0025 | 0.44 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-PRE              s2 mitad_a0.025 (best  ) ret -18.37 / -16.99 / -16.34 / -15.7 / -15.07 | llega 0.0063 / 0.01 / 0.012 / 0.013 / 0.02 | 0.47 s
+N1-PRE              s2 fijo_a0.025  (best  ) ret -18.37 / -16.99 / -15.7 / -14.49 / -13.33 | llega 0.0063 / 0.01 / 0.022 / 0.021 / 0.026 | 0.43 s
+N1-PRE              s2 mitad_a0.05  (best  ) ret -18.37 / -15.66 / -14.45 / -13.33 / -12.2 | llega 0.0063 / 0.019 / 0.023 / 0.027 / 0.042 | 0.45 s
+N1-PRE              s2 fijo_a0.05   (best  ) ret -18.37 / -15.66 / -13.3 / -11.18 / -9.221 | llega 0.0063 / 0.019 / 0.032 / 0.052 / 0.068 | 0.48 s
+N1-PRE              s2 mitad_a0.1   (best  ) ret -18.37 / -13.22 / -11.1 / -9.218 / -7.524 | llega 0.0063 / 0.034 / 0.048 / 0.083 / 0.087 | 0.47 s
+N1-PRE              s2 fijo_a0.1    (best  ) ret -18.37 / -13.22 / -9.177 / -5.962 / -3.54 | llega 0.0063 / 0.034 / 0.079 / 0.16 / 0.22 | 0.47 s
+N1-PRE              s2 mitad_a0.2   (best  ) ret -18.37 / -9.043 / -5.94 / -3.526 / -1.878 | llega 0.0063 / 0.096 / 0.13 / 0.21 / 0.37 | 0.45 s
+N1-PRE              s2 fijo_a0.2    (best  ) ret -18.37 / -9.043 / -3.557 / -0.9398 / -0.4913 | llega 0.0063 / 0.096 / 0.22 / 0.53 / 0.69 | 0.45 s
+N1-PRE              s2 mitad_a0.5   (best  ) ret -18.37 / -2.282 / -0.5994 / -0.5244 / -0.5567 | llega 0.0063 / 0.29 / 0.6 / 0.65 / 0.64 | 0.45 s
+N1-PRE              s2 fijo_a0.5    (best  ) ret -18.37 / -2.282 / -2.705 / -2.265 / -2.466 | llega 0.0063 / 0.29 / 0.3 / 0.26 / 0.25 | 0.44 s
+N1-PRE              s2 mitad_a1     (best  ) ret -18.37 / -10.81 / -1.915 / -1.715 / -1.512 | llega 0.0063 / 0.041 / 0.3 / 0.37 / 0.36 | 0.47 s
+N1-PRE              s2 fijo_a1      (best  ) ret -18.37 / -10.81 / -8.467 / -9.381 / -12.78 | llega 0.0063 / 0.041 / 0.083 / 0.039 / 0 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-RANDOM           s0 mitad_a0.025 (random) ret -104.6 / -93.25 / -90.1 / -85.61 / -88.13 | llega 0.0094 / 0.013 / 0.018 / 0.014 / 0.022 | 0.49 s
+N1-RANDOM           s0 fijo_a0.025  (random) ret -104.6 / -93.25 / -86.94 / -80.26 / -80.37 | llega 0.0094 / 0.013 / 0.016 / 0.013 / 0.019 | 0.48 s
+N1-RANDOM           s0 mitad_a0.05  (random) ret -104.6 / -86.23 / -80.96 / -75.3 / -75.09 | llega 0.0094 / 0.016 / 0.016 / 0.015 / 0.026 | 0.49 s
+N1-RANDOM           s0 fijo_a0.05   (random) ret -104.6 / -86.23 / -75.82 / -67.55 / -63.74 | llega 0.0094 / 0.016 / 0.019 / 0.021 / 0.022 | 0.44 s
+N1-RANDOM           s0 mitad_a0.1   (random) ret -104.6 / -75.11 / -66.92 / -60.43 / -56.99 | llega 0.0094 / 0.019 / 0.02 / 0.016 / 0.024 | 0.45 s
+N1-RANDOM           s0 fijo_a0.1    (random) ret -104.6 / -75.11 / -60.34 / -50.47 / -44.16 | llega 0.0094 / 0.019 / 0.031 / 0.022 / 0.023 | 0.48 s
+N1-RANDOM           s0 mitad_a0.2   (random) ret -104.6 / -60.38 / -49.53 / -42.78 / -37.61 | llega 0.0094 / 0.014 / 0.033 / 0.022 / 0.033 | 0.45 s
+N1-RANDOM           s0 fijo_a0.2    (random) ret -104.6 / -60.38 / -43.39 / -34.27 / -27.68 | llega 0.0094 / 0.014 / 0.025 / 0.031 / 0.039 | 0.44 s
+N1-RANDOM           s0 mitad_a0.5   (random) ret -104.6 / -45.88 / -29.44 / -23.9 / -20.17 | llega 0.0094 / 0.027 / 0.033 / 0.042 / 0.048 | 0.48 s
+N1-RANDOM           s0 fijo_a0.5    (random) ret -104.6 / -45.88 / -35.83 / -22.45 / -19.76 | llega 0.0094 / 0.027 / 0.024 / 0.041 / 0.042 | 0.45 s
+N1-RANDOM           s0 mitad_a1     (random) ret -104.6 / -51.23 / -26.28 / -18.12 / -16.14 | llega 0.0094 / 0.031 / 0.036 / 0.042 / 0.046 | 0.47 s
+N1-RANDOM           s0 fijo_a1      (random) ret -104.6 / -51.23 / -47.97 / -24.21 / -22.85 | llega 0.0094 / 0.031 / 0.012 / 0.041 / 0.037 | 0.43 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-RANDOM           s1 mitad_a0.025 (random) ret -158.9 / -146 / -143.7 / -141.3 / -138.3 | llega 0.011 / 0.016 / 0.014 / 0.013 / 0.017 | 0.47 s
+N1-RANDOM           s1 fijo_a0.025  (random) ret -158.9 / -146 / -138.6 / -132.3 / -125.2 | llega 0.011 / 0.016 / 0.02 / 0.016 / 0.013 | 0.48 s
+N1-RANDOM           s1 mitad_a0.05  (random) ret -158.9 / -136.3 / -129.4 / -123.8 / -117.5 | llega 0.011 / 0.016 / 0.024 / 0.021 / 0.021 | 0.44 s
+N1-RANDOM           s1 fijo_a0.05   (random) ret -158.9 / -136.3 / -121.6 / -110 / -98.16 | llega 0.011 / 0.016 / 0.021 / 0.013 / 0.013 | 0.47 s
+N1-RANDOM           s1 mitad_a0.1   (random) ret -158.9 / -120.4 / -108 / -98.22 / -89.56 | llega 0.011 / 0.013 / 0.016 / 0.017 / 0.017 | 0.45 s
+N1-RANDOM           s1 fijo_a0.1    (random) ret -158.9 / -120.4 / -95.62 / -79.28 / -65.72 | llega 0.011 / 0.013 / 0.025 / 0.026 / 0.02 | 0.45 s
+N1-RANDOM           s1 mitad_a0.2   (random) ret -158.9 / -97.52 / -78.54 / -67.09 / -57.43 | llega 0.011 / 0.024 / 0.019 / 0.018 / 0.022 | 0.47 s
+N1-RANDOM           s1 fijo_a0.2    (random) ret -158.9 / -97.52 / -64.88 / -49.13 / -36.59 | llega 0.011 / 0.024 / 0.021 / 0.033 / 0.028 | 0.47 s
+N1-RANDOM           s1 mitad_a0.5   (random) ret -158.9 / -69.36 / -43.79 / -35.04 / -26.23 | llega 0.011 / 0.018 / 0.031 / 0.036 / 0.04 | 0.47 s
+N1-RANDOM           s1 fijo_a0.5    (random) ret -158.9 / -69.36 / -41.09 / -29.61 / -21.97 | llega 0.011 / 0.018 / 0.024 / 0.047 / 0.053 | 0.46 s
+N1-RANDOM           s1 mitad_a1     (random) ret -158.9 / -62.18 / -36.17 / -26.63 / -18.55 | llega 0.011 / 0.024 / 0.034 / 0.045 / 0.054 | 0.48 s
+N1-RANDOM           s1 fijo_a1      (random) ret -158.9 / -62.18 / -50.81 / -32.83 / -25.38 | llega 0.011 / 0.024 / 0.013 / 0.02 / 0.029 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+N1-RANDOM           s2 mitad_a0.025 (random) ret -120.3 / -102 / -100.1 / -98.04 / -95.3 | llega 0.021 / 0.018 / 0.022 / 0.022 / 0.019 | 0.43 s
+N1-RANDOM           s2 fijo_a0.025  (random) ret -120.3 / -102 / -96.78 / -92.3 / -87.12 | llega 0.021 / 0.018 / 0.019 / 0.021 / 0.022 | 0.47 s
+N1-RANDOM           s2 mitad_a0.05  (random) ret -120.3 / -95.32 / -90.81 / -87.16 / -82.45 | llega 0.021 / 0.021 / 0.021 / 0.019 / 0.018 | 0.48 s
+N1-RANDOM           s2 fijo_a0.05   (random) ret -120.3 / -95.32 / -85.49 / -78.24 / -70.79 | llega 0.021 / 0.021 / 0.022 / 0.015 / 0.022 | 0.47 s
+N1-RANDOM           s2 mitad_a0.1   (random) ret -120.3 / -84.62 / -76.96 / -70.36 / -64.18 | llega 0.021 / 0.021 / 0.023 / 0.02 / 0.026 | 0.47 s
+N1-RANDOM           s2 fijo_a0.1    (random) ret -120.3 / -84.62 / -69.09 / -58.72 / -49.97 | llega 0.021 / 0.021 / 0.026 / 0.025 / 0.029 | 0.47 s
+N1-RANDOM           s2 mitad_a0.2   (random) ret -120.3 / -69.93 / -58.02 / -49.54 / -42.77 | llega 0.021 / 0.021 / 0.037 / 0.033 / 0.036 | 0.47 s
+N1-RANDOM           s2 fijo_a0.2    (random) ret -120.3 / -69.93 / -50.08 / -38.39 / -30.6 | llega 0.021 / 0.021 / 0.03 / 0.032 / 0.044 | 0.46 s
+N1-RANDOM           s2 mitad_a0.5   (random) ret -120.3 / -53.05 / -31.89 / -25.62 / -21.1 | llega 0.021 / 0.024 / 0.044 / 0.041 / 0.056 | 0.46 s
+N1-RANDOM           s2 fijo_a0.5    (random) ret -120.3 / -53.05 / -34.53 / -22.91 / -19.77 | llega 0.021 / 0.024 / 0.023 / 0.038 / 0.052 | 0.47 s
+N1-RANDOM           s2 mitad_a1     (random) ret -120.3 / -59.3 / -23.8 / -18.99 / -16.46 | llega 0.021 / 0.026 / 0.047 / 0.041 / 0.06 | 0.45 s
+N1-RANDOM           s2 fijo_a1      (random) ret -120.3 / -59.3 / -43.81 / -31.87 / -30.14 | llega 0.021 / 0.026 / 0.005 / 0.03 / 0.033 | 0.47 s
+  control (paso 0 igual, mitad = fijo en 0-1): OK {'paso0_igual_combinaciones': True, 'mitad_igual_fijo_pasos_0_1': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'mitad_difiere_desde_paso_2': {'0.025': True, '0.05': True, '0.1': True, '0.2': True, '0.5': True, '1': True}, 'ok': True}
+Evaluación nav2d: 204.4 s
+
+=== E5 Nav2D: retorno medio por paso (promedio de semillas por meta) | % llega < 0.01 ===
+E9-N2-100IT         [dist ] mitad_a0.025 ret -40.3 / -31.72 / -27.83 / -23.95 / -20.24 | llega 0.0096 / 0.052 / 0.079 / 0.12 / 0.15
+E9-N2-100IT         [dist ] fijo_a0.025  ret -40.3 / -31.72 / -23.96 / -16.61 / -10.06 | llega 0.0096 / 0.052 / 0.12 / 0.21 / 0.4
+E9-N2-100IT         [dist ] mitad_a0.05  ret -40.3 / -23.46 / -16.58 / -10.1 / -5.64 | llega 0.0096 / 0.15 / 0.22 / 0.39 / 0.64
+E9-N2-100IT         [dist ] fijo_a0.05   ret -40.3 / -23.46 / -10.01 / -3.57 / -3.561 | llega 0.0096 / 0.15 / 0.41 / 0.82 / 0.82
+E9-N2-100IT         [dist ] mitad_a0.1   ret -40.3 / -11.88 / -3.977 / -3.157 / -3.398 | llega 0.0096 / 0.28 / 0.78 / 0.85 / 0.82 *
+E9-N2-100IT         [dist ] fijo_a0.1    ret -40.3 / -11.88 / -12.05 / -10.58 / -11.04 | llega 0.0096 / 0.28 / 0.32 / 0.34 / 0.36
+E9-N2-100IT         [dist ] mitad_a0.2   ret -40.3 / -29.76 / -11.67 / -9.352 / -9.511 | llega 0.0096 / 0.025 / 0.28 / 0.46 / 0.42
+E9-N2-100IT         [dist ] fijo_a0.2    ret -40.3 / -29.76 / -32.11 / -25.62 / -29.21 | llega 0.0096 / 0.025 / 0.015 / 0.04 / 0.031
+E9-N2-100IT         [dist ] mitad_a0.5   ret -40.3 / -215.6 / -36.05 / -30.89 / -30.51 | llega 0.0096 / 0 / 0.023 / 0.035 / 0.02
+E9-N2-100IT         [dist ] fijo_a0.5    ret -40.3 / -215.6 / -25.68 / -82.83 / -36.09 | llega 0.0096 / 0 / 0.083 / 0.0075 / 0.055
+E9-N2-100IT         [dist ] mitad_a1     ret -40.3 / -573.6 / -564.9 / -524 / -444.6 | llega 0.0096 / 0 / 0.00063 / 0.00042 / 0.0048
+E9-N2-100IT         [dist ] fijo_a1      ret -40.3 / -573.6 / -579.7 / -513 / -425.3 | llega 0.0096 / 0 / 0.0025 / 0 / 0.0025
+E9-N2-COD           [dist ] mitad_a0.025 ret -40.3 / -38.46 / -37.55 / -36.67 / -35.73 | llega 0.0092 / 0.011 / 0.014 / 0.014 / 0.015
+E9-N2-COD           [dist ] fijo_a0.025  ret -40.3 / -38.46 / -36.66 / -34.85 / -33.05 | llega 0.0092 / 0.011 / 0.015 / 0.02 / 0.024
+E9-N2-COD           [dist ] mitad_a0.05  ret -40.3 / -36.64 / -34.81 / -33.04 / -31.26 | llega 0.0092 / 0.012 / 0.019 / 0.024 / 0.027
+E9-N2-COD           [dist ] fijo_a0.05   ret -40.3 / -36.64 / -33.02 / -29.48 / -26.03 | llega 0.0092 / 0.012 / 0.023 / 0.04 / 0.06
+E9-N2-COD           [dist ] mitad_a0.1   ret -40.3 / -32.95 / -29.5 / -26.03 / -22.64 | llega 0.0092 / 0.029 / 0.034 / 0.059 / 0.088
+E9-N2-COD           [dist ] fijo_a0.1    ret -40.3 / -32.95 / -25.94 / -19.23 / -12.99 | llega 0.0092 / 0.029 / 0.066 / 0.14 / 0.25
+E9-N2-COD           [dist ] mitad_a0.2   ret -40.3 / -25.57 / -19.09 / -12.98 / -7.689 | llega 0.0092 / 0.092 / 0.15 / 0.25 / 0.43
+E9-N2-COD           [dist ] fijo_a0.2    ret -40.3 / -25.57 / -12.61 / -4.107 / -3.164 | llega 0.0092 / 0.092 / 0.28 / 0.63 / 0.7
+E9-N2-COD           [dist ] mitad_a0.5   ret -40.3 / -9.798 / -3.8 / -3.739 / -3.855 | llega 0.0092 / 0.33 / 0.65 / 0.65 / 0.64 *
+E9-N2-COD           [dist ] fijo_a0.5    ret -40.3 / -9.798 / -13.93 / -11.87 / -13.77 | llega 0.0092 / 0.33 / 0.26 / 0.25 / 0.24
+E9-N2-COD           [dist ] mitad_a1     ret -40.3 / -37.81 / -12.07 / -10.63 / -11.13 | llega 0.0092 / 0.014 / 0.29 / 0.33 / 0.28
+E9-N2-COD           [dist ] fijo_a1      ret -40.3 / -37.81 / -24.26 / -44.75 / -28.92 | llega 0.0092 / 0.014 / 0.051 / 0.036 / 0.054
+N2-MAML             [dist ] mitad_a0.025 ret -40.1 / -30.78 / -26.45 / -22.05 / -17.94 | llega 0.0025 / 0.051 / 0.076 / 0.13 / 0.19
+N2-MAML             [dist ] fijo_a0.025  ret -40.1 / -30.78 / -22.25 / -14.34 / -7.602 | llega 0.0025 / 0.051 / 0.12 / 0.23 / 0.46
+N2-MAML             [dist ] mitad_a0.05  ret -40.1 / -22.17 / -14.31 / -7.593 / -4.227 | llega 0.0025 / 0.11 / 0.24 / 0.46 / 0.69
+N2-MAML             [dist ] fijo_a0.05   ret -40.1 / -22.17 / -8.976 / -7.228 / -6.312 | llega 0.0025 / 0.11 / 0.35 / 0.45 / 0.48
+N2-MAML             [dist ] mitad_a0.1   ret -40.1 / -11 / -7.246 / -6.774 / -7.673 | llega 0.0025 / 0.27 / 0.46 / 0.45 / 0.41 *
+N2-MAML             [dist ] fijo_a0.1    ret -40.1 / -11 / -22.41 / -13.97 / -18.46 | llega 0.0025 / 0.27 / 0.16 / 0.18 / 0.15
+N2-MAML             [dist ] mitad_a0.2   ret -40.1 / -37.76 / -12.59 / -16.24 / -15.59 | llega 0.0025 / 0.021 / 0.24 / 0.22 / 0.18
+N2-MAML             [dist ] fijo_a0.2    ret -40.1 / -37.76 / -29.74 / -35.19 / -30.53 | llega 0.0025 / 0.021 / 0.024 / 0.012 / 0.015
+N2-MAML             [dist ] mitad_a0.5   ret -40.1 / -353.6 / -108.9 / -71.22 / -65.63 | llega 0.0025 / 0 / 0.014 / 0.014 / 0.0079
+N2-MAML             [dist ] fijo_a0.5    ret -40.1 / -353.6 / -107.4 / -183.6 / -112.9 | llega 0.0025 / 0 / 0.03 / 0.0071 / 0.01
+N2-MAML             [dist ] mitad_a1     ret -40.1 / -598.3 / -580.3 / -541.2 / -473 | llega 0.0025 / 0 / 0.00063 / 0.00042 / 0
+N2-MAML             [dist ] fijo_a1      ret -40.1 / -598.3 / -584.7 / -568.1 / -531.9 | llega 0.0025 / 0 / 0.0023 / 0 / 0.00063
+E1-N2-FOMAML-100IT  [dist ] mitad_a0.025 ret -39.87 / -31.43 / -27.44 / -23.52 / -19.77 | llega 0.016 / 0.045 / 0.071 / 0.11 / 0.15
+E1-N2-FOMAML-100IT  [dist ] fijo_a0.025  ret -39.87 / -31.43 / -23.4 / -15.98 / -9.475 | llega 0.016 / 0.045 / 0.13 / 0.22 / 0.42
+E1-N2-FOMAML-100IT  [dist ] mitad_a0.05  ret -39.87 / -23.07 / -15.96 / -9.469 / -4.857 | llega 0.016 / 0.15 / 0.22 / 0.41 / 0.7
+E1-N2-FOMAML-100IT  [dist ] fijo_a0.05   ret -39.87 / -23.07 / -9.239 / -3.569 / -3.344 | llega 0.016 / 0.15 / 0.46 / 0.8 / 0.82
+E1-N2-FOMAML-100IT  [dist ] mitad_a0.1   ret -39.87 / -10.94 / -3.913 / -2.953 / -3.067 | llega 0.016 / 0.32 / 0.76 / 0.87 / 0.85 *
+E1-N2-FOMAML-100IT  [dist ] fijo_a0.1    ret -39.87 / -10.94 / -14.29 / -11.63 / -12.07 | llega 0.016 / 0.32 / 0.25 / 0.28 / 0.3
+E1-N2-FOMAML-100IT  [dist ] mitad_a0.2   ret -39.87 / -29.81 / -11.97 / -10.23 / -10.82 | llega 0.016 / 0.021 / 0.28 / 0.41 / 0.36
+E1-N2-FOMAML-100IT  [dist ] fijo_a0.2    ret -39.87 / -29.81 / -32.75 / -22.94 / -28.25 | llega 0.016 / 0.021 / 0.018 / 0.081 / 0.015
+E1-N2-FOMAML-100IT  [dist ] mitad_a0.5   ret -39.87 / -214 / -42.49 / -30.7 / -29.51 | llega 0.016 / 0.0079 / 0.01 / 0.013 / 0.039
+E1-N2-FOMAML-100IT  [dist ] fijo_a0.5    ret -39.87 / -214 / -28.03 / -74.85 / -42.14 | llega 0.016 / 0.0079 / 0.12 / 0.0019 / 0.026
+E1-N2-FOMAML-100IT  [dist ] mitad_a1     ret -39.87 / -567.9 / -552.3 / -489.3 / -410.2 | llega 0.016 / 0.0037 / 0.0027 / 0.0015 / 0.004
+E1-N2-FOMAML-100IT  [dist ] fijo_a1      ret -39.87 / -567.9 / -566.5 / -514.7 / -453.4 | llega 0.016 / 0.0037 / 0.001 / 0.0021 / 0.00083
+E1-N2-FOMAML        [dist ] mitad_a0.025 ret -39.87 / -31.66 / -27.82 / -23.94 / -20.22 | llega 0.01 / 0.047 / 0.062 / 0.099 / 0.15
+E1-N2-FOMAML        [dist ] fijo_a0.025  ret -39.87 / -31.66 / -23.95 / -16.7 / -9.842 | llega 0.01 / 0.047 / 0.1 / 0.2 / 0.41
+E1-N2-FOMAML        [dist ] mitad_a0.05  ret -39.87 / -23.84 / -16.63 / -9.988 / -5.206 | llega 0.01 / 0.091 / 0.2 / 0.38 / 0.6
+E1-N2-FOMAML        [dist ] fijo_a0.05   ret -39.87 / -23.84 / -10.38 / -4.306 / -4.104 | llega 0.01 / 0.091 / 0.35 / 0.64 / 0.67
+E1-N2-FOMAML        [dist ] mitad_a0.1   ret -39.87 / -12.1 / -4.203 / -4.184 / -4.686 | llega 0.01 / 0.24 / 0.64 / 0.66 / 0.6 *
+E1-N2-FOMAML        [dist ] fijo_a0.1    ret -39.87 / -12.1 / -16.02 / -12.25 / -14.74 | llega 0.01 / 0.24 / 0.18 / 0.19 / 0.19
+E1-N2-FOMAML        [dist ] mitad_a0.2   ret -39.87 / -27.75 / -12.1 / -12.75 / -11.3 | llega 0.01 / 0.027 / 0.24 / 0.28 / 0.25
+E1-N2-FOMAML        [dist ] fijo_a0.2    ret -39.87 / -27.75 / -29.27 / -27.65 / -27.52 | llega 0.01 / 0.027 / 0.019 / 0.05 / 0.047
+E1-N2-FOMAML        [dist ] mitad_a0.5   ret -39.87 / -204.5 / -51.84 / -28.11 / -27.5 | llega 0.01 / 0.0023 / 0.01 / 0.017 / 0.029
+E1-N2-FOMAML        [dist ] fijo_a0.5    ret -39.87 / -204.5 / -32.74 / -69.41 / -55.16 | llega 0.01 / 0.0023 / 0.067 / 0.0044 / 0.012
+E1-N2-FOMAML        [dist ] mitad_a1     ret -39.87 / -578.7 / -561.6 / -525.3 / -466.6 | llega 0.01 / 0.0015 / 0.00083 / 0.0015 / 0.0015
+E1-N2-FOMAML        [dist ] fijo_a1      ret -39.87 / -578.7 / -589.6 / -555.3 / -544.7 | llega 0.01 / 0.0015 / 0.0015 / 0.0023 / 0.00083
+N2-PRE              [dist ] mitad_a0.025 ret -40.21 / -38.74 / -38.01 / -37.28 / -36.54 | llega 0.02 / 0.019 / 0.021 / 0.023 / 0.026
+N2-PRE              [dist ] fijo_a0.025  ret -40.21 / -38.74 / -37.29 / -35.84 / -34.42 | llega 0.02 / 0.019 / 0.022 / 0.027 / 0.029
+N2-PRE              [dist ] mitad_a0.05  ret -40.21 / -37.24 / -35.84 / -34.44 / -33.04 | llega 0.02 / 0.022 / 0.026 / 0.027 / 0.03
+N2-PRE              [dist ] fijo_a0.05   ret -40.21 / -37.24 / -34.45 / -31.62 / -28.96 | llega 0.02 / 0.022 / 0.029 / 0.04 / 0.049
+N2-PRE              [dist ] mitad_a0.1   ret -40.21 / -34.3 / -31.56 / -28.82 / -26.19 | llega 0.02 / 0.03 / 0.041 / 0.058 / 0.068
+N2-PRE              [dist ] fijo_a0.1    ret -40.21 / -34.3 / -28.79 / -23.45 / -18.33 | llega 0.02 / 0.03 / 0.062 / 0.1 / 0.17
+N2-PRE              [dist ] mitad_a0.2   ret -40.21 / -28.36 / -23.23 / -18.29 / -13.62 | llega 0.02 / 0.079 / 0.12 / 0.16 / 0.27
+N2-PRE              [dist ] fijo_a0.2    ret -40.21 / -28.36 / -18.2 / -9.264 / -5.64 | llega 0.02 / 0.079 / 0.18 / 0.45 / 0.64
+N2-PRE              [dist ] mitad_a0.5   ret -40.21 / -13.96 / -6.463 / -4.92 / -4.737 | llega 0.02 / 0.24 / 0.59 / 0.67 / 0.69 *
+N2-PRE              [dist ] fijo_a0.5    ret -40.21 / -13.96 / -8.971 / -7.471 / -7.559 | llega 0.02 / 0.24 / 0.47 / 0.53 / 0.52
+N2-PRE              [dist ] mitad_a1     ret -40.21 / -22.61 / -9.704 / -7.145 / -6.063 | llega 0.02 / 0.1 / 0.4 / 0.53 / 0.6
+N2-PRE              [dist ] fijo_a1      ret -40.21 / -22.61 / -21.62 / -23.69 / -23.17 | llega 0.02 / 0.1 / 0.11 / 0.13 / 0.099
+N2-RANDOM           [dist ] mitad_a0.025 ret -86.69 / -82.55 / -81.86 / -80.78 / -79.86 | llega 0.014 / 0.015 / 0.018 / 0.016 / 0.019
+N2-RANDOM           [dist ] fijo_a0.025  ret -86.69 / -82.55 / -80.51 / -78.48 / -76.73 | llega 0.014 / 0.015 / 0.02 / 0.018 / 0.019
+N2-RANDOM           [dist ] mitad_a0.05  ret -86.69 / -79.92 / -78.17 / -76.4 / -74.71 | llega 0.014 / 0.016 / 0.018 / 0.016 / 0.02
+N2-RANDOM           [dist ] fijo_a0.05   ret -86.69 / -79.92 / -75.99 / -72.59 / -69.52 | llega 0.014 / 0.016 / 0.02 / 0.02 / 0.025
+N2-RANDOM           [dist ] mitad_a0.1   ret -86.69 / -75.62 / -72.22 / -69.26 / -66.79 | llega 0.014 / 0.017 / 0.023 / 0.022 / 0.018
+N2-RANDOM           [dist ] fijo_a0.1    ret -86.69 / -75.62 / -68.75 / -63.93 / -59.56 | llega 0.014 / 0.017 / 0.029 / 0.024 / 0.027
+N2-RANDOM           [dist ] mitad_a0.2   ret -86.69 / -68.88 / -63.45 / -59.49 / -55.76 | llega 0.014 / 0.023 / 0.028 / 0.027 / 0.032
+N2-RANDOM           [dist ] fijo_a0.2    ret -86.69 / -68.88 / -59.35 / -53.36 / -48 | llega 0.014 / 0.023 / 0.034 / 0.034 / 0.035
+N2-RANDOM           [dist ] mitad_a0.5   ret -86.69 / -61.61 / -49.31 / -45.04 / -40.89 | llega 0.014 / 0.027 / 0.033 / 0.038 / 0.047 *
+N2-RANDOM           [dist ] fijo_a0.5    ret -86.69 / -61.61 / -53.31 / -45.03 / -40.47 | llega 0.014 / 0.027 / 0.025 / 0.039 / 0.045
+N2-RANDOM           [dist ] mitad_a1     ret -86.69 / -66.86 / -45.62 / -39.44 / -36.77 | llega 0.014 / 0.028 / 0.036 / 0.05 / 0.053
+N2-RANDOM           [dist ] fijo_a1      ret -86.69 / -66.86 / -65.71 / -44.78 / -48.75 | llega 0.014 / 0.028 / 0.005 / 0.035 / 0.025
+N1-MAML             [dist2] mitad_a0.025 ret -17.85 / -10.98 / -8.282 / -5.98 / -4.102 | llega 0 / 0.049 / 0.066 / 0.13 / 0.17
+N1-MAML             [dist2] fijo_a0.025  ret -17.85 / -10.98 / -6.051 / -2.748 / -0.9052 | llega 0 / 0.049 / 0.12 / 0.15 / 0.38
+N1-MAML             [dist2] mitad_a0.05  ret -17.85 / -6.023 / -2.783 / -0.9505 / -0.3882 | llega 0 / 0.11 / 0.16 / 0.35 / 0.6
+N1-MAML             [dist2] fijo_a0.05   ret -17.85 / -6.023 / -1.565 / -1.48 / -1.119 | llega 0 / 0.11 / 0.2 / 0.086 / 0.092
+N1-MAML             [dist2] mitad_a0.1   ret -17.85 / -1.83 / -1.38 / -1.329 / -1.414 | llega 0 / 0.18 / 0.16 / 0.1 / 0.054 *
+N1-MAML             [dist2] fijo_a0.1    ret -17.85 / -1.83 / -11.73 / -1.992 / -8.603 | llega 0 / 0.18 / 0.006 / 0.13 / 0.00083
+N1-MAML             [dist2] mitad_a0.2   ret -17.85 / -18.19 / -2.563 / -7.137 / -3.138 | llega 0 / 0.031 / 0.15 / 0.0087 / 0.034
+N1-MAML             [dist2] fijo_a0.2    ret -17.85 / -18.19 / -7.515 / -27.73 / -8.206 | llega 0 / 0.031 / 0.034 / 0.0015 / 0.029
+N1-MAML             [dist2] mitad_a0.5   ret -17.85 / -1442 / -281.5 / -217.5 / -129.1 | llega 0 / 0.0044 / 0.0033 / 0.0071 / 0.0098
+N1-MAML             [dist2] fijo_a0.5    ret -17.85 / -1442 / -357.5 / -1311 / -1937 | llega 0 / 0.0044 / 0.026 / 0 / 0.0042
+N1-MAML             [dist2] mitad_a1     ret -17.85 / -4922 / -4765 / -4228 / -4331 | llega 0 / 0 / 0.001 / 0 / 0
+N1-MAML             [dist2] fijo_a1      ret -17.85 / -4922 / -5131 / -4890 / -5514 | llega 0 / 0 / 0 / 0.00042 / 0
+N1-MAML             [dist ] mitad_a0.025 ret -40.16 / -30.43 / -25.86 / -21.33 / -17.14 | llega 0 / 0.049 / 0.066 / 0.13 / 0.17
+N1-MAML             [dist ] fijo_a0.025  ret -40.16 / -30.43 / -21.56 / -14 / -6.863 | llega 0 / 0.049 / 0.12 / 0.15 / 0.38
+N1-MAML             [dist ] mitad_a0.05  ret -40.16 / -21.63 / -13.99 / -7.192 / -3.636 | llega 0 / 0.11 / 0.16 / 0.35 / 0.6
+N1-MAML             [dist ] fijo_a0.05   ret -40.16 / -21.63 / -9.898 / -10.84 / -9.356 | llega 0 / 0.11 / 0.2 / 0.086 / 0.092
+N1-MAML             [dist ] mitad_a0.1   ret -40.16 / -11.07 / -10.18 / -9.785 / -10.87 | llega 0 / 0.18 / 0.16 / 0.1 / 0.054 *
+N1-MAML             [dist ] fijo_a0.1    ret -40.16 / -11.07 / -31.56 / -11.97 / -27.31 | llega 0 / 0.18 / 0.006 / 0.13 / 0.00083
+N1-MAML             [dist ] mitad_a0.2   ret -40.16 / -39.59 / -12.68 / -24.72 / -15.93 | llega 0 / 0.031 / 0.15 / 0.0087 / 0.034
+N1-MAML             [dist ] fijo_a0.2    ret -40.16 / -39.59 / -25.14 / -50.55 / -26 | llega 0 / 0.031 / 0.034 / 0.0015 / 0.029
+N1-MAML             [dist ] mitad_a0.5   ret -40.16 / -326.6 / -90.82 / -78.11 / -56.2 | llega 0 / 0.0044 / 0.0033 / 0.0071 / 0.0098
+N1-MAML             [dist ] fijo_a0.5    ret -40.16 / -326.6 / -79.71 / -263.5 / -267.4 | llega 0 / 0.0044 / 0.026 / 0 / 0.0042
+N1-MAML             [dist ] mitad_a1     ret -40.16 / -599.4 / -584.7 / -538.1 / -534.5 | llega 0 / 0 / 0.001 / 0 / 0
+N1-MAML             [dist ] fijo_a1      ret -40.16 / -599.4 / -605.9 / -584.4 / -615.5 | llega 0 / 0 / 0 / 0.00042 / 0
+N1-FOMAML           [dist2] mitad_a0.025 ret -17.72 / -11.73 / -9.297 / -7.15 / -5.323 | llega 0 / 0.05 / 0.059 / 0.1 / 0.16
+N1-FOMAML           [dist2] fijo_a0.025  ret -17.72 / -11.73 / -7.193 / -3.814 / -1.646 | llega 0 / 0.05 / 0.086 / 0.21 / 0.31
+N1-FOMAML           [dist2] mitad_a0.05  ret -17.72 / -7.168 / -3.829 / -1.628 / -0.5342 | llega 0 / 0.053 / 0.2 / 0.32 / 0.59
+N1-FOMAML           [dist2] fijo_a0.05   ret -17.72 / -7.168 / -1.793 / -0.6613 / -0.9012 | llega 0 / 0.053 / 0.23 / 0.31 / 0.25
+N1-FOMAML           [dist2] mitad_a0.1   ret -17.72 / -2.22 / -0.5949 / -0.7735 / -0.8018 | llega 0 / 0.14 / 0.4 / 0.35 / 0.23 *
+N1-FOMAML           [dist2] fijo_a0.1    ret -17.72 / -2.22 / -5.416 / -2.328 / -4.568 | llega 0 / 0.14 / 0.024 / 0.068 / 0.0092
+N1-FOMAML           [dist2] mitad_a0.2   ret -17.72 / -10 / -2.022 / -3.127 / -2.255 | llega 0 / 0.024 / 0.21 / 0.11 / 0.091
+N1-FOMAML           [dist2] fijo_a0.2    ret -17.72 / -10 / -7.45 / -15.71 / -7.837 | llega 0 / 0.024 / 0.053 / 0.005 / 0.039
+N1-FOMAML           [dist2] mitad_a0.5   ret -17.72 / -408 / -45.62 / -10.42 / -13.51 | llega 0 / 0.0017 / 0 / 0.02 / 0.013
+N1-FOMAML           [dist2] fijo_a0.5    ret -17.72 / -408 / -21.4 / -75.61 / -158.4 | llega 0 / 0.0017 / 0.009 / 0.0023 / 0.0073
+N1-FOMAML           [dist2] mitad_a1     ret -17.72 / -4586 / -4061 / -3764 / -3457 | llega 0 / 0 / 0 / 0 / 0
+N1-FOMAML           [dist2] fijo_a1      ret -17.72 / -4586 / -4839 / -4848 / -5536 | llega 0 / 0 / 0 / 0.0029 / 0
+N1-FOMAML           [dist ] mitad_a0.025 ret -39.99 / -31.6 / -27.67 / -23.69 / -19.86 | llega 0 / 0.05 / 0.059 / 0.1 / 0.16
+N1-FOMAML           [dist ] fijo_a0.025  ret -39.99 / -31.6 / -23.84 / -16.29 / -9.792 | llega 0 / 0.05 / 0.086 / 0.21 / 0.31
+N1-FOMAML           [dist ] mitad_a0.05  ret -39.99 / -24.02 / -16.36 / -9.623 / -4.332 | llega 0 / 0.053 / 0.2 / 0.32 / 0.59
+N1-FOMAML           [dist ] fijo_a0.05   ret -39.99 / -24.02 / -10.77 / -6.24 / -7.682 | llega 0 / 0.053 / 0.23 / 0.31 / 0.25
+N1-FOMAML           [dist ] mitad_a0.1   ret -39.99 / -12.69 / -5.558 / -6.615 / -7.344 | llega 0 / 0.14 / 0.4 / 0.35 / 0.23 *
+N1-FOMAML           [dist ] fijo_a0.1    ret -39.99 / -12.69 / -21.17 / -13.39 / -19.69 | llega 0 / 0.14 / 0.024 / 0.068 / 0.0092
+N1-FOMAML           [dist ] mitad_a0.2   ret -39.99 / -28.74 / -11.49 / -15.29 / -13.38 | llega 0 / 0.024 / 0.21 / 0.11 / 0.091
+N1-FOMAML           [dist ] fijo_a0.2    ret -39.99 / -28.74 / -24.72 / -37.1 / -25.13 | llega 0 / 0.024 / 0.053 / 0.005 / 0.039
+N1-FOMAML           [dist ] mitad_a0.5   ret -39.99 / -191.9 / -63.77 / -27.62 / -30.49 | llega 0 / 0.0017 / 0 / 0.02 / 0.013
+N1-FOMAML           [dist ] fijo_a0.5    ret -39.99 / -191.9 / -36.08 / -59.53 / -73.66 | llega 0 / 0.0017 / 0.009 / 0.0023 / 0.0073
+N1-FOMAML           [dist ] mitad_a1     ret -39.99 / -579.1 / -537.9 / -497.2 / -457.7 | llega 0 / 0 / 0 / 0 / 0
+N1-FOMAML           [dist ] fijo_a1      ret -39.99 / -579.1 / -587 / -573.2 / -626.3 | llega 0 / 0 / 0 / 0.0029 / 0
+N1-MAML-ADAM        [dist2] mitad_a0.025 ret -18.13 / -11.15 / -8.465 / -6.227 / -4.357 | llega 0.018 / 0.06 / 0.093 / 0.12 / 0.18
+N1-MAML-ADAM        [dist2] fijo_a0.025  ret -18.13 / -11.15 / -6.209 / -2.892 / -1.126 | llega 0.018 / 0.06 / 0.14 / 0.29 / 0.51
+N1-MAML-ADAM        [dist2] mitad_a0.05  ret -18.13 / -6.138 / -2.93 / -1.144 / -0.6123 | llega 0.018 / 0.16 / 0.28 / 0.52 / 0.65
+N1-MAML-ADAM        [dist2] fijo_a0.05   ret -18.13 / -6.138 / -1.184 / -0.6502 / -0.6223 | llega 0.018 / 0.16 / 0.53 / 0.65 / 0.65
+N1-MAML-ADAM        [dist2] mitad_a0.1   ret -18.13 / -1.859 / -0.601 / -0.5984 / -0.5886 | llega 0.018 / 0.34 / 0.68 / 0.68 / 0.68 *
+N1-MAML-ADAM        [dist2] fijo_a0.1    ret -18.13 / -1.859 / -2.647 / -3.001 / -2.802 | llega 0.018 / 0.34 / 0.28 / 0.24 / 0.25
+N1-MAML-ADAM        [dist2] mitad_a0.2   ret -18.13 / -14.57 / -2.622 / -1.869 / -2.402 | llega 0.018 / 0.013 / 0.32 / 0.33 / 0.27
+N1-MAML-ADAM        [dist2] fijo_a0.2    ret -18.13 / -14.57 / -12.25 / -5.254 / -15.47 | llega 0.018 / 0.013 / 0.029 / 0.097 / 0.049
+N1-MAML-ADAM        [dist2] mitad_a0.5   ret -18.13 / -204.1 / -7.157 / -21.11 / -13.75 | llega 0.018 / 0.0023 / 0.11 / 0.021 / 0.049
+N1-MAML-ADAM        [dist2] fijo_a0.5    ret -18.13 / -204.1 / -13.15 / -55.84 / -27.89 | llega 0.018 / 0.0023 / 0.026 / 0.016 / 0.025
+N1-MAML-ADAM        [dist2] mitad_a1     ret -18.13 / -958.9 / -37.49 / -70.4 / -16.13 | llega 0.018 / 0.001 / 0.014 / 0.0012 / 0.03
+N1-MAML-ADAM        [dist2] fijo_a1      ret -18.13 / -958.9 / -38.01 / -99.49 / -18.5 | llega 0.018 / 0.001 / 0.015 / 0.00062 / 0.011
+N1-MAML-ADAM        [dist ] mitad_a0.025 ret -40.16 / -30.51 / -26.04 / -21.94 / -17.79 | llega 0.018 / 0.06 / 0.093 / 0.12 / 0.18
+N1-MAML-ADAM        [dist ] fijo_a0.025  ret -40.16 / -30.51 / -21.73 / -13.74 / -7.64 | llega 0.018 / 0.06 / 0.14 / 0.29 / 0.51
+N1-MAML-ADAM        [dist ] mitad_a0.05  ret -40.16 / -21.39 / -13.83 / -7.645 / -5.209 | llega 0.018 / 0.16 / 0.28 / 0.52 / 0.65
+N1-MAML-ADAM        [dist ] fijo_a0.05   ret -40.16 / -21.39 / -7.703 / -5.431 / -5.295 | llega 0.018 / 0.16 / 0.53 / 0.65 / 0.65
+N1-MAML-ADAM        [dist ] mitad_a0.1   ret -40.16 / -10.84 / -5.113 / -5.116 / -5.047 | llega 0.018 / 0.34 / 0.68 / 0.68 / 0.68 *
+N1-MAML-ADAM        [dist ] fijo_a0.1    ret -40.16 / -10.84 / -13.02 / -14.35 / -13.78 | llega 0.018 / 0.34 / 0.28 / 0.24 / 0.25
+N1-MAML-ADAM        [dist ] mitad_a0.2   ret -40.16 / -35.56 / -12.68 / -10.91 / -12.64 | llega 0.018 / 0.013 / 0.32 / 0.33 / 0.27
+N1-MAML-ADAM        [dist ] fijo_a0.2    ret -40.16 / -35.56 / -32.58 / -20.35 / -35.81 | llega 0.018 / 0.013 / 0.029 / 0.097 / 0.049
+N1-MAML-ADAM        [dist ] mitad_a0.5   ret -40.16 / -136.4 / -22.04 / -41.15 / -31.95 | llega 0.018 / 0.0023 / 0.11 / 0.021 / 0.049
+N1-MAML-ADAM        [dist ] fijo_a0.5    ret -40.16 / -136.4 / -33.01 / -68.19 / -42.45 | llega 0.018 / 0.0023 / 0.026 / 0.016 / 0.025
+N1-MAML-ADAM        [dist ] mitad_a1     ret -40.16 / -287.4 / -51.73 / -76.63 / -32.89 | llega 0.018 / 0.001 / 0.014 / 0.0012 / 0.03
+N1-MAML-ADAM        [dist ] fijo_a1      ret -40.16 / -287.4 / -50.72 / -85.58 / -36.83 | llega 0.018 / 0.001 / 0.015 / 0.00062 / 0.011
+N1-PRE              [dist2] mitad_a0.025 ret -18.09 / -16.76 / -16.13 / -15.52 / -14.91 | llega 0.018 / 0.024 / 0.022 / 0.022 / 0.027
+N1-PRE              [dist2] fijo_a0.025  ret -18.09 / -16.76 / -15.52 / -14.33 / -13.2 | llega 0.018 / 0.024 / 0.028 / 0.029 / 0.035
+N1-PRE              [dist2] mitad_a0.05  ret -18.09 / -15.48 / -14.31 / -13.19 / -12.11 | llega 0.018 / 0.027 / 0.028 / 0.032 / 0.042
+N1-PRE              [dist2] fijo_a0.05   ret -18.09 / -15.48 / -13.19 / -11.11 / -9.22 | llega 0.018 / 0.027 / 0.036 / 0.05 / 0.075
+N1-PRE              [dist2] mitad_a0.1   ret -18.09 / -13.12 / -11.08 / -9.217 / -7.548 | llega 0.018 / 0.038 / 0.045 / 0.076 / 0.094
+N1-PRE              [dist2] fijo_a0.1    ret -18.09 / -13.12 / -9.212 / -6.055 / -3.65 | llega 0.018 / 0.038 / 0.079 / 0.15 / 0.22
+N1-PRE              [dist2] mitad_a0.2   ret -18.09 / -9.059 / -6.016 / -3.653 / -1.996 | llega 0.018 / 0.094 / 0.14 / 0.21 / 0.36
+N1-PRE              [dist2] fijo_a0.2    ret -18.09 / -9.059 / -3.674 / -1.036 / -0.4934 | llega 0.018 / 0.094 / 0.21 / 0.54 / 0.68
+N1-PRE              [dist2] mitad_a0.5   ret -18.09 / -2.353 / -0.6293 / -0.534 / -0.518 | llega 0.018 / 0.27 / 0.62 / 0.66 / 0.67 *
+N1-PRE              [dist2] fijo_a0.5    ret -18.09 / -2.353 / -2.605 / -1.995 / -2.117 | llega 0.018 / 0.27 / 0.32 / 0.3 / 0.32
+N1-PRE              [dist2] mitad_a1     ret -18.09 / -9.944 / -1.869 / -1.446 / -1.467 | llega 0.018 / 0.051 / 0.3 / 0.41 / 0.41
+N1-PRE              [dist2] fijo_a1      ret -18.09 / -9.944 / -8.376 / -9.884 / -11.18 | llega 0.018 / 0.051 / 0.077 / 0.054 / 0.0079
+N1-PRE              [dist ] mitad_a0.025 ret -40.15 / -38.48 / -37.69 / -36.9 / -36.07 | llega 0.018 / 0.024 / 0.022 / 0.022 / 0.027
+N1-PRE              [dist ] fijo_a0.025  ret -40.15 / -38.48 / -36.87 / -35.28 / -33.68 | llega 0.018 / 0.024 / 0.028 / 0.029 / 0.035
+N1-PRE              [dist ] mitad_a0.05  ret -40.15 / -36.84 / -35.27 / -33.69 / -32.09 | llega 0.018 / 0.027 / 0.028 / 0.032 / 0.042
+N1-PRE              [dist ] fijo_a0.05   ret -40.15 / -36.84 / -33.66 / -30.57 / -27.47 | llega 0.018 / 0.027 / 0.036 / 0.05 / 0.075
+N1-PRE              [dist ] mitad_a0.1   ret -40.15 / -33.57 / -30.52 / -27.47 / -24.57 | llega 0.018 / 0.038 / 0.045 / 0.076 / 0.094
+N1-PRE              [dist ] fijo_a0.1    ret -40.15 / -33.57 / -27.4 / -21.49 / -15.95 | llega 0.018 / 0.038 / 0.079 / 0.15 / 0.22
+N1-PRE              [dist ] mitad_a0.2   ret -40.15 / -27.03 / -21.43 / -15.99 / -10.97 | llega 0.018 / 0.094 / 0.14 / 0.21 / 0.36
+N1-PRE              [dist ] fijo_a0.2    ret -40.15 / -27.03 / -15.96 / -7.091 / -4.581 | llega 0.018 / 0.094 / 0.21 / 0.54 / 0.68
+N1-PRE              [dist ] mitad_a0.5   ret -40.15 / -12.49 / -5.426 / -4.843 / -4.778 | llega 0.018 / 0.27 / 0.62 / 0.66 / 0.67 *
+N1-PRE              [dist ] fijo_a0.5    ret -40.15 / -12.49 / -12.66 / -11.42 / -11.47 | llega 0.018 / 0.27 / 0.32 / 0.3 / 0.32
+N1-PRE              [dist ] mitad_a1     ret -40.15 / -28.44 / -11.13 / -9.125 / -9.237 | llega 0.018 / 0.051 / 0.3 / 0.41 / 0.41
+N1-PRE              [dist ] fijo_a1      ret -40.15 / -28.44 / -25.96 / -27.48 / -31.09 | llega 0.018 / 0.051 / 0.077 / 0.054 / 0.0079
+N1-RANDOM           [dist2] mitad_a0.025 ret -128 / -113.7 / -111.3 / -108.3 / -107.2 | llega 0.014 / 0.015 / 0.018 / 0.016 / 0.019
+N1-RANDOM           [dist2] fijo_a0.025  ret -128 / -113.7 / -107.4 / -101.6 / -97.58 | llega 0.014 / 0.015 / 0.018 / 0.016 / 0.018
+N1-RANDOM           [dist2] mitad_a0.05  ret -128 / -106 / -100.4 / -95.43 / -91.67 | llega 0.014 / 0.017 / 0.02 / 0.018 / 0.021
+N1-RANDOM           [dist2] fijo_a0.05   ret -128 / -106 / -94.29 / -85.26 / -77.56 | llega 0.014 / 0.017 / 0.021 / 0.016 / 0.019
+N1-RANDOM           [dist2] mitad_a0.1   ret -128 / -93.39 / -83.95 / -76.34 / -70.25 | llega 0.014 / 0.018 / 0.02 / 0.018 / 0.022
+N1-RANDOM           [dist2] fijo_a0.1    ret -128 / -93.39 / -75.02 / -62.83 / -53.28 | llega 0.014 / 0.018 / 0.027 / 0.024 / 0.024
+N1-RANDOM           [dist2] mitad_a0.2   ret -128 / -75.94 / -62.03 / -53.14 / -45.94 | llega 0.014 / 0.02 / 0.03 / 0.024 / 0.031
+N1-RANDOM           [dist2] fijo_a0.2    ret -128 / -75.94 / -52.78 / -40.6 / -31.62 | llega 0.014 / 0.02 / 0.025 / 0.032 / 0.037
+N1-RANDOM           [dist2] mitad_a0.5   ret -128 / -56.1 / -35.04 / -28.19 / -22.5 | llega 0.014 / 0.023 / 0.036 / 0.04 / 0.048 *
+N1-RANDOM           [dist2] fijo_a0.5    ret -128 / -56.1 / -37.15 / -24.99 / -20.5 | llega 0.014 / 0.023 / 0.024 / 0.042 / 0.049
+N1-RANDOM           [dist2] mitad_a1     ret -128 / -57.57 / -28.75 / -21.25 / -17.05 | llega 0.014 / 0.027 / 0.039 / 0.043 / 0.053
+N1-RANDOM           [dist2] fijo_a1      ret -128 / -57.57 / -47.53 / -29.64 / -26.12 | llega 0.014 / 0.027 / 0.01 / 0.03 / 0.033
+N1-RANDOM           [dist ] mitad_a0.025 ret -86.69 / -82.45 / -81.73 / -80.65 / -79.74 | llega 0.014 / 0.015 / 0.018 / 0.016 / 0.019
+N1-RANDOM           [dist ] fijo_a0.025  ret -86.69 / -82.45 / -80.4 / -78.35 / -76.47 | llega 0.014 / 0.015 / 0.018 / 0.016 / 0.018
+N1-RANDOM           [dist ] mitad_a0.05  ret -86.69 / -79.84 / -77.93 / -76.15 / -74.33 | llega 0.014 / 0.017 / 0.02 / 0.018 / 0.021
+N1-RANDOM           [dist ] fijo_a0.05   ret -86.69 / -79.84 / -75.76 / -72.5 / -69.12 | llega 0.014 / 0.017 / 0.021 / 0.016 / 0.019
+N1-RANDOM           [dist ] mitad_a0.1   ret -86.69 / -75.37 / -71.99 / -68.95 / -66.09 | llega 0.014 / 0.018 / 0.02 / 0.018 / 0.022
+N1-RANDOM           [dist ] fijo_a0.1    ret -86.69 / -75.37 / -68.33 / -63.43 / -58.79 | llega 0.014 / 0.018 / 0.027 / 0.024 / 0.024
+N1-RANDOM           [dist ] mitad_a0.2   ret -86.69 / -68.64 / -62.77 / -58.88 / -54.94 | llega 0.014 / 0.02 / 0.03 / 0.024 / 0.031
+N1-RANDOM           [dist ] fijo_a0.2    ret -86.69 / -68.64 / -58.88 / -52.79 / -47.16 | llega 0.014 / 0.02 / 0.025 / 0.032 / 0.037
+N1-RANDOM           [dist ] mitad_a0.5   ret -86.69 / -60.31 / -48.77 / -44.43 / -40.33 | llega 0.014 / 0.023 / 0.036 / 0.04 / 0.048 *
+N1-RANDOM           [dist ] fijo_a0.5    ret -86.69 / -60.31 / -52.78 / -43.03 / -39.53 | llega 0.014 / 0.023 / 0.024 / 0.042 / 0.049
+N1-RANDOM           [dist ] mitad_a1     ret -86.69 / -61.63 / -45.19 / -39.25 / -35.98 | llega 0.014 / 0.027 / 0.039 / 0.043 / 0.053
+N1-RANDOM           [dist ] fijo_a1      ret -86.69 / -61.63 / -62.73 / -47.61 / -45.12 | llega 0.014 / 0.027 / 0.01 / 0.03 / 0.033
+
+=== mitad - fijo por meta (promedio de semillas), pasos [2, 3, 4]: media (> 0 mitad mejor) | fraccion mitad mejor ===
+E9-N2-100IT         [dist ] a1 = 0.025  -3.87 / -7.35 / -10.2 | 0 / 0 / 0
+E9-N2-100IT         [dist ] a1 = 0.05   -6.57 / -6.53 / -2.08 | 0.1 / 0.17 / 0.3
+E9-N2-100IT         [dist ] a1 = 0.1    8.07 / 7.42 / 7.64 | 0.9 / 1 / 0.97
+E9-N2-100IT         [dist ] a1 = 0.2    20.4 / 16.3 / 19.7 | 0.9 / 0.85 / 1
+E9-N2-100IT         [dist ] a1 = 0.5    -10.4 / 51.9 / 5.57 | 0.33 / 0.97 / 0.62
+E9-N2-100IT         [dist ] a1 = 1      14.8 / -11 / -19.3 | 0.62 / 0.42 / 0.42
+E9-N2-COD           [dist ] a1 = 0.025  -0.893 / -1.82 / -2.68 | 0 / 0 / 0
+E9-N2-COD           [dist ] a1 = 0.05   -1.79 / -3.56 / -5.23 | 0 / 0 / 0
+E9-N2-COD           [dist ] a1 = 0.1    -3.56 / -6.8 / -9.65 | 0 / 0 / 0
+E9-N2-COD           [dist ] a1 = 0.2    -6.47 / -8.88 / -4.53 | 0.025 / 0.075 / 0.2
+E9-N2-COD           [dist ] a1 = 0.5    10.1 / 8.13 / 9.91 | 0.97 / 0.97 / 1
+E9-N2-COD           [dist ] a1 = 1      12.2 / 34.1 / 17.8 | 0.8 / 1 / 1
+N2-MAML             [dist ] a1 = 0.025  -4.2 / -7.71 / -10.3 | 0.05 / 0.1 / 0.12
+N2-MAML             [dist ] a1 = 0.05   -5.34 / -0.365 / 2.08 | 0.25 / 0.53 / 0.78
+N2-MAML             [dist ] a1 = 0.1    15.2 / 7.2 / 10.8 | 0.97 / 0.95 / 1
+N2-MAML             [dist ] a1 = 0.2    17.1 / 19 / 14.9 | 0.85 / 0.95 / 1
+N2-MAML             [dist ] a1 = 0.5    -1.5 / 112 / 47.3 | 0.3 / 0.95 / 0.78
+N2-MAML             [dist ] a1 = 1      4.35 / 26.9 / 59 | 0.42 / 0.57 / 0.6
+E1-N2-FOMAML-100IT  [dist ] a1 = 0.025  -4.04 / -7.54 / -10.3 | 0 / 0 / 0.05
+E1-N2-FOMAML-100IT  [dist ] a1 = 0.05   -6.72 / -5.9 / -1.51 | 0.12 / 0.17 / 0.4
+E1-N2-FOMAML-100IT  [dist ] a1 = 0.1    10.4 / 8.67 / 9 | 0.97 / 1 / 1
+E1-N2-FOMAML-100IT  [dist ] a1 = 0.2    20.8 / 12.7 / 17.4 | 0.93 / 0.78 / 0.9
+E1-N2-FOMAML-100IT  [dist ] a1 = 0.5    -14.5 / 44.1 / 12.6 | 0.2 / 0.97 / 0.8
+E1-N2-FOMAML-100IT  [dist ] a1 = 1      14.2 / 25.4 / 43.2 | 0.72 / 0.6 / 0.62
+E1-N2-FOMAML        [dist ] a1 = 0.025  -3.86 / -7.23 / -10.4 | 0.025 / 0.025 / 0.025
+E1-N2-FOMAML        [dist ] a1 = 0.05   -6.25 / -5.68 / -1.1 | 0.15 / 0.35 / 0.53
+E1-N2-FOMAML        [dist ] a1 = 0.1    11.8 / 8.07 / 10.1 | 0.97 / 0.95 / 0.95
+E1-N2-FOMAML        [dist ] a1 = 0.2    17.2 / 14.9 / 16.2 | 0.93 / 0.85 / 0.95
+E1-N2-FOMAML        [dist ] a1 = 0.5    -19.1 / 41.3 / 27.7 | 0.12 / 0.97 / 0.93
+E1-N2-FOMAML        [dist ] a1 = 1      28 / 30 / 78.1 | 0.75 / 0.65 / 0.7
+N2-PRE              [dist ] a1 = 0.025  -0.724 / -1.44 / -2.11 | 0 / 0 / 0.025
+N2-PRE              [dist ] a1 = 0.05   -1.39 / -2.82 / -4.08 | 0 / 0 / 0
+N2-PRE              [dist ] a1 = 0.1    -2.77 / -5.38 / -7.86 | 0 / 0 / 0
+N2-PRE              [dist ] a1 = 0.2    -5.03 / -9.03 / -7.98 | 0 / 0.05 / 0.075
+N2-PRE              [dist ] a1 = 0.5    2.51 / 2.55 / 2.82 | 0.75 / 0.85 / 0.95
+N2-PRE              [dist ] a1 = 1      11.9 / 16.5 / 17.1 | 0.9 / 0.97 / 1
+N2-RANDOM           [dist ] a1 = 0.025  -1.35 / -2.31 / -3.13 | 0.025 / 0 / 0
+N2-RANDOM           [dist ] a1 = 0.05   -2.18 / -3.81 / -5.19 | 0 / 0 / 0
+N2-RANDOM           [dist ] a1 = 0.1    -3.47 / -5.33 / -7.22 | 0 / 0 / 0
+N2-RANDOM           [dist ] a1 = 0.2    -4.1 / -6.13 / -7.76 | 0.025 / 0.025 / 0
+N2-RANDOM           [dist ] a1 = 0.5    3.99 / -0.00942 / -0.417 | 0.8 / 0.6 / 0.47
+N2-RANDOM           [dist ] a1 = 1      20.1 / 5.35 / 12 | 0.97 / 0.8 / 0.95
+N1-MAML             [dist2] a1 = 0.025  -2.23 / -3.23 / -3.2 | 0.075 / 0.17 / 0.2
+N1-MAML             [dist2] a1 = 0.05   -1.22 / 0.53 / 0.731 | 0.25 / 0.75 / 0.95
+N1-MAML             [dist2] a1 = 0.1    10.3 / 0.664 / 7.19 | 1 / 0.62 / 0.97
+N1-MAML             [dist2] a1 = 0.2    4.95 / 20.6 / 5.07 | 0.78 / 1 / 0.85
+N1-MAML             [dist2] a1 = 0.5    76 / 1.09e+03 / 1.81e+03 | 0.3 / 1 / 0.95
+N1-MAML             [dist2] a1 = 1      366 / 662 / 1.18e+03 | 0.7 / 0.75 / 0.72
+N1-MAML             [dist ] a1 = 0.025  -4.31 / -7.33 / -10.3 | 0.075 / 0.15 / 0.15
+N1-MAML             [dist ] a1 = 0.05   -4.09 / 3.65 / 5.72 | 0.25 / 0.72 / 0.97
+N1-MAML             [dist ] a1 = 0.1    21.4 / 2.18 / 16.4 | 1 / 0.57 / 0.97
+N1-MAML             [dist ] a1 = 0.2    12.5 / 25.8 / 10.1 | 0.8 / 1 / 0.8
+N1-MAML             [dist ] a1 = 0.5    -11.1 / 185 / 211 | 0.28 / 1 / 0.95
+N1-MAML             [dist ] a1 = 1      21.2 / 46.2 / 81 | 0.68 / 0.75 / 0.68
+N1-FOMAML           [dist2] a1 = 0.025  -2.1 / -3.34 / -3.68 | 0.05 / 0.05 / 0.2
+N1-FOMAML           [dist2] a1 = 0.05   -2.04 / -0.967 / 0.367 | 0.23 / 0.45 / 0.85
+N1-FOMAML           [dist2] a1 = 0.1    4.82 / 1.55 / 3.77 | 1 / 0.9 / 1
+N1-FOMAML           [dist2] a1 = 0.2    5.43 / 12.6 / 5.58 | 0.82 / 1 / 0.93
+N1-FOMAML           [dist2] a1 = 0.5    -24.2 / 65.2 / 145 | 0.025 / 0.9 / 0.95
+N1-FOMAML           [dist2] a1 = 1      778 / 1.08e+03 / 2.08e+03 | 0.88 / 0.78 / 0.8
+N1-FOMAML           [dist ] a1 = 0.025  -3.83 / -7.4 / -10.1 | 0.05 / 0.05 / 0.2
+N1-FOMAML           [dist ] a1 = 0.05   -5.59 / -3.38 / 3.35 | 0.23 / 0.45 / 0.8
+N1-FOMAML           [dist ] a1 = 0.1    15.6 / 6.78 / 12.3 | 1 / 0.9 / 1
+N1-FOMAML           [dist ] a1 = 0.2    13.2 / 21.8 / 11.7 | 0.85 / 1 / 0.93
+N1-FOMAML           [dist ] a1 = 0.5    -27.7 / 31.9 / 43.2 | 0.025 / 0.9 / 0.93
+N1-FOMAML           [dist ] a1 = 1      49.1 / 76 / 169 | 0.88 / 0.8 / 0.82
+N1-MAML-ADAM        [dist2] a1 = 0.025  -2.26 / -3.33 / -3.23 | 0 / 0 / 0
+N1-MAML-ADAM        [dist2] a1 = 0.05   -1.75 / -0.494 / 0.01 | 0.12 / 0.35 / 0.65
+N1-MAML-ADAM        [dist2] a1 = 0.1    2.05 / 2.4 / 2.21 | 0.97 / 0.97 / 1
+N1-MAML-ADAM        [dist2] a1 = 0.2    9.63 / 3.39 / 13.1 | 0.9 / 0.8 / 0.97
+N1-MAML-ADAM        [dist2] a1 = 0.5    6 / 34.7 / 14.1 | 0.72 / 0.97 / 0.7
+N1-MAML-ADAM        [dist2] a1 = 1      0.524 / 29.1 / 2.37 | 0.57 / 0.68 / 0.55
+N1-MAML-ADAM        [dist ] a1 = 0.025  -4.31 / -8.2 / -10.2 | 0 / 0.025 / 0
+N1-MAML-ADAM        [dist ] a1 = 0.05   -6.12 / -2.21 / 0.0868 | 0.12 / 0.33 / 0.65
+N1-MAML-ADAM        [dist ] a1 = 0.1    7.9 / 9.23 / 8.73 | 0.97 / 0.97 / 1
+N1-MAML-ADAM        [dist ] a1 = 0.2    19.9 / 9.44 / 23.2 | 0.9 / 0.8 / 0.95
+N1-MAML-ADAM        [dist ] a1 = 0.5    11 / 27 / 10.5 | 0.75 / 0.93 / 0.72
+N1-MAML-ADAM        [dist ] a1 = 1      -1.01 / 8.95 / 3.94 | 0.47 / 0.6 / 0.55
+N1-PRE              [dist2] a1 = 0.025  -0.614 / -1.18 / -1.71 | 0 / 0 / 0
+N1-PRE              [dist2] a1 = 0.05   -1.12 / -2.07 / -2.89 | 0 / 0 / 0
+N1-PRE              [dist2] a1 = 0.1    -1.86 / -3.16 / -3.9 | 0 / 0 / 0.025
+N1-PRE              [dist2] a1 = 0.2    -2.34 / -2.62 / -1.5 | 0.05 / 0.05 / 0.075
+N1-PRE              [dist2] a1 = 0.5    1.98 / 1.46 / 1.6 | 0.95 / 0.95 / 0.95
+N1-PRE              [dist2] a1 = 1      6.51 / 8.44 / 9.72 | 0.82 / 0.97 / 1
+N1-PRE              [dist ] a1 = 0.025  -0.823 / -1.62 / -2.39 | 0 / 0 / 0
+N1-PRE              [dist ] a1 = 0.05   -1.61 / -3.12 / -4.62 | 0 / 0 / 0
+N1-PRE              [dist ] a1 = 0.1    -3.12 / -5.98 / -8.62 | 0 / 0.025 / 0.025
+N1-PRE              [dist ] a1 = 0.2    -5.47 / -8.9 / -6.39 | 0.05 / 0.1 / 0.075
+N1-PRE              [dist ] a1 = 0.5    7.23 / 6.58 / 6.69 | 0.95 / 0.95 / 0.95
+N1-PRE              [dist ] a1 = 1      14.8 / 18.4 / 21.9 | 0.82 / 0.97 / 1
+N1-RANDOM           [dist2] a1 = 0.025  -3.86 / -6.68 / -9.65 | 0 / 0 / 0
+N1-RANDOM           [dist2] a1 = 0.05   -6.11 / -10.2 / -14.1 | 0 / 0 / 0
+N1-RANDOM           [dist2] a1 = 0.1    -8.93 / -13.5 / -17 | 0 / 0 / 0
+N1-RANDOM           [dist2] a1 = 0.2    -9.25 / -12.5 / -14.3 | 0.025 / 0 / 0
+N1-RANDOM           [dist2] a1 = 0.5    2.11 / -3.2 / -2 | 0.8 / 0.33 / 0.45
+N1-RANDOM           [dist2] a1 = 1      18.8 / 8.39 / 9.08 | 0.97 / 0.88 / 0.85
+N1-RANDOM           [dist ] a1 = 0.025  -1.33 / -2.3 / -3.27 | 0.025 / 0 / 0
+N1-RANDOM           [dist ] a1 = 0.05   -2.17 / -3.65 / -5.2 | 0.025 / 0 / 0
+N1-RANDOM           [dist ] a1 = 0.1    -3.66 / -5.52 / -7.3 | 0 / 0 / 0
+N1-RANDOM           [dist ] a1 = 0.2    -3.88 / -6.09 / -7.78 | 0.075 / 0 / 0
+N1-RANDOM           [dist ] a1 = 0.5    4.01 / -1.41 / -0.798 | 0.82 / 0.38 / 0.5
+N1-RANDOM           [dist ] a1 = 1      17.5 / 8.36 / 9.14 | 0.97 / 0.88 / 0.88
+
+=== MAML - PRE al mismo alpha (promedio de semillas), pasos [1, 3]: mediana del retorno (> 0 MAML mejor) | fraccion MAML mejor ===
+E9-N2-100IT - N2-PRE           [dist ] mitad_a0.025 7.01 / 13.5 | 1 / 1
+E9-N2-100IT - N2-PRE           [dist ] fijo_a0.025  7.01 / 20.4 | 1 / 1
+E9-N2-100IT - N2-PRE           [dist ] mitad_a0.05  13.9 / 27.1 | 1 / 1
+E9-N2-100IT - N2-PRE           [dist ] fijo_a0.05   13.9 / 31.3 | 1 / 1
+E9-N2-100IT - N2-PRE           [dist ] mitad_a0.1   27 / 28.2 | 0.93 / 1
+E9-N2-100IT - N2-PRE           [dist ] fijo_a0.1    27 / 15 | 0.93 / 0.82
+E9-N2-100IT - N2-PRE           [dist ] mitad_a0.2   3.28 / 8.86 | 0.55 / 0.9
+E9-N2-100IT - N2-PRE           [dist ] fijo_a0.2    3.28 / -17 | 0.55 / 0.05
+E9-N2-100IT - N2-PRE           [dist ] mitad_a0.5   -200 / -26.5 | 0 / 0
+E9-N2-100IT - N2-PRE           [dist ] fijo_a0.5    -200 / -78 | 0 / 0
+E9-N2-100IT - N2-PRE           [dist ] mitad_a1     -568 / -570 | 0 / 0
+E9-N2-100IT - N2-PRE           [dist ] fijo_a1      -568 / -535 | 0 / 0
+E9-N2-COD - N2-PRE             [dist ] mitad_a0.025 -0.18 / 0.108 | 0.47 / 0.57
+E9-N2-COD - N2-PRE             [dist ] fijo_a0.025  -0.18 / 0.558 | 0.47 / 0.65
+E9-N2-COD - N2-PRE             [dist ] mitad_a0.05  0.191 / 1.15 | 0.57 / 0.72
+E9-N2-COD - N2-PRE             [dist ] fijo_a0.05   0.191 / 1.8 | 0.57 / 0.97
+E9-N2-COD - N2-PRE             [dist ] mitad_a0.1   1.12 / 2.42 | 0.7 / 1
+E9-N2-COD - N2-PRE             [dist ] fijo_a0.1    1.12 / 4.01 | 0.7 / 1
+E9-N2-COD - N2-PRE             [dist ] mitad_a0.2   2.37 / 5.33 | 0.97 / 1
+E9-N2-COD - N2-PRE             [dist ] fijo_a0.2    2.37 / 3.53 | 0.97 / 1
+E9-N2-COD - N2-PRE             [dist ] mitad_a0.5   6 / 1.37 | 0.8 / 0.88
+E9-N2-COD - N2-PRE             [dist ] fijo_a0.5    6 / -4.38 | 0.8 / 0.15
+E9-N2-COD - N2-PRE             [dist ] mitad_a1     -15.3 / -3.53 | 0 / 0.33
+E9-N2-COD - N2-PRE             [dist ] fijo_a1      -15.3 / -16.6 | 0 / 0.075
+N2-MAML - N2-PRE               [dist ] mitad_a0.025 8.05 / 15.8 | 1 / 1
+N2-MAML - N2-PRE               [dist ] fijo_a0.025  8.05 / 23.2 | 1 / 1
+N2-MAML - N2-PRE               [dist ] mitad_a0.05  16 / 30.7 | 1 / 1
+N2-MAML - N2-PRE               [dist ] fijo_a0.05   16 / 26.2 | 1 / 0.95
+N2-MAML - N2-PRE               [dist ] mitad_a0.1   29.8 / 24.6 | 0.9 / 0.97
+N2-MAML - N2-PRE               [dist ] fijo_a0.1    29.8 / 13.5 | 0.9 / 0.8
+N2-MAML - N2-PRE               [dist ] mitad_a0.2   -3.48 / 2.33 | 0.38 / 0.62
+N2-MAML - N2-PRE               [dist ] fijo_a0.2    -3.48 / -25.7 | 0.38 / 0.05
+N2-MAML - N2-PRE               [dist ] mitad_a0.5   -347 / -35.7 | 0 / 0
+N2-MAML - N2-PRE               [dist ] fijo_a0.5    -347 / -135 | 0 / 0
+N2-MAML - N2-PRE               [dist ] mitad_a1     -594 / -576 | 0 / 0
+N2-MAML - N2-PRE               [dist ] fijo_a1      -594 / -599 | 0 / 0
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] mitad_a0.025 7.19 / 13.8 | 1 / 1
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] fijo_a0.025  7.19 / 21.1 | 1 / 1
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] mitad_a0.05  14.5 / 27.9 | 1 / 1
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] fijo_a0.05   14.5 / 31.1 | 1 / 1
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] mitad_a0.1   27.5 / 29.1 | 0.97 / 1
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] fijo_a0.1    27.5 / 14.1 | 0.97 / 0.88
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] mitad_a0.2   1.53 / 7.27 | 0.55 / 0.82
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] fijo_a0.2    1.53 / -13.9 | 0.55 / 0.15
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] mitad_a0.5   -200 / -25.9 | 0 / 0
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] fijo_a0.5    -200 / -65.5 | 0 / 0
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] mitad_a1     -588 / -529 | 0 / 0
+E1-N2-FOMAML-100IT - N2-PRE    [dist ] fijo_a1      -588 / -539 | 0 / 0
+E1-N2-FOMAML - N2-PRE          [dist ] mitad_a0.025 7.19 / 13.6 | 1 / 1
+E1-N2-FOMAML - N2-PRE          [dist ] fijo_a0.025  7.19 / 20.3 | 1 / 1
+E1-N2-FOMAML - N2-PRE          [dist ] mitad_a0.05  13.9 / 27.1 | 1 / 1
+E1-N2-FOMAML - N2-PRE          [dist ] fijo_a0.05   13.9 / 28.4 | 1 / 1
+E1-N2-FOMAML - N2-PRE          [dist ] mitad_a0.1   26.7 / 25.8 | 0.93 / 1
+E1-N2-FOMAML - N2-PRE          [dist ] fijo_a0.1    26.7 / 14.4 | 0.93 / 0.82
+E1-N2-FOMAML - N2-PRE          [dist ] mitad_a0.2   5.34 / 5.28 | 0.6 / 0.75
+E1-N2-FOMAML - N2-PRE          [dist ] fijo_a0.2    5.34 / -19.6 | 0.6 / 0.1
+E1-N2-FOMAML - N2-PRE          [dist ] mitad_a0.5   -194 / -21.5 | 0 / 0
+E1-N2-FOMAML - N2-PRE          [dist ] fijo_a0.5    -194 / -62.9 | 0 / 0
+E1-N2-FOMAML - N2-PRE          [dist ] mitad_a1     -568 / -550 | 0 / 0
+E1-N2-FOMAML - N2-PRE          [dist ] fijo_a1      -568 / -575 | 0 / 0
+N1-MAML - N1-PRE               [dist2] mitad_a0.025 6.03 / 10 | 1 / 1
+N1-MAML - N1-PRE               [dist2] fijo_a0.025  6.03 / 12.6 | 1 / 1
+N1-MAML - N1-PRE               [dist2] mitad_a0.05  10 / 13.5 | 0.97 / 0.97
+N1-MAML - N1-PRE               [dist2] fijo_a0.05   10 / 10.1 | 0.97 / 0.95
+N1-MAML - N1-PRE               [dist2] mitad_a0.1   13.3 / 8.51 | 0.88 / 0.88
+N1-MAML - N1-PRE               [dist2] fijo_a0.1    13.3 / 5.08 | 0.88 / 0.78
+N1-MAML - N1-PRE               [dist2] mitad_a0.2   -3.87 / -3.51 | 0.35 / 0.1
+N1-MAML - N1-PRE               [dist2] fijo_a0.2    -3.87 / -27.5 | 0.35 / 0
+N1-MAML - N1-PRE               [dist2] mitad_a0.5   -1.37e+03 / -35.2 | 0 / 0
+N1-MAML - N1-PRE               [dist2] fijo_a0.5    -1.37e+03 / -1.38e+03 | 0 / 0
+N1-MAML - N1-PRE               [dist2] mitad_a1     -5.29e+03 / -4.52e+03 | 0 / 0
+N1-MAML - N1-PRE               [dist2] fijo_a1      -5.29e+03 / -5.11e+03 | 0 / 0
+N1-MAML - N1-PRE               [dist ] mitad_a0.025 7.55 / 15.8 | 1 / 1
+N1-MAML - N1-PRE               [dist ] fijo_a0.025  7.55 / 23.6 | 1 / 1
+N1-MAML - N1-PRE               [dist ] mitad_a0.05  15.5 / 31.1 | 0.97 / 0.97
+N1-MAML - N1-PRE               [dist ] fijo_a0.05   15.5 / 19.6 | 0.97 / 0.95
+N1-MAML - N1-PRE               [dist ] mitad_a0.1   29.7 / 20.6 | 0.88 / 0.85
+N1-MAML - N1-PRE               [dist ] fijo_a0.1    29.7 / 13.7 | 0.88 / 0.75
+N1-MAML - N1-PRE               [dist ] mitad_a0.2   -5.23 / -9.29 | 0.4 / 0.1
+N1-MAML - N1-PRE               [dist ] fijo_a0.2    -5.23 / -46.8 | 0.4 / 0
+N1-MAML - N1-PRE               [dist ] mitad_a0.5   -307 / -51.7 | 0 / 0
+N1-MAML - N1-PRE               [dist ] fijo_a0.5    -307 / -253 | 0 / 0
+N1-MAML - N1-PRE               [dist ] mitad_a1     -597 / -567 | 0 / 0
+N1-MAML - N1-PRE               [dist ] fijo_a1      -597 / -582 | 0 / 0
+N1-FOMAML - N1-PRE             [dist2] mitad_a0.025 5.26 / 8.95 | 1 / 1
+N1-FOMAML - N1-PRE             [dist2] fijo_a0.025  5.26 / 11.5 | 1 / 1
+N1-FOMAML - N1-PRE             [dist2] mitad_a0.05  8.97 / 12.8 | 1 / 1
+N1-FOMAML - N1-PRE             [dist2] fijo_a0.05   8.97 / 10.6 | 1 / 0.97
+N1-FOMAML - N1-PRE             [dist2] mitad_a0.1   12.6 / 8.5 | 0.93 / 1
+N1-FOMAML - N1-PRE             [dist2] fijo_a0.1    12.6 / 5.06 | 0.93 / 0.65
+N1-FOMAML - N1-PRE             [dist2] mitad_a0.2   2.7 / 0.258 | 0.6 / 0.6
+N1-FOMAML - N1-PRE             [dist2] fijo_a0.2    2.7 / -13.8 | 0.6 / 0
+N1-FOMAML - N1-PRE             [dist2] mitad_a0.5   -393 / -7.52 | 0 / 0
+N1-FOMAML - N1-PRE             [dist2] fijo_a0.5    -393 / -25.9 | 0 / 0
+N1-FOMAML - N1-PRE             [dist2] mitad_a1     -4.4e+03 / -3.52e+03 | 0 / 0
+N1-FOMAML - N1-PRE             [dist2] fijo_a1      -4.4e+03 / -5.12e+03 | 0 / 0
+N1-FOMAML - N1-PRE             [dist ] mitad_a0.025 6.84 / 13.4 | 1 / 1
+N1-FOMAML - N1-PRE             [dist ] fijo_a0.025  6.84 / 20.1 | 1 / 1
+N1-FOMAML - N1-PRE             [dist ] mitad_a0.05  13.3 / 27.1 | 0.97 / 1
+N1-FOMAML - N1-PRE             [dist ] fijo_a0.05   13.3 / 25.1 | 0.97 / 0.97
+N1-FOMAML - N1-PRE             [dist ] mitad_a0.1   26 / 22.1 | 0.93 / 1
+N1-FOMAML - N1-PRE             [dist ] fijo_a0.1    26 / 13.4 | 0.93 / 0.65
+N1-FOMAML - N1-PRE             [dist ] mitad_a0.2   5.83 / 1.47 | 0.6 / 0.55
+N1-FOMAML - N1-PRE             [dist ] fijo_a0.2    5.83 / -31.2 | 0.6 / 0
+N1-FOMAML - N1-PRE             [dist ] mitad_a0.5   -181 / -21.7 | 0 / 0
+N1-FOMAML - N1-PRE             [dist ] fijo_a0.5    -181 / -33.4 | 0 / 0
+N1-FOMAML - N1-PRE             [dist ] mitad_a1     -553 / -492 | 0 / 0
+N1-FOMAML - N1-PRE             [dist ] fijo_a1      -553 / -586 | 0 / 0
+N1-MAML-ADAM - N1-PRE          [dist2] mitad_a0.025 5.92 / 10.4 | 1 / 1
+N1-MAML-ADAM - N1-PRE          [dist2] fijo_a0.025  5.92 / 12.9 | 1 / 1
+N1-MAML-ADAM - N1-PRE          [dist2] mitad_a0.05  10.1 / 13.3 | 1 / 1
+N1-MAML-ADAM - N1-PRE          [dist2] fijo_a0.05   10.1 / 11.1 | 1 / 1
+N1-MAML-ADAM - N1-PRE          [dist2] mitad_a0.1   13.3 / 9.16 | 0.88 / 0.95
+N1-MAML-ADAM - N1-PRE          [dist2] fijo_a0.1    13.3 / 2.95 | 0.88 / 0.78
+N1-MAML-ADAM - N1-PRE          [dist2] mitad_a0.2   -4.32 / 1.06 | 0.38 / 0.7
+N1-MAML-ADAM - N1-PRE          [dist2] fijo_a0.2    -4.32 / -3.35 | 0.38 / 0.05
+N1-MAML-ADAM - N1-PRE          [dist2] mitad_a0.5   -207 / -21.2 | 0 / 0
+N1-MAML-ADAM - N1-PRE          [dist2] fijo_a0.5    -207 / -50.6 | 0 / 0
+N1-MAML-ADAM - N1-PRE          [dist2] mitad_a1     -953 / -69.2 | 0 / 0
+N1-MAML-ADAM - N1-PRE          [dist2] fijo_a1      -953 / -73.5 | 0 / 0.05
+N1-MAML-ADAM - N1-PRE          [dist ] mitad_a0.025 8.07 / 16.1 | 1 / 1
+N1-MAML-ADAM - N1-PRE          [dist ] fijo_a0.025  8.07 / 24 | 1 / 1
+N1-MAML-ADAM - N1-PRE          [dist ] mitad_a0.05  15.9 / 30.1 | 1 / 1
+N1-MAML-ADAM - N1-PRE          [dist ] fijo_a0.05   15.9 / 28.1 | 1 / 0.97
+N1-MAML-ADAM - N1-PRE          [dist ] mitad_a0.1   28.3 / 25.7 | 0.9 / 0.95
+N1-MAML-ADAM - N1-PRE          [dist ] fijo_a0.1    28.3 / 9.03 | 0.9 / 0.78
+N1-MAML-ADAM - N1-PRE          [dist ] mitad_a0.2   -7.4 / 5.01 | 0.4 / 0.7
+N1-MAML-ADAM - N1-PRE          [dist ] fijo_a0.2    -7.4 / -13.3 | 0.4 / 0.075
+N1-MAML-ADAM - N1-PRE          [dist ] mitad_a0.5   -126 / -36.8 | 0 / 0
+N1-MAML-ADAM - N1-PRE          [dist ] fijo_a0.5    -126 / -55.6 | 0 / 0
+N1-MAML-ADAM - N1-PRE          [dist ] mitad_a1     -267 / -69.2 | 0 / 0
+N1-MAML-ADAM - N1-PRE          [dist ] fijo_a1      -267 / -54.8 | 0 / 0.075
+
+Control interno (paso 0 igual; mitad = fijo en pasos 0-1): {'E9-N2-100IT': {0: True, 1: True, 2: True}, 'E9-N2-COD': {0: True, 1: True, 2: True}, 'N2-MAML': {0: True, 1: True, 2: True}, 'E1-N2-FOMAML-100IT': {0: True, 1: True, 2: True}, 'E1-N2-FOMAML': {0: True, 1: True, 2: True}, 'N2-PRE': {0: True, 1: True, 2: True}, 'N2-RANDOM': {0: True, 1: True, 2: True}, 'N1-MAML': {0: True, 1: True, 2: True}, 'N1-FOMAML': {0: True, 1: True, 2: True}, 'N1-MAML-ADAM': {0: True, 1: True, 2: True}, 'N1-PRE': {0: True, 1: True, 2: True}, 'N1-RANDOM': {0: True, 1: True, 2: True}}
+Control de la combinación base contra spec 02 / E1 / E9: hecho
+  E9-N2-100IT         s0 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-100IT         s1 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-100IT         s2 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-COD           s0 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-COD           s1 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E9-N2-COD           s2 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-MAML             s0 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-MAML             s1 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-MAML             s2 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML-100IT  s0 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML-100IT  s1 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML-100IT  s2 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML        s0 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML        s1 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  E1-N2-FOMAML        s2 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-PRE              s0 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-PRE              s1 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-PRE              s2 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-RANDOM           s0 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-RANDOM           s1 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N2-RANDOM           s2 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML             s0 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML             s1 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML             s2 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-FOMAML           s0 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-FOMAML           s1 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-FOMAML           s2 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML-ADAM        s0 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML-ADAM        s1 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-MAML-ADAM        s2 mitad_a0.1  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-PRE              s0 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-PRE              s1 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-PRE              s2 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-RANDOM           s0 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-RANDOM           s1 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00
+  N1-RANDOM           s2 mitad_a0.5  : identico=True coincide_rtol_1e-4=True max_dif_abs=0.00e+00

@@ -1,0 +1,19 @@
+% 04_clasificacion.tex — planteo y diseño experimental de clasificación (Omniglot y MiniImagenet).
+% Los resultados figuran exclusivamente en la Sección 7.2.
+\section{Clasificación con pocos ejemplos}\label{sec:clasificacion}
+
+En clasificación de imágenes con pocos ejemplos, el \paper compara MAML con los métodos específicos del área en dos conjuntos de datos: Omniglot y MiniImagenet \parencite[Sección~5.2]{finn2017maml}. Cada tarea de $N$ clases y $K$ ejemplos entrega $K$ imágenes etiquetadas de $N$ clases nunca vistas y evalúa la precisión sobre imágenes nuevas de esas mismas clases. En este trabajo se replicó Omniglot y no fue posible replicar MiniImagenet.
+
+\subsection{Omniglot}\label{sec:omniglot}
+
+Omniglot \parencite{lake2011} reúne 1\,623 caracteres de 50 alfabetos con 20 dibujos por carácter, reducidos a $28 \times 28$ píxeles y rotados al azar un múltiplo de 90 grados por clase y tarea como aumento de datos \parencite[Sección~5.2]{finn2017maml}. Mientras el \paper indica 1\,200 caracteres de entrenamiento y el resto para prueba, el código oficial separa 1\,100 de entrenamiento, 100 de validación y 423 de prueba; en este caso se siguió la partición del código oficial, manteniendo intactos los 423 caracteres de prueba y ordenando las carpetas antes de mezclarlas con la semilla oficial.
+
+La arquitectura convolucional sigue a \textcite{vinyals2016}: cuatro bloques de convolución de $3 \times 3$ con 64 filtros, \emph{stride} 2 (en lugar de \emph{max-pooling}), normalización por lotes y ReLU, seguidos de una capa lineal \emph{softmax} \parencite[Sección~5.2]{finn2017maml}. Como referencia frente a redes neuronales con memoria externa (MANN, \emph{Memory-Augmented Neural Networks}) \parencite{santoro2016}, el \paper incluye además una red sin convoluciones de capas ocultas 256, 128, 64 y 64, también con normalización por lotes y ReLU.
+
+Con 5 clases se entrena con 1 paso interno ($\alpha = 0.4$, 32 tareas por iteración) y se evalúa en el paso 3; con 20 clases, con 5 pasos ($\alpha = 0.1$, 16 tareas) y se evalúa en el paso 5 \parencite[Apéndice~A.1]{finn2017maml}, deduciendo el paso 3 también para la red sin convoluciones. Todos los modelos se entrenaron durante 60\,000 iteraciones \parencite[Apéndice~A.1]{finn2017maml} en Google Colab con una semilla por configuración, completando desde el código oficial el meta-optimizador Adam ($\beta = 0.001$) y la evaluación en 600 tareas de prueba.
+
+\subsection{MiniImagenet}\label{sec:miniimagenet}
+
+MiniImagenet es un subconjunto de ImageNet introducido por \textcite{ravi2017} con 600 imágenes por clase, evaluado en el \paper en configuraciones de 5 clases con uno o cinco ejemplos usando una red convolucional con \emph{max-pooling} y 32 filtros por capa \parencite[Sección~5.2]{finn2017maml}. Según el Apéndice~A.1 del \paper, los modelos se entrenaron con 5 pasos internos de tamaño $\alpha = 0.01$ durante 60\,000 iteraciones (lotes de 4 tareas con un ejemplo y de 2 tareas con cinco, evaluando el meta-objetivo sobre 15 ejemplos por clase) y se probaron con 10 pasos de gradiente.
+
+Este experimento no se replicó porque las imágenes originales empleadas por los autores no están publicadas: el código oficial remite a solicitarlas a \textcite{ravi2017} y no existe forma verificable de confirmar que las copias de terceros coincidan con el conjunto original. La partición pública de clases contiene 64 de entrenamiento, 16 de validación y 20 de prueba (la primera autora confirmó en el repositorio oficial que el 64 / 12 / 24 citado en la Sección~5.2 del \paper es una errata). Los resultados de Omniglot y las cifras del \paper para MiniImagenet se presentan en la Sección~\ref{sec:res-clasificacion}.

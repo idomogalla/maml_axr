@@ -1,0 +1,461 @@
+---
+pagetitle: "MAML · Análisis y réplica de sus experimentos"
+lang: es
+format:
+  revealjs:
+    theme: simple
+    css: estilo.css
+    html-math-method: mathml
+    width: 1280
+    height: 720
+    margin: 0
+    center: false
+    auto-stretch: false
+    transition: none
+    background-transition: none
+    embed-resources: true
+    controls: false
+    progress: false
+    menu: false
+    slide-number: false
+    pdf-separate-fragments: false
+    pdf-max-pages-per-slide: 1
+    pdf-page-height-offset: 0
+---
+
+## Meta-aprendizaje agnóstico al modelo {.cover data-block="Universidad de Buenos Aires  /  FCEN  /  Aprendizaje por Refuerzo"}
+
+```{=html}
+<div class="cover-sub">MAML · Análisis y réplica de sus experimentos</div>
+<div class="cover-inst">Maestría en Explotación de Datos y Descubrimiento del Conocimiento</div>
+<div class="cover-figure"><img src="recursos/portada.svg" alt="Sinusoide real, cinco puntos de apoyo y predicción de MAML tras un paso"><p>Una sinusoide nueva, cinco ejemplos y un paso de adaptación</p></div>
+<div class="byline"><strong>Ignacio Monteros Domogalla</strong><br>Docente · Dr. Ing. César Caiafa<br>Diciembre de 2026</div>
+<p class="source">Finn, Abbeel y Levine · <i>Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks</i> · ICML 2017</p>
+```
+
+::: {.notes}
+**⏱ 0:00–0:35 · 35 s**
+
+- Las personas aprenden de 1 o 2 ejemplos porque se apoyan en lo que ya saben.
+- Finn, Abbeel y Levine (ICML 2017): **MAML** lleva esa idea a redes entrenadas por gradiente.
+- Hoja de ruta: cómo funciona → qué encontramos al replicar → dónde están los límites.
+- ➜ *"Empecemos por un ejemplo concreto."*
+:::
+
+## ¿Qué se puede aprender de cinco puntos? {data-block="El problema" data-num="02"}
+
+```{=html}
+<div class="pair wide-left">
+<figure><img src="recursos/apoyo.svg" alt="Cinco puntos de una sinusoide nueva en la mitad derecha, con la mitad izquierda sombreada sin datos"></figure>
+<div class="side">
+<h3>Una tarea nueva</h3>
+<p>Cambian la amplitud y la fase.</p>
+<p>Los cinco puntos caen en la mitad derecha.</p>
+<p class="accent fragment">¿Qué forma tendrá la curva en la mitad sin datos?</p>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 0:35–1:40 · 1 min 05 s**
+
+- 5 puntos = toda la información. Todos a la derecha; la mitad izquierda, sin datos.
+- Red desde cero: infinitas curvas pasan por 5 puntos → ninguna pista de la izquierda.
+- Pero si la red ya vio **muchas sinusoides** (solo cambian amplitud y fase)…
+- ▶ **Fragmento:** pregunta central del *few-shot*: usar la experiencia previa para que **pocos pasos** alcancen.
+:::
+
+## MAML aprende desde dónde empezar {data-block="El método" data-num="03"}
+
+:::: {.method-grid}
+::: {}
+![](recursos/maml_esquema.svg){fig-alt="Esquema en espacio de parámetros: el lazo externo mueve theta hacia una región desde donde un paso de gradiente alcanza distintas tareas"}
+:::
+
+::: {.loop-stack}
+::: {.loop-card}
+[Lazo interno · Una tarea]{.tag}
+
+$$\theta'_i = \theta - \alpha \nabla_\theta \mathcal{L}_i^{\text{apoyo}}(\theta)$$
+
+Unos pocos ejemplos indican hacia dónde adaptar los parámetros.
+:::
+
+::: {.loop-card .outer .fragment}
+[Lazo externo · Muchas tareas]{.tag}
+
+$$\min_\theta \sum_i \mathcal{L}_i^{\text{consulta}}(\theta'_i)$$
+
+Ejemplos nuevos de cada tarea corrigen la inicialización compartida $\theta$.
+:::
+:::
+::::
+
+```{=html}
+<p class="take">El preentrenado aprende a promediar las tareas mezcladas. MAML aprende un punto de partida fácil de ajustar.</p>
+```
+
+::: {.notes}
+**⏱ 1:40–4:55 · 3 min 15 s**
+
+- **Preentrenado vs. MAML:** en prueba **ambos hacen *fine-tuning*** con pocos puntos; cambia cómo se entrenaron antes.
+  - **Preentrenado:** mezcla todas las tareas → picos se cancelan (predice ≈ 0) → con pocos puntos **sobreajusta** y no extrapola.
+  - **MAML:** busca un punto de partida reutilizable **θ** (*checkpoint*) fácil de afinar **sin sobreajustar**.
+- **Meta-entrenamiento (2 lazos anidados, miles de iteraciones):**
+  - **Lazo interno** (flechas punteadas, ensayo temporal): copia de **θ** → **ℒ<sub>i</sub><sup>apoyo</sup>(θ)** (error en pocos ejemplos de apoyo) → **∇<sub>θ</sub>** (gradiente: hacia dónde crece el error) → restar **α·∇<sub>θ</sub>** baja el error y da **θ′<sub>i</sub>** (**θ** no se toca).
+  - ▶ **Fragmento · Lazo externo** (flecha ámbar): **ℒ<sub>i</sub><sup>consulta</sup>(θ′<sub>i</sub>)** en ejemplos **distintos** de la misma tarea (obliga a generalizar) → **∑<sub>i</sub>** suma entre tareas y **min<sub>θ</sub>** actualiza **θ** (descarta **θ′<sub>i</sub>**).
+  - Propagar el gradiente interno hacia el externo = **2.º orden** (costo; vuelve en diapo 12, FOMAML).
+- **En prueba:** **θ no resuelve de entrada** y el lazo externo **no corre más**.
+  - Tarea nueva → cargar **θ** → *fine-tuning* con **solo lazo interno** (apoyo) → recién **θ′** predice (evaluado en datos nuevos).
+  - Otra tarea → descartar **θ′** y volver al mismo **θ**.
+- **Agnóstico al modelo:** solo pide entrenamiento por gradiente (sin arquitectura especial ni parámetros extra).
+:::
+
+## Cómo se contrastó el resultado publicado {data-block="Diseño de la réplica" data-num="04"}
+
+```{=html}
+<table class="data matrix">
+<thead><tr><th>Problema</th><th>Referencia para la traducción a PyTorch</th><th>Corridas propias</th></tr></thead>
+<tbody>
+<tr><td>Sinusoides</td><td>Tabla 2 y código oficial ejecutado en TF1 (Docker)</td><td>3 semillas (10 en estabilidad)</td></tr>
+<tr><td>Omniglot</td><td>Seis resultados de MAML de la Tabla 1</td><td>6 configuraciones (1 semilla)</td></tr>
+<tr><td>Navegación 2D</td><td>Tabla 4 y datos publicados de la Figura 4</td><td>3 semillas (10 en estabilidad)</td></tr>
+<tr><td>Locomoción</td><td>Tabla 5 y datos publicados de la Figura 5</td><td>2 familias L1/L2 (32 configs, 1 sem.)</td></tr>
+</tbody>
+</table>
+<p class="take">MiniImagenet quedó como referencia bibliográfica: las imágenes exactas empleadas por los autores no están publicadas.</p>
+```
+
+::: {.notes}
+**⏱ 4:55–6:35 · 1 min 40 s**
+
+- 3 familias: regresión, clasificación y RL (navegación 2D + locomoción). **4 de 5** experimentos replicados en PyTorch.
+- MiniImagenet: solo bibliografía (las imágenes exactas no están publicadas).
+- rllab, obsoleto → **Gymnasium + MuJoCo 4.1.0**.
+- Referencia de cada uno:
+  - Sinusoides → código oficial **TF1 en Docker** (código contra código).
+  - Omniglot → las 6 filas de la Tabla 1.
+  - RL → **archivos numéricos publicados** de las Fig. 4 y 5 (sin leer dibujos).
+- Texto ≠ código en varios puntos: regla base = el texto, pero se corrieron **ambas variantes** si cambiaba el resultado (**L1** = texto, **L2** = código).
+- Estabilidad: de 3 a **10 semillas** en sinusoides y navegación.
+- ➜ *"Con ese diseño listo, vayamos a la regresión de sinusoides."*
+- ❓ *Multi-task* y *context vector*: no replicados (falta especificación). MiniImagenet: 64/16/20 (el 64/12/24 del paper es una errata confirmada por la autora).
+:::
+
+## En sinusoides, el primer paso reproduce la mejora {data-block="Regresión" data-num="05"}
+
+```{=html}
+<div class="pair wide-left">
+<figure><img src="recursos/ajuste.svg" alt="Tras un paso, la fase del ajuste de MAML sigue la sinusoide real en la mitad vacía mejor que el preentrenado"></figure>
+<div class="side">
+<h3>Error cuadrático medio (MSE)</h3>
+<p class="small">Tras 1 paso de gradiente · K = 5 puntos</p>
+<dl class="readout">
+<div class="ink"><dt>Paper (Tabla 2)</dt><dd>0,67</dd></div>
+<div><dt>Código oficial · TF1</dt><dd>0,694</dd></div>
+<div><dt>Traducción · PyTorch</dt><dd>0,652</dd></div>
+<div class="secondary fragment"><dt>Preentrenado (Tabla 2)</dt><dd>2,41</dd></div>
+</dl>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 6:35–8:10 · 1 min 35 s**
+
+- **Ejemplo visual (izquierda):**
+  - Partimos del **θ congelado** (meta-entrenado con 10 puntos; en paso 0 no sabe qué onda tocó).
+  - **1 paso de adaptación** (solo lazo interno) sobre los 5 puntos de la derecha → **θ′** → evaluar la red fija en todo el rango.
+  - **Terracota (MAML)** extrapola la mitad sin datos (forma periódica en θ); **ámbar (preentrenado)** queda desfasado.
+- **Evaluación general (derecha):**
+  - Mismo **θ congelado** probado en **600 sinusoides nuevas** (5 puntos propios al azar en todo el rango, 1 paso, volviendo a θ), **3 entrenamientos independientes**.
+  - **MSE** (más cerca de 0 = mejor): TF1 y PyTorch replican el nivel del paper (≈ 0,67).
+  - ▶ **Fragmento:** preentrenado casi **4× peor** (2,41).
+- ➜ *"Con 1 paso funciona, pero al dar más pasos apareció un problema inesperado."*
+- ❓ Red: 2 capas × 40 neuronas ReLU. Cada tarea: 5 puntos de apoyo + 5 de consulta en [−5, 5]. Welch paso 1, TF1 vs. PyTorch: p = 0,37.
+:::
+
+## Después del paso 1, α define la estabilidad {data-block="Regresión  /  Control del tamaño de paso" data-num="06"}
+
+```{=html}
+<div class="pair wide-left">
+<figure><img src="recursos/sinusoides_e8.svg" alt="Arriba: error medio con alpha igual a 0,001 coincide con la Tabla 2 en los pasos 1, 5 y 10. Abajo: divergencias en la matriz 2 por 2 de tamaños de paso"></figure>
+<div class="side tinted">
+<span class="tag">Tres hallazgos (K = 5)</span>
+<ul class="points">
+<li>Con <strong>α = 0,01</strong>: la mediana baja (0,35 → 0,15), pero divergen tareas en 9/10 semillas y 3/3 corridas TF1.</li>
+<li class="fragment">Con <strong>α = 0,001</strong> (valor por defecto del código): <strong>0 divergencias</strong> y media cercana a la Tabla 2.</li>
+<li class="fragment">Desacoplar α<sub>train</sub> y α<sub>test</sub> rompe la adaptación (88 % diverge en 0,001 → 0,01): <strong>θ se calibra a α<sub>train</sub></strong>.</li>
+</ul>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 8:10–10:25 · 2 min 15 s**
+
+- Tabla 2: MAML 0,67 → 0,38 (5 pasos) → 0,35 (10 pasos).
+- Paper: **α = 0,01 para entrenar**; el α de prueba no lo dice. El código usa el mismo → 0,01 / 0,01.
+- **Mediana** (punteada) baja 0,35 → 0,15, pero **~1 % de ondas** (las de mayor amplitud) explotan → la media es infinita en **9/10 semillas** y en **3/3 TF1**.
+- ▶ **Fragmento:** el comando por defecto del código usa **α = 0,001** → **0 divergencias** en 1.800 casos (PyTorch y TF1); curvas sólidas cerca de la Tabla 2.
+- ▶ **Fragmento · Matriz 2×2** (entrenamiento → prueba):
+  - 0,01 → 0,001: sin divergencias, pero adapta **3× más lento**.
+  - 0,001 → 0,01: **88 % diverge**.
+  - **θ queda calibrado al α de entrenamiento**: no se pueden desacoplar.
+- ➜ *"Pasemos a la clasificación de imágenes."*
+- ❓ ¿Qué α usaron? El paper solo confirma 0,01 al entrenar; 0,001 es una explicación **compatible**, no una prueba.
+- ❓ ¿Por qué diverge 0,01/0,01? No es desacople: 5–10 pasos sobre K = 5 con 0,01 quedan al **borde de estabilidad** en las ondas grandes.
+:::
+
+## Omniglot: 5 clases replica y 20 exige paso 2 {data-block="Clasificación" data-num="07"}
+
+```{=html}
+<div class="pair equal">
+<div class="side">
+<span class="tag">20 clases · 1 dibujo por clase</span>
+<h3>Soporte, consulta y predicciones</h3>
+<img src="recursos/omniglot_ejemplos.png" alt="Seis caracteres de soporte y consulta de una tarea de veinte clases con predicciones al paso 0 en rojo, paso 1 mixto y paso 5 en verde">
+<p class="small">Salto medio en 600 tareas: <strong>63,8 %</strong> (paso 1) → <strong>93,3 %</strong> (paso 2 y paso 5).</p>
+</div>
+<div class="side">
+<span class="tag olive">Seis configuraciones replicadas</span>
+<figure><img src="recursos/omniglot_resumen.svg" alt="Comparación entre la réplica en PyTorch y la Tabla 1 del paper en las seis configuraciones de Omniglot"></figure>
+<p class="small">En 5 clases, todas quedan a ≤ 1,3 pp del paper; 20 clases · 1 ej. es la mayor brecha (−2,5 pp).</p>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 10:25–12:20 · 1 min 55 s**
+
+- **Omniglot:** caracteres manuscritos de muchos alfabetos. Métrica: **precisión** (% de aciertos).
+- Izquierda: **20 clases, 1 dibujo por clase** (se muestran 6 de 20). Arriba soporte, abajo consulta (trazos de otras personas), al pie las predicciones.
+- Paso 0 todo rojo (azar) → paso 1, la mitad → paso 5 todo verde (el apéndice fija paso 5 para 20 clases).
+- 600 tareas: **63,8 %** (paso 1) → **93,3 %** (paso 2, y se mantiene hasta el 5).
+- Derecha: las 6 configuraciones de la Tabla 1 (5 / 20 clases × 1 / 5 ejemplos × con / sin convoluciones).
+- 5 clases: todas a **≤ 1,3 pp** del paper. Mayor brecha, 20 clases · 1 ej.: **93,3 vs 95,8 %** (1 semilla).
+- ➜ *"Hasta acá todos los pasos reusan los mismos datos. En RL cambia."*
+- ❓ Partición del código 1.100/100/423 (el paper dice 1.200 de entrenamiento). Misma cantidad de prueba; la identidad exacta no se puede verificar (orden de `os.listdir`). 5w5s sin conv.: 97,45 % (paso 1) → 96,22 % (paso 3).
+:::
+
+## En RL, cada paso necesita trayectorias nuevas {data-block="Gradientes de política" data-num="08"}
+
+```{=html}
+<div class="flow">
+<div><span class="tag">1 · Política inicial</span><h3>Explorar</h3><p>Recolectar estados, acciones y recompensas con π<sub>θ</sub>.</p></div>
+<em class="fragment" data-fragment-index="1">→</em>
+<div class="fragment" data-fragment-index="1"><span class="tag">2 · Lazo interno</span><h3>Adaptar</h3><p>REINFORCE con baseline ajusta la política y da π<sub>θ′</sub>.</p></div>
+<em class="fragment" data-fragment-index="2">→</em>
+<div class="fragment" data-fragment-index="2"><span class="tag">3 · Política adaptada</span><h3>Volver a explorar</h3><p>Al ser <em>on-policy</em>, muestrear trayectorias nuevas con π<sub>θ′</sub>.</p></div>
+<em class="fragment" data-fragment-index="3">→</em>
+<div class="fragment" data-fragment-index="3"><span class="tag">4 · Lazo externo</span><h3>Actualizar θ</h3><p>Con esas trayectorias nuevas, TRPO actualiza el punto de partida θ.</p></div>
+</div>
+<p class="take"><strong>40 trayectorias nuevas</strong> por paso y por meta en la prueba de navegación 2D (120 trayectorias para tres pasos).</p>
+```
+
+::: {.notes}
+**⏱ 12:20–14:30 · 2 min 10 s**
+
+- **RL:** sin etiquetas; el agente recibe **recompensas** y busca maximizar el **retorno** (suma del episodio).
+- **Política π<sub>θ</sub>:** elige acciones según el estado. Gaussiana: la red da la media y **σ** controla la exploración.
+- **Bloque 1:** explorar con π<sub>θ</sub> → **trayectorias** (estados, acciones, recompensas).
+- ▶ **Fragmento · Bloque 2 (lazo interno):** **REINFORCE** + **baseline lineal** (menos ruido) → política adaptada **π<sub>θ′</sub>**.
+- ▶ **Fragmento · Bloque 3 (entre ambos lazos):** como es **on-policy**, las trayectorias viejas ya no sirven → hay que **volver a explorar** con π<sub>θ′</sub> *antes* del lazo externo.
+- ▶ **Fragmento · Bloque 4 (lazo externo):** recién con esas trayectorias nuevas, **TRPO** actualiza **θ** limitando el salto (KL).
+- **En prueba (sin lazo externo):** cada paso interno también cambia la política → **40 trayectorias nuevas** por paso y por meta (**120** para 3 pasos).
+- ❓ **REINFORCE:** método de gradiente de política (*Monte Carlo*) que aumenta la probabilidad de las acciones con mayor retorno; la *baseline* resta el retorno esperable para reducir la varianza.
+- ❓ **TRPO** (*Trust Region Policy Optimization*): actualiza **θ** dentro de una región de confianza (divergencia KL acotada) para evitar saltos bruscos que degraden la política.
+:::
+
+## ¿Qué retorno se intenta reproducir en navegación? {data-block="Navegación 2D  /  Tarea y recompensa" data-num="09"}
+
+```{=html}
+<figure class="movie movie-wide">
+<img class="poster" src="recursos/nav2d_baselines_poster.png" alt="Comparación al paso 3 entre MAML de 100 iteraciones, Preentrenado, Aleatorio y Oráculo en navegación 2D">
+<video preload="none" muted playsinline aria-label="Animación comparativa de los cuatro métodos en navegación 2D"><source src="videos/nav2d_maml_vs_baselines.mp4" type="video/mp4"></video>
+<button type="button" class="play" aria-label="Reproducir comparación en navegación 2D">▶ Reproducir</button>
+</figure>
+<div class="reward-strip">
+<div class="reward-box"><span class="tag amber">Texto del paper</span><div class="val">−d²</div></div>
+<div class="reward-box match"><span class="tag">Código y datos publicados</span><div class="val">−d</div></div>
+<div class="reward-note">Con <strong>−d</strong>, el promedio de los datos publicados reproduce exactamente la Tabla 4, empezando en <strong>−40,41</strong>.</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 14:30–16:25 · 1 min 55 s**
+
+- ▶ **Reproducir el video.**
+- Agente puntual: sale del origen hacia una meta (estrella roja) en un cuadrado de lado 1. **No ve la meta**: solo recibe una recompensa negativa según la distancia.
+- Hasta 100 pasos → retorno negativo; **más cerca de 0, mejor**.
+- Video (paso 3): **MAML ≈ oráculo** (el que sí ve la meta); preentrenado oscila; azar deambula.
+- **Discrepancia:** paper **−d²**, código **−d**. Las distancias son < 1 → el cuadrado achica la escala: quieto en el origen ≈ **−18** (−d²) vs **−40** (−d).
+- Promediando los datos publicados con −d → **exactamente la Tabla 4**, desde **−40,41**. Se corrieron las dos; se compara en −d.
+- ➜ *"Apareció una segunda diferencia, todavía más reveladora."*
+- ❓ N1 (−d²) recalculado con −d: replica pasos 0 y 1 (−40,16 y −11,07) y se estanca en −9,78 al paso 3 (mismo colapso de σ).
+:::
+
+## La diferencia aparece después del primer paso {data-block="Navegación 2D  /  Presupuesto y exploración" data-num="10"}
+
+```{=html}
+<div class="pair nav-split">
+<div>
+<figure class="movie">
+<img class="poster" src="recursos/nav2d_500_vs_100_poster.png" alt="Al paso 3, el modelo de 500 iteraciones con dispersión baja queda lejos de la meta mientras el de 100 iteraciones la alcanza">
+<video preload="none" muted playsinline aria-label="Comparación animada entre 500 y 100 iteraciones en navegación 2D"><source src="videos/nav2d_500it_vs_100it.mp4" type="video/mp4"></video>
+<button type="button" class="play" aria-label="Reproducir 500 vs 100 iteraciones">▶ Reproducir</button>
+</figure>
+<p class="small" style="margin-top:8px;">Izquierda: 500 it. (σ ≈ 0,18, se detiene corto). Derecha: 100 it. (σ ≈ 0,49, alcanza la meta).</p>
+</div>
+<div class="side">
+<figure><img src="recursos/retorno.svg" alt="Curvas de retorno medio frente a pasos de adaptación para 100 iteraciones, 500 iteraciones y Tabla 4"></figure>
+<div class="tinted" style="padding:14px 18px; margin-top:10px;">
+<p style="font-size:19.5px; margin:0;"><strong>10 semillas:</strong> con 500 it., TRPO reduce σ y <strong>8/10</strong> se estancan (−6,77 en 3 sem.). Con 100 it., <strong>8/10</strong> incluyen −3,23 (−3,16).</p>
+</div>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 16:25–18:10 · 1 min 45 s**
+
+- ▶ **Reproducir el video.**
+- Apéndice: **hasta 500 iteraciones**; el script oficial corta en **100**.
+- Paso 1: las dos coinciden con la Tabla 4; se separan en los pasos 2 y 3.
+- 3 semillas, paso 3: **100 it. → −3,16** (paper −3,23); **500 it. → −6,77**.
+- Video: 500 it. frena antes de la meta; 100 it. llega.
+- Causa: TRPO sigue bajando **σ (0,49 → 0,18)** → poca exploración → pasos posteriores inestables.
+- **10 semillas:** con 500 it., **8/10 se estancan**; con 100 it., **8/10 incluyen −3,23** en su IC.
+- ➜ *"¿Escala a robots articulados?"*
+- ❓ Mecanismo: la meseta del paso 1 llega antes de la it. 50; el gradiente de REINFORCE crece como **1/σ²** → pasos demasiado bruscos. Bajar a la mitad el α de prueba recupera ≈ −3,2 al paso 4; con **Adam** σ no colapsa → el efecto viene de TRPO.
+:::
+
+## Una misma política aprende dos marchas opuestas {data-block="Locomoción  /  Half-Cheetah y Ant" data-num="11"}
+
+```{=html}
+<div class="pair movie-layout">
+<figure class="movie">
+<img class="poster" src="recursos/locomocion.png" alt="Después de un paso, Half-Cheetah corre hacia atrás a la izquierda y hacia adelante a la derecha">
+<video preload="none" muted playsinline aria-label="Comparación de ambas marchas de Half-Cheetah, antes y después de adaptar"><source src="videos/ejemplos/loco_CD_maml_adelante_vs_atras.mp4" type="video/mp4"></video>
+<button type="button" class="play" aria-label="Reproducir la comparación de marchas">▶ Reproducir</button>
+</figure>
+<div class="side">
+<span class="tag">Cuatro tareas · Velocidad y dirección</span>
+<ul class="points">
+<li>Salto fuerte desde el <strong>paso 1</strong> en las cuatro tareas (+44 a +549 puntos).</li>
+<li><strong>Half-Cheetah (CD):</strong> mejor ckpt L2 logra retorno <strong>286,6</strong> (91 % de 315,7 en Tabla 5).</li>
+<li>En dirección, el preentrenado con metas variadas quedó <strong>debajo del azar</strong> en ambos robots.</li>
+</ul>
+<div class="mini-robots">
+<img src="recursos/robot_ant.png" alt="Robot cuadrúpedo Ant simulado en MuJoCo">
+<p><strong>Ant (3D):</strong> MAML iguala o supera los datos publicados en velocidad (133,3) y dirección (546,8).</p>
+</div>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 18:10–20:35 · 2 min 25 s**
+
+- ▶ **Reproducir el video.**
+- **MuJoCo 4.1.0 (XML originales):** **Half-Cheetah** (2D) y **Ant** (3D); tareas de **velocidad** y **dirección** (adelante/atrás).
+- **Video:** misma política inicial **θ + 1 paso** → corre atrás o adelante sin reentrenar de cero.
+- **Resultados:** salto fuerte en **paso 1** en las 4 tareas (+44 a +549), **sin colapso de σ**.
+  - **Cheetah dirección:** mejor ckpt L2 **286,6** (91 % de 315,7).
+  - **Ant:** iguala o supera publicados (vel. **133,3**, dir. **546,8**).
+  - **Preentrenamiento negativo:** incluso con metas variadas queda **debajo del azar** en dirección (marchas opuestas se traban).
+- **Texto vs. código:**
+  - **Half-Cheetah → solo escala:** mismas trayectorias, solo velocidad (**299,3**) vs. con costos de control (**248,7**).
+  - **Ant → cambia conducta:** tras paso 1, reducir paso a 0,5 (**527,2**) vs. 0,01 (**546,8**).
+- ➜ *"Cerramos retomando el costo computacional del lazo externo: FOMAML."*
+- ❓ Controles: Cheetah con `L1-CD` (−50,7 puntos); Ant con `L2-AD`, 541,9 tras el paso 1 (α₁), pasos siguientes 0,5·α₁ (texto) vs 0,01·α₁ (código); 546,8 > 499,1 publicado. `L2-CD` en la it. 100 fija: 244,7; mejor ckpt (it. 384): 286,6.
+- ❓ Perturbación de 10⁻¹² en la altura inicial: efecto ≤ 1,9×10⁻³. Los oráculos de Ant seguían subiendo a las 2.000 it. (126 dimensiones); además, diferencias de contacto entre MuJoCo 1.31 y 4.1.0.
+:::
+
+## FOMAML: desempeño cercano a menor costo {data-block="FOMAML  /  Aproximación de primer orden" data-num="12"}
+
+```{=html}
+<div class="pair wide-left">
+<figure><img src="recursos/fomaml_desempeno.svg" alt="Comparación de desempeño entre MAML y FOMAML en sinusoides (K igual a 5, alpha igual a 0,001) y navegación 2D (100 iteraciones)"></figure>
+<div class="side tinted">
+<span class="tag">Ahorro frente a MAML</span>
+<img src="recursos/fomaml_costo.svg" alt="FOMAML reduce el tiempo por iteración en un 25 % en sinusoides, un 24 % en navegación 2D y la memoria GPU en un 42 %" style="margin:6px 0 8px;">
+<p class="small" style="margin:4px 0 6px;"><strong>Paper (MiniImagenet):</strong> ~33 % más rápido con precisión casi igual (63,2 % vs 63,1 % en 5-shot).</p>
+<p class="small" style="margin:0;"><strong>¿Por qué anda?</strong> Al medir los gradientes, las 2.<sup>as</sup> derivadas <em>no</em> son chicas, pero ambos apuntan en dirección similar. <em>(En Nav. 2D suben los rechazos de TRPO.)</em></p>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 20:35–22:15 · 1 min 40 s**
+
+- **MAML completo (en meta-entrenamiento):** deriva a través del paso interno (*gradiente de un gradiente*) → **segundas derivadas** (Hessiano-vector, pasada extra) → tiempo y memoria.
+- **FOMAML (*First-Order MAML*):** omite segundas derivadas → usa el gradiente de consulta en **θ′ᵢ** para mover **θ** en esa misma dirección.
+- **Paper (MiniImagenet):** precisión casi igual, **~33 % más rápido** (hipótesis: **ReLU** casi lineal → 2.as derivadas ≈ 0).
+- **Izquierda (desempeño):** sinusoides **0,86 → 0,38** vs **0,69 → 0,31**; Nav. 2D (100 it.) se superponen (**−2,95 vs −3,16** al paso 3).
+- **Derecha (costo):** **−25 % tiempo** en ambos dominios, **−42 % memoria GPU** en Nav. 2D (más rechazos TRPO).
+- **Control propio de gradientes:** las 2.as derivadas *no* son chicas, pero ambos gradientes siguen alineados.
+- ❓ Si preguntan por los gradientes (E1): término omitido ‖Δg‖/‖g‖ = **0,02** al azar, pero **0,60–0,95** entrenado (hasta 1,07 en FOMAML); similitud coseno media **0,47–0,76** (positiva). −25 % tiempo = **1,34×** velocidad (−43 % con 5 pasos).
+:::
+
+## Qué funciona y qué exige cuidado en MAML {data-block="Conclusiones" data-num="13"}
+
+```{=html}
+<div class="close">
+<p class="thesis">Una sola inicialización simple y agnóstica al modelo permitió mejorar desde el primer paso en los cuatro dominios.</p>
+<div class="lastrow">
+<div><h3>Adaptación multipaso</h3><p>El desempeño posterior exige calibrar α<sub>train</sub> y α<sub>test</sub>, preservar la exploración (σ) y medir varias semillas.</p></div>
+<div class="fragment"><h3>Costo y aproximación</h3><p>FOMAML reduce tiempo y memoria manteniendo desempeño cercano; las 2.<sup>as</sup> derivadas no son chicas, pero los gradientes siguen alineados.</p></div>
+<div class="fragment"><h3>Costo real en RL</h3><p>Como advierte el artículo, cada paso <em>on-policy</em> exige trayectorias nuevas: pocos pasos de gradiente no implican pocos episodios.</p></div>
+</div>
+</div>
+```
+
+::: {.notes}
+**⏱ 22:15–23:15 · 1 min**
+
+- Volver a la pregunta inicial (los 5 puntos).
+- Conclusión central del paper **confirmada en los 4 dominios**: una sola inicialización **θ simple y agnóstica al modelo** (sin arquitectura especial ni parámetros extra) da un salto claro desde el **primer paso**.
+- Tres matices propios al ir más allá del paso 1:
+  - **Tarjeta 1 · Multipaso:** calibrar α de entrenamiento y prueba, cuidar **σ**, usar varias semillas.
+  - ▶ **Fragmento · Tarjeta 2:** FOMAML ahorra tiempo y memoria; las 2.as derivadas no son chicas como sugería el paper, pero los gradientes siguen alineados.
+  - ▶ **Fragmento · Tarjeta 3:** en RL no confundir **pocos pasos** con **pocos datos** —como advierte el paper, al ser *on-policy* cada paso consume trayectorias nuevas → mirar juntos pasos + episodios.
+- *"Muchas gracias."*
+- ❓ Si preguntan por generalización fuera de distribución (E2/E3): en sinusoides fuera de [−5, 5] las ReLU extrapolan en recta (incluso el oráculo falla); en Nav. 2D las metas externas bajan el éxito de 85 % a 31 %, pero las trayectorias nuevas con recompensas guían la salida.
+:::
+
+```{=html}
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const movies = Array.from(document.querySelectorAll('.movie'));
+  function restore(movie) {
+    const video = movie.querySelector('video');
+    if (!video) return;
+    video.pause();
+    movie.classList.remove('playing');
+  }
+  function restoreAll() {
+    movies.forEach(restore);
+  }
+  movies.forEach((movie) => {
+    const video = movie.querySelector('video');
+    const button = movie.querySelector('button');
+    if (!video || !button) return;
+    button.addEventListener('click', async () => {
+      restoreAll();
+      movie.classList.add('playing');
+      video.controls = true;
+      try {
+        video.currentTime = 0;
+        await video.play();
+        video.focus();
+      } catch {
+        restore(movie);
+      }
+    });
+    video.addEventListener('ended', () => restore(movie));
+  });
+  if (window.Reveal) Reveal.on('slidechanged', restoreAll);
+});
+</script>
+```

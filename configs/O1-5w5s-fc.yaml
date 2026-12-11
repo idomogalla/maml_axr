@@ -1,0 +1,37 @@
+spec: O1-5w5s-fc
+seeds:
+- 0
+split:
+  seed: 1
+  train: 1100
+  val: 100
+task:
+  n_way: 5
+  k_shot: 5
+model:
+  type: fc
+  hidden:
+  - 256
+  - 128
+  - 64
+  - 64
+training:
+  iterations: 60000
+  meta_batch: 32
+  inner_steps: 1
+  alpha: 0.4
+  lr: 0.001
+  first_order: false
+  task_seed: 5
+  validation_every: 500
+  checkpoint_every: 1000
+evaluation:
+  tasks: 600
+  steps: 10
+  alpha: 0.4
+  seed: 6
+  paper_step: 3
+paper:
+  accuracy: 97.5
+  ci95: 0.6
+  source: Tabla 1 (Omniglot)

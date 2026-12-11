@@ -1,0 +1,18 @@
+$ scripts/medir_costo_e1.py --dispositivos cuda
+# 2026-12-05T15:05:37.814237+00:00
+E1 costo | dispositivos ['cuda'] | presupuesto {'sinusoides': (200, 20), 'nav2d': (10, 1)}
+-> S1-MAML, 1 paso(s) interno(s), cuda (subproceso nuevo)
+       6.242 ± 0.894 ms/it | memoria pico 17.06 MiB (cuda_peak_allocated_bytes)
+-> S1-FOMAML, 1 paso(s) interno(s), cuda (subproceso nuevo)
+       4.356 ± 0.628 ms/it | memoria pico 16.76 MiB (cuda_peak_allocated_bytes)
+-> S1-MAML, 5 paso(s) interno(s), cuda (subproceso nuevo)
+      20.889 ± 3.334 ms/it | memoria pico 18.14 MiB (cuda_peak_allocated_bytes)
+-> S1-FOMAML, 5 paso(s) interno(s), cuda (subproceso nuevo)
+      11.978 ± 1.470 ms/it | memoria pico 16.93 MiB (cuda_peak_allocated_bytes)
+-> N1-MAML, 1 paso(s) interno(s), cuda (subproceso nuevo)
+     403.022 ± 11.258 ms/it | memoria pico 152.22 MiB (cuda_peak_allocated_bytes) | rechazos TRPO 0
+-> N1-FOMAML, 1 paso(s) interno(s), cuda (subproceso nuevo)
+     310.121 ± 17.711 ms/it | memoria pico 88.88 MiB (cuda_peak_allocated_bytes) | rechazos TRPO 0
+FOMAML / MAML (sinusoides, 1 paso(s), cuda): tiempo 0.698 (MAML 1.43x más lento), memoria 0.983
+FOMAML / MAML (sinusoides, 5 paso(s), cuda): tiempo 0.573 (MAML 1.74x más lento), memoria 0.934
+FOMAML / MAML (nav2d, 1 paso(s), cuda): tiempo 0.769 (MAML 1.30x más lento), memoria 0.584

@@ -1,0 +1,14 @@
+$ scripts/eval_e2_ood_sinusoides.py --device cuda
+# 2026-12-05T16:01:12.613503+00:00
+S1-ORACLE semilla 2: modelo results\01_sinusoides\S1-ORACLE\seed2\model.pt (cuda, 1000 tareas)
+  control contra la spec 01 (_evaluate_grid): OK {'tareas_iguales': True, 'mse_iguales': {'5': True, '10': True}, 'ok': True}
+  S1-ORACLE ID_k5            MSE rel. mediana (pasos [0]) 0.00105 | divergen 0
+  S1-ORACLE ID_k10           MSE rel. mediana (pasos [0]) 0.00105 | divergen 0
+  S1-ORACLE E2a_k5           MSE rel. mediana (pasos [0]) 0.499 | cociente OOD/ID 468 | divergen 0
+  S1-ORACLE E2a_k10          MSE rel. mediana (pasos [0]) 0.499 | cociente OOD/ID 468 | divergen 0
+  S1-ORACLE E2b_k5           MSE rel. mediana (pasos [0]) 0.445 | cociente OOD/ID 295 | divergen 0
+  S1-ORACLE E2b_k10          MSE rel. mediana (pasos [0]) 0.445 | cociente OOD/ID 295 | divergen 0
+  S1-ORACLE E2c_dentro_k5    MSE rel. mediana (pasos [0]) 0.00103 | cociente OOD/ID 0.994 | divergen 0
+  S1-ORACLE E2c_dentro_k10   MSE rel. mediana (pasos [0]) 0.00103 | cociente OOD/ID 0.994 | divergen 0
+  S1-ORACLE E2c_fuera_k5     MSE rel. mediana (pasos [0]) 4.78 | cociente OOD/ID 4.62e+03 | divergen 0
+  S1-ORACLE E2c_fuera_k10    MSE rel. mediana (pasos [0]) 4.78 | cociente OOD/ID 4.62e+03 | divergen 0

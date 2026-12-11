@@ -1,0 +1,49 @@
+$ docker run --rm -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONUNBUFFERED=1 -v F:\Github\AprendizajePorRefuerzo\Repositorio Paper\maml-master:/maml:ro -v C:\Users\nacho\AppData\Local\Temp\tf1_test_bao1sz29:/out -w /maml tensorflow/tensorflow:1.15.5-py3 python main.py --datasource=sinusoid --logdir=/out/logs --norm=None --pretrain_iterations=70000 --metatrain_iterations=0 --baseline=oracle --train=False --update_batch_size=10 --train_update_batch_size=10 --update_lr=0.0001 --train_update_lr=0.01
+WARN: Cannot define MaxPoolGrad, likely already defined for this version of tensorflow: "Registering two gradient with name 'MaxPoolGrad'! (Previous registration was in register /usr/local/lib/python3.6/dist-packages/tensorflow_core/python/framework/registry.py:66)"
+WARNING:tensorflow:From /maml/maml.py:23: The name tf.placeholder_with_default is deprecated. Please use tf.compat.v1.placeholder_with_default instead.
+
+WARNING:tensorflow:From /maml/maml.py:53: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /maml/maml.py:63: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /maml/maml.py:170: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+WARNING:tensorflow:From /maml/maml.py:135: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From /maml/maml.py:142: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /maml/maml.py:158: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+WARNING:tensorflow:From main.py:292: The name tf.summary.merge_all is deprecated. Please use tf.compat.v1.summary.merge_all instead.
+
+WARNING:tensorflow:From main.py:294: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+WARNING:tensorflow:From main.py:294: The name tf.get_collection is deprecated. Please use tf.compat.v1.get_collection instead.
+
+WARNING:tensorflow:From main.py:294: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From main.py:296: The name tf.InteractiveSession is deprecated. Please use tf.compat.v1.InteractiveSession instead.
+
+2026-12-05 21:41:36.982290: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2026-12-05 21:41:36.989968: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3593295000 Hz
+2026-12-05 21:41:36.992926: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x4e8b000 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-12-05 21:41:36.992984: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): Host, Default Version
+WARNING:tensorflow:From main.py:329: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From main.py:330: start_queue_runners (from tensorflow.python.training.queue_runner_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+To construct input pipelines, use the `tf.data` module.
+WARNING:tensorflow:`tf.train.start_queue_runners()` was called when no queue runners were defined. You can safely remove the call to this deprecated function.
+Restoring model weights from /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01oraclenonorm/model69999
+Mean validation accuracy/loss, stddev, and confidence intervals
+(array([0.00194231, 0.00184692, 0.00181032, 0.00179395, 0.00178741,
+       0.00178608, 0.00178773, 0.00179122, 0.00179578, 0.00180094,
+       0.00180645], dtype=float32), array([0.00130391, 0.00111649, 0.00108355, 0.00107248, 0.0010693 ,
+       0.00107011, 0.00107319, 0.00107762, 0.00108272, 0.0010881 ,
+       0.00109351], dtype=float32), array([1.04334526e-04, 8.93379693e-05, 8.67024501e-05, 8.58165367e-05,
+       8.55621038e-05, 8.56266488e-05, 8.58728890e-05, 8.62272354e-05,
+       8.66356859e-05, 8.70657750e-05, 8.74987163e-05], dtype=float32))
+# exit code 0
+$ docker run --rm -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONUNBUFFERED=1 -v F:\Github\AprendizajePorRefuerzo\Repositorio Paper\maml-master:/maml:ro -v C:\Users\nacho\AppData\Local\Temp\tf1_test_bao1sz29:/out -w /maml tensorflow/tensorflow:1.15.5-py3 python -c import pickle, numpy, sys; numpy.save(sys.argv[2], numpy.array(pickle.load(open(sys.argv[1], 'rb'))['mses'])) /out/logs/cls_5.mbs_25.ubs_10.numstep1.updatelr0.01oraclenonorm/test_ubs10_stepsize0.0001.pkl /out/mse_k10.npy
+# exit code 0

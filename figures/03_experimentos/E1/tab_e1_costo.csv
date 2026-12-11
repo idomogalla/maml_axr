@@ -1,0 +1,15 @@
+medición,dominio,spec,pasos internos,device / memoria,ms/it,memoria pico MiB,presupuesto
+benchmark aislado,sinusoides,S1-MAML,1,cuda,6.242 ± 0.894,17.06 (cuda_peak_allocated_bytes),200 (20 descartadas)
+benchmark aislado,sinusoides,S1-FOMAML,1,cuda,4.356 ± 0.628,16.76 (cuda_peak_allocated_bytes),200 (20 descartadas)
+benchmark aislado,sinusoides,S1-MAML,5,cuda,20.889 ± 3.334,18.14 (cuda_peak_allocated_bytes),200 (20 descartadas)
+benchmark aislado,sinusoides,S1-FOMAML,5,cuda,11.978 ± 1.470,16.93 (cuda_peak_allocated_bytes),200 (20 descartadas)
+benchmark aislado,nav2d,N1-MAML,1,cuda,403.022 ± 11.258,152.22 (cuda_peak_allocated_bytes),10 (1 descartadas)
+benchmark aislado,nav2d,N1-FOMAML,1,cuda,310.121 ± 17.711,88.88 (cuda_peak_allocated_bytes),10 (1 descartadas)
+corrida completa,sinusoides,S1-MAML,1,cuda (cuda_peak_allocated_bytes),6.060,17.11,"69999 it., 3 sem."
+corrida completa,sinusoides,S1-FOMAML,1,cuda (cuda_peak_allocated_bytes),4.518,16.82,"69999 it., 3 sem."
+corrida completa,nav2d,N1-MAML,1,cuda,401.7,,"500 it., 3 sem."
+corrida completa,nav2d,N1-FOMAML,1,cuda,317.2,,"500 it., 3 sem."
+corrida completa,nav2d,N2-MAML,1,cuda,399.4,,"500 it., 3 sem."
+corrida completa,nav2d,E1-N2-FOMAML,1,cuda,315.5,,"500 it., 3 sem."
+corrida completa,nav2d,E9-N2-100IT,1,cuda,408.0,,"100 it., 3 sem."
+corrida completa,nav2d,E1-N2-FOMAML-100IT,1,cuda,312.0,,"100 it., 3 sem."

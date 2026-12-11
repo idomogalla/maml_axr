@@ -1,0 +1,13 @@
+nivel,fuente_paper,protocolo,metodo,k,paso,valor_paper,nuestro_media,cociente
+1,Tabla 2 (exacto),oficial,S1-MAML,5,1,0.67,0.6516984386179437,0.9726842367431996
+1,Tabla 2 (exacto),oficial,S1-MAML,5,5,0.38,11425681764957.648,30067583591993.812
+1,Tabla 2 (exacto),oficial,S1-MAML,5,10,0.35,nan,nan
+1,Tabla 2 (exacto),oficial,S1-PRE,5,1,2.41,2.41921673765018,1.0038243724689544
+1,Tabla 2 (exacto),oficial,S1-PRE,5,5,2.23,2.2405597118901395,1.0047352968117218
+1,Tabla 2 (exacto),oficial,S1-PRE,5,10,2.19,2.2011576190326974,1.0050948032112774
+1,Tabla 2 (exacto),grilla,S1-MAML,5,1,0.67,0.6314345858548767,0.9424396803804129
+1,Tabla 2 (exacto),grilla,S1-MAML,5,5,0.38,247236826.7467234,650623228.2808511
+1,Tabla 2 (exacto),grilla,S1-MAML,5,10,0.35,nan,nan
+1,Tabla 2 (exacto),grilla,S1-PRE,5,1,2.41,2.4355808634591907,1.0106144661656393
+1,Tabla 2 (exacto),grilla,S1-PRE,5,5,2.23,2.216496992238021,0.9939448395686192
+1,Tabla 2 (exacto),grilla,S1-PRE,5,10,2.19,2.1710460305882546,0.9913452194466916

@@ -1,0 +1,58 @@
+% K = 5; mediana por tarea de cada corrida o semilla (nivel 3: sigue siendo legible cuando
+% unas pocas tareas divergen). Fila resumen: mediana de esas medianas.
+\begin{tabular}{lllrrr}
+\hline
+Método & Fuente & Corrida & 1 paso & 5 pasos & 10 pasos \\
+\hline
+\hline
+MAML & código de los autores, protocolo oficial & corrida 0 & 0.349 & 0.227 & 0.191 \\
+MAML & código de los autores, protocolo oficial & corrida 1 & 0.395 & 0.163 & 0.135 \\
+MAML & código de los autores, protocolo oficial & corrida 2 & 0.356 & 0.153 & 0.130 \\
+MAML & código de los autores, protocolo oficial & mediana de las 3 corridas & 0.356 & 0.163 & 0.135 \\
+FOMAML & código de los autores, protocolo oficial & corrida 0 & 0.553 & 0.197 & 0.173 \\
+FOMAML & código de los autores, protocolo oficial & corrida 1 & 0.527 & 0.177 & 0.148 \\
+FOMAML & código de los autores, protocolo oficial & corrida 2 & 0.440 & 0.167 & 0.144 \\
+FOMAML & código de los autores, protocolo oficial & mediana de las 3 corridas & 0.527 & 0.177 & 0.148 \\
+Oráculo & código de los autores, protocolo oficial & corrida 0 & 0.030 & 11.387 & 2.919 \\
+Oráculo & código de los autores, protocolo oficial & corrida 1 & 0.057 & 30.431 & 17.930 \\
+Oráculo & código de los autores, protocolo oficial & corrida 2 & 0.179 & 7.722 & 4.427 \\
+Oráculo & código de los autores, protocolo oficial & mediana de las 3 corridas & 0.057 & 11.387 & 4.427 \\
+Preentrenado & código de los autores, protocolo oficial & corrida 0 & 1.275 & 1.059 & 1.057 \\
+Preentrenado & código de los autores, protocolo oficial & corrida 1 & 1.296 & 1.082 & 1.019 \\
+Preentrenado & código de los autores, protocolo oficial & corrida 2 & 1.256 & 1.070 & 1.025 \\
+Preentrenado & código de los autores, protocolo oficial & mediana de las 3 corridas & 1.275 & 1.070 & 1.025 \\
+MAML & nuestra traducción, protocolo oficial & semilla 0 & 0.332 & 0.150 & 0.133 \\
+MAML & nuestra traducción, protocolo oficial & semilla 1 & 0.335 & 0.176 & 0.152 \\
+MAML & nuestra traducción, protocolo oficial & semilla 2 & 0.340 & 0.141 & 0.122 \\
+MAML & nuestra traducción, protocolo oficial & mediana de las 3 semillas & 0.335 & 0.150 & 0.133 \\
+FOMAML & nuestra traducción, protocolo oficial & semilla 0 & 0.555 & 0.187 & 0.173 \\
+FOMAML & nuestra traducción, protocolo oficial & semilla 1 & 0.607 & 0.196 & 0.180 \\
+FOMAML & nuestra traducción, protocolo oficial & semilla 2 & 0.653 & 0.256 & 0.240 \\
+FOMAML & nuestra traducción, protocolo oficial & mediana de las 3 semillas & 0.607 & 0.196 & 0.180 \\
+Oráculo & nuestra traducción, protocolo oficial & semilla 0 & 0.044 & 20.303 & 11.414 \\
+Oráculo & nuestra traducción, protocolo oficial & semilla 1 & 0.052 & 10.036 & 3.958 \\
+Oráculo & nuestra traducción, protocolo oficial & semilla 2 & 0.140 & 26.989 & 21.204 \\
+Oráculo & nuestra traducción, protocolo oficial & mediana de las 3 semillas & 0.052 & 20.303 & 11.414 \\
+Preentrenado & nuestra traducción, protocolo oficial & semilla 0 & 1.309 & 1.098 & 1.015 \\
+Preentrenado & nuestra traducción, protocolo oficial & semilla 1 & 1.392 & 1.189 & 1.081 \\
+Preentrenado & nuestra traducción, protocolo oficial & semilla 2 & 1.311 & 1.102 & 1.017 \\
+Preentrenado & nuestra traducción, protocolo oficial & mediana de las 3 semillas & 1.311 & 1.102 & 1.017 \\
+\hline
+MAML & nuestra traducción, grilla & semilla 0 & 0.408 & 0.185 & 0.162 \\
+MAML & nuestra traducción, grilla & semilla 1 & 0.425 & 0.230 & 0.210 \\
+MAML & nuestra traducción, grilla & semilla 2 & 0.405 & 0.174 & 0.153 \\
+MAML & nuestra traducción, grilla & mediana de las 3 semillas & 0.408 & 0.185 & 0.162 \\
+FOMAML & nuestra traducción, grilla & semilla 0 & 0.599 & 0.255 & 0.234 \\
+FOMAML & nuestra traducción, grilla & semilla 1 & 0.620 & 0.269 & 0.244 \\
+FOMAML & nuestra traducción, grilla & semilla 2 & 0.730 & 0.302 & 0.278 \\
+FOMAML & nuestra traducción, grilla & mediana de las 3 semillas & 0.620 & 0.269 & 0.244 \\
+Oráculo & nuestra traducción, grilla & semilla 0 & 0.056 & 23.449 & 12.957 \\
+Oráculo & nuestra traducción, grilla & semilla 1 & 0.065 & 11.233 & 4.724 \\
+Oráculo & nuestra traducción, grilla & semilla 2 & 0.215 & 29.368 & 23.334 \\
+Oráculo & nuestra traducción, grilla & mediana de las 3 semillas & 0.065 & 23.449 & 12.957 \\
+Preentrenado & nuestra traducción, grilla & semilla 0 & 1.447 & 1.257 & 1.154 \\
+Preentrenado & nuestra traducción, grilla & semilla 1 & 1.464 & 1.306 & 1.243 \\
+Preentrenado & nuestra traducción, grilla & semilla 2 & 1.460 & 1.212 & 1.132 \\
+Preentrenado & nuestra traducción, grilla & mediana de las 3 semillas & 1.460 & 1.257 & 1.154 \\
+\hline
+\end{tabular}

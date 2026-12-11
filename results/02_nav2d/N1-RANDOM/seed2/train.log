@@ -1,0 +1,6 @@
+$ scripts/run_nav2d.py --spec N1-RANDOM --seed 2 --device cuda
+# 2026-12-04T19:34:40.208897+00:00
+N1-RANDOM seed 2 | device cuda | 0 iteraciones | recompensa dist2
+Evaluando el modelo 'random' (protocolo de test_maml_point.py)...
+  retorno medio por paso (dist2): -120.344 / -53.052 / -31.889 / -25.622 / -21.104
+  mismas trayectorias con -dist (escala de la Tabla 4): -82.200 / -58.668 / -46.845 / -42.889 / -38.925
